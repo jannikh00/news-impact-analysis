@@ -1,0 +1,8 @@
+# Extra packages for sequence_llm_kg/, on top of the pipeline requirements (../requirements.txt:
+# numpy, pandas, pandera, pyarrow, scikit-learn, torch, matplotlib, requests, beautifulsoup4, lxml, ...).
+# Versions are the ones the results were produced with (Python 3.12, macOS, CPU).
+faiss-cpu==1.16.1              # vector store (RAG, vector-RAG QA)
+sentence-transformers==6.3.0   # all-MiniLM-L6-v2 embeddings (retrieval only)
+rdflib==7.6.0                  # OWL ontology, RDF knowledge graph, SPARQL
+openai==3.65.0                 # OpenAI-compatible client for gpt-oss on Nautilus
+scipy>=1.13                    # McNemar test (installed with scikit-learn)
