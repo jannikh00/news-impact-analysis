@@ -1,0 +1,177 @@
+{
+  "sample_unit": "company-day event (pipeline): all headlines of one company mapped to the same trading day",
+  "top10": [
+    {
+      "symbol": "KR",
+      "headlines_in_news_csv": 5057
+    },
+    {
+      "symbol": "GILD",
+      "headlines_in_news_csv": 4938
+    },
+    {
+      "symbol": "VTRS",
+      "headlines_in_news_csv": 4416
+    },
+    {
+      "symbol": "MDT",
+      "headlines_in_news_csv": 4414
+    },
+    {
+      "symbol": "HD",
+      "headlines_in_news_csv": 4409
+    },
+    {
+      "symbol": "FDX",
+      "headlines_in_news_csv": 4356
+    },
+    {
+      "symbol": "FCX",
+      "headlines_in_news_csv": 4252
+    },
+    {
+      "symbol": "WDC",
+      "headlines_in_news_csv": 4176
+    },
+    {
+      "symbol": "AVGO",
+      "headlines_in_news_csv": 4130
+    },
+    {
+      "symbol": "CSX",
+      "headlines_in_news_csv": 3928
+    }
+  ],
+  "alias_note": "VTRS carries Mylan (MYL) headlines through the pipeline's alias mapping in ticker_aliases.csv",
+  "match_checks": {
+    "rebuilt_events": 15181,
+    "pipeline_events_top10": 15181,
+    "rebuilt_events_without_pipeline_label": 0,
+    "pipeline_events_not_rebuilt": 0,
+    "text_identical_to_pipeline": 15181,
+    "n_headlines_identical_to_pipeline": 15181,
+    "impacts_duplicate_keys": 0,
+    "split_events_joined_to_one_impact_row": 10024,
+    "split_events_iis_equal_to_impacts": 10024
+  },
+  "headline_accounting": {
+    "top10_headlines_in_news_csv": 44076,
+    "in_inner_train": 19182,
+    "in_excluded_outside_period": 15517,
+    "in_test": 6886,
+    "in_validation": 2393,
+    "in_excluded_window_beyond_period": 39,
+    "in_excluded_window_crosses_test": 35,
+    "in_excluded_window_crosses_validation": 24
+  },
+  "split": {
+    "train": {
+      "events": 7167,
+      "headlines": 19182,
+      "companies": 10,
+      "first_event": "2012-01-03",
+      "last_event": "2017-06-30"
+    },
+    "val": {
+      "events": 876,
+      "headlines": 2393,
+      "companies": 10,
+      "first_event": "2017-07-06",
+      "last_event": "2018-01-09"
+    },
+    "test": {
+      "events": 1981,
+      "headlines": 6886,
+      "companies": 10,
+      "first_event": "2018-01-12",
+      "last_event": "2018-12-27"
+    }
+  },
+  "class_distribution": {
+    "train": {
+      "-3": 98,
+      "-2": 169,
+      "-1": 711,
+      "0": 5110,
+      "1": 747,
+      "2": 190,
+      "3": 142
+    },
+    "val": {
+      "-3": 18,
+      "-2": 26,
+      "-1": 92,
+      "0": 614,
+      "1": 89,
+      "2": 24,
+      "3": 13
+    },
+    "test": {
+      "-3": 29,
+      "-2": 49,
+      "-1": 195,
+      "0": 1465,
+      "1": 184,
+      "2": 40,
+      "3": 19
+    }
+  },
+  "events_by_company": {
+    "KR": {
+      "train": 983,
+      "val": 100,
+      "test": 199
+    },
+    "GILD": {
+      "train": 683,
+      "val": 71,
+      "test": 219
+    },
+    "VTRS": {
+      "train": 894,
+      "val": 89,
+      "test": 193
+    },
+    "MDT": {
+      "train": 812,
+      "val": 83,
+      "test": 209
+    },
+    "HD": {
+      "train": 566,
+      "val": 56,
+      "test": 193
+    },
+    "FDX": {
+      "train": 516,
+      "val": 81,
+      "test": 196
+    },
+    "FCX": {
+      "train": 721,
+      "val": 91,
+      "test": 182
+    },
+    "WDC": {
+      "train": 829,
+      "val": 107,
+      "test": 199
+    },
+    "AVGO": {
+      "train": 414,
+      "val": 118,
+      "test": 220
+    },
+    "CSX": {
+      "train": 749,
+      "val": 80,
+      "test": 171
+    }
+  },
+  "rag_corpus_headlines": 44076,
+  "rag_corpus_range": [
+    "2009-07-21",
+    "2020-06-11"
+  ],
+  "max_headlines_per_event": 43
+}

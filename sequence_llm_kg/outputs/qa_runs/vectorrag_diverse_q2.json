@@ -1,0 +1,62 @@
+{
+  "question_id": 2,
+  "question_type": "event / multiple entities",
+  "question": "Which regulators approved or recommended Yescarta, on which dates, and which news articles reported these decisions?",
+  "system": "vector RAG (diverse)",
+  "retrieved": [
+    {
+      "article_id": "A06",
+      "chunk": 16,
+      "similarity": 0.4781999886035919,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThe list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union . A Marketing Authorization Application (MAA) for axicabtagene ciloleucel is currently under review with the European Medicines Agency (EMA) and potential approval is expected in the first half of 2018. Yescarta (axicabtagene ciloleucel) Pivotal Trial Results The approval of Yescarta is supported by data from the ZUMA-1 pivotal trial. In this study, 72 percent of patients treated with a single infusion of Yescarta (n=101) responded to therapy (overall response rate) including 51 percent of patients who had no detectable cancer remaining (complete remission; 95% CI: 41, 62)."
+    },
+    {
+      "article_id": "A19",
+      "chunk": 2,
+      "similarity": 0.42660000920295715,
+      "text": "[A19] 2018-12-02 | Charles Gross | Gilead's Kite Announces Two-Year Data for Yescarta in Patients With Refractory Large B-Cell Lymphoma at ASH 2018; Median Duration Of Complete Response Was Not Reached; Median Overall Survival Was Not Reached | Gilead (GILD) market impact on this trading day (2018-12-03): IIS +0, CAR -0.03%\nView the full release here: https://www.businesswire.com/news/home/20181202005058/en/ In October 2017 , Yescarta became the first chimeric antigen receptor T (CAR T) cell therapy to be approved by the U.S. Food and Drug Administration ( FDA ) for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma (PMBCL), high grade B-cell lymphoma and DLBCL arising from follicular lymphoma. Yescarta is not indicated for the treatment of patients with primary central nervous system lymphoma. The U.S."
+    },
+    {
+      "article_id": "A14",
+      "chunk": 6,
+      "similarity": 0.39959999918937683,
+      "text": "[A14] 2018-06-04 | Benzinga Newsdesk | Gilead's Kite Rports ZUMA-1 Data Suggest Patient Response To Yescarta At 3 Months Could Be Predictive Of Longer-Term Response In refractory B-Cell Lymphoma | Gilead (GILD) market impact on this trading day (2018-06-04): IIS +1, CAR +4.03%\nFood and Drug Administration ( FDA ) for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma, high grade B-cell lymphoma and DLBCL arising from follicular lymphoma. Yescarta is not indicated for the treatment of patients with primary central nervous system lymphoma. Yescarta has a Boxed Warning in its product label and an associated Risk Evaluation and Mitigation Strategy (REMS) regarding the risks of CRS and neurologic toxicities. Please see below for Important Safety Information."
+    },
+    {
+      "article_id": "A09",
+      "chunk": 1,
+      "similarity": 0.39309999346733093,
+      "text": "[A09] 2017-12-10 | Charles Gross | Gilead's Kite Announces Long-Term Data From Pivotal ZUMA-1 Study of Yescarta in Patients With Refractory Large B-cell Lymphoma at #ASH2017 | Gilead (GILD) market impact on this trading day (2017-12-11): IIS +0, CAR +2.55%\nWith a minimum follow-up of one year after a single infusion of Yescarta (median follow-up of 15.4 months), 42 percent of patients continued to respond to therapy, including 40 percent with a complete remission. Detailed results from this updated analysis were simultaneously presented at the Annual Meeting of the American Society of Hematology (ASH) in Atlanta and published in The New England Journal of Medicine . This press release features multimedia. View the full release here: http://www.businesswire.com/news/home/20171210005072/en/ Yescarta is the first chimeric antigen receptor T (CAR T) cell therapy to be approved by the U.S."
+    },
+    {
+      "article_id": "A07",
+      "chunk": 0,
+      "similarity": 0.39259999990463257,
+      "text": "[A07] 2017-10-19 | Jayson Derrick | Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug | Gilead (GILD) market impact on this trading day (2017-10-19): IIS +0, CAR -0.32%"
+    }
+  ],
+  "retrieved_articles": [
+    "A06",
+    "A07",
+    "A09",
+    "A14",
+    "A19"
+  ],
+  "context": "Retrieved passages:\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThe list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union . A Marketing Authorization Application (MAA) for axicabtagene ciloleucel is currently under review with the European Medicines Agency (EMA) and potential approval is expected in the first half of 2018. Yescarta (axicabtagene ciloleucel) Pivotal Trial Results The approval of Yescarta is supported by data from the ZUMA-1 pivotal trial. In this study, 72 percent of patients treated with a single infusion of Yescarta (n=101) responded to therapy (overall response rate) including 51 percent of patients who had no detectable cancer remaining (complete remission; 95% CI: 41, 62).\n\n[A19] 2018-12-02 | Charles Gross | Gilead's Kite Announces Two-Year Data for Yescarta in Patients With Refractory Large B-Cell Lymphoma at ASH 2018; Median Duration Of Complete Response Was Not Reached; Median Overall Survival Was Not Reached | Gilead (GILD) market impact on this trading day (2018-12-03): IIS +0, CAR -0.03%\nView the full release here: https://www.businesswire.com/news/home/20181202005058/en/ In October 2017 , Yescarta became the first chimeric antigen receptor T (CAR T) cell therapy to be approved by the U.S. Food and Drug Administration ( FDA ) for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma (PMBCL), high grade B-cell lymphoma and DLBCL arising from follicular lymphoma. Yescarta is not indicated for the treatment of patients with primary central nervous system lymphoma. The U.S.\n\n[A14] 2018-06-04 | Benzinga Newsdesk | Gilead's Kite Rports ZUMA-1 Data Suggest Patient Response To Yescarta At 3 Months Could Be Predictive Of Longer-Term Response In refractory B-Cell Lymphoma | Gilead (GILD) market impact on this trading day (2018-06-04): IIS +1, CAR +4.03%\nFood and Drug Administration ( FDA ) for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma, high grade B-cell lymphoma and DLBCL arising from follicular lymphoma. Yescarta is not indicated for the treatment of patients with primary central nervous system lymphoma. Yescarta has a Boxed Warning in its product label and an associated Risk Evaluation and Mitigation Strategy (REMS) regarding the risks of CRS and neurologic toxicities. Please see below for Important Safety Information.\n\n[A09] 2017-12-10 | Charles Gross | Gilead's Kite Announces Long-Term Data From Pivotal ZUMA-1 Study of Yescarta in Patients With Refractory Large B-cell Lymphoma at #ASH2017 | Gilead (GILD) market impact on this trading day (2017-12-11): IIS +0, CAR +2.55%\nWith a minimum follow-up of one year after a single infusion of Yescarta (median follow-up of 15.4 months), 42 percent of patients continued to respond to therapy, including 40 percent with a complete remission. Detailed results from this updated analysis were simultaneously presented at the Annual Meeting of the American Society of Hematology (ASH) in Atlanta and published in The New England Journal of Medicine . This press release features multimedia. View the full release here: http://www.businesswire.com/news/home/20171210005072/en/ Yescarta is the first chimeric antigen receptor T (CAR T) cell therapy to be approved by the U.S.\n\n[A07] 2017-10-19 | Jayson Derrick | Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug | Gilead (GILD) market impact on this trading day (2017-10-19): IIS +0, CAR -0.32%",
+  "answer": "The U.S. Food and Drug Administration (FDA) approved Yescarta on October 18, 2017, as reported in the article titled \u201cGilead Subsidiary Kite Announces FDA Approval For Yescarta\u201d (source [A06]). Subsequent news releases (sources [A07], [A09], [A14], and [A19]) also reference this FDA approval, but the original approval date remains October 18, 2017.",
+  "cited_sources": [
+    "A06",
+    "A07",
+    "A09",
+    "A14",
+    "A19"
+  ],
+  "cited_subset_of_context": true,
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  }
+}

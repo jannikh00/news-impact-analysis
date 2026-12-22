@@ -1,0 +1,140 @@
+Knowledge graph: 884 triples (ontology + instances) | gpt-oss model gpt-oss | temperature 0.0 | max_tokens 2048 | reasoning_effort low
+
+====================================================================================================
+GraphRAG question 1 (direct relationship)
+====================================================================================================
+[1] Question: Which companies or institutions has Kite Pharma partnered with?
+[2] Entities and relations identified:
+      Company          KitePharma  (matched 'Kite Pharma')
+      event types: ['PartnershipEvent']   relations: ['partnersWith']
+[3] SPARQL template: partners_of_company (direct)
+      SELECT ?partner ?partnerLabel ?event ?eventLabel ?date ?news WHERE {
+        <http://example.org/gild-kg/resource/KitePharma> fin:partnersWith ?partner .
+        ?partner rdfs:label ?partnerLabel .
+        OPTIONAL { ?event a fin:PartnershipEvent ; fin:partner <http://example.org/gild-kg/resource/KitePharma>, ?partner ;
+                   rdfs:label ?eventLabel ; fin:eventDate ?date .
+                   ?news fin:reports ?event . }
+      } ORDER BY ?date
+      -> 5 result rows
+[4] Retrieved 15 nodes and 10 relationships:
+      E08 --partner--> Pfizer   (E08 -> Pfizer)
+      E09 --partner--> Sangamo   (E09 -> Sangamo)
+      E12 --partner--> NCI   (E12 -> NCI)
+      E16 --partner--> Gadeta   (E16 -> Gadeta)
+      E18 --partner--> HiFiBiO   (E18 -> HiFiBiO)
+      News_A10 --reports--> E08   (News_A10 -> E08)
+      News_A11 --reports--> E09   (News_A11 -> E09)
+      News_A13 --reports--> E12   (News_A13 -> E12)
+      News_A16 --reports--> E16   (News_A16 -> E16)
+      News_A18 --reports--> E18   (News_A18 -> E18)
+[6] Supporting news articles (5):
+      [A10] 2018-01-18 Paul Quintaro          Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational   (press release)
+      [A11] 2018-02-22 Eddie Staley           Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cel  (press release)
+      [A13] 2018-05-15 Benzinga Newsdesk      Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With   (press release)
+      [A16] 2018-07-19 Benzinga Newsdesk      Gilead's Kite, Gadeta Report Strategic Partnership to Advance Gamma Delta T Cell  (press release)
+      [A18] 2018-10-02 Benzinga Newsdesk      Gilead Subsidiary, Kite, And HiFiBiO Therapeutics Announce Research Collaboratio  (press release)
+[7] Context for gpt-oss: 5,716 characters, 10 graph facts, 5 articles
+[8] Answer (gpt-oss):
+      Kite Pharma has partnered with Pfizer, Sangamo Therapeutics, the National Cancer Institute (NCI), Gadeta B.V., and HiFiBiO Therapeutics.
+      cited sources: ['A10', 'A11', 'A13', 'A16', 'A18']  | all cited ids were in the context: True
+
+====================================================================================================
+GraphRAG question 2 (event / multiple entities)
+====================================================================================================
+[1] Question: Which regulators approved or recommended Yescarta, on which dates, and which news articles reported these decisions?
+[2] Entities and relations identified:
+      ProductOrService Yescarta  (matched 'Yescarta')
+      event types: ['RegulatoryDecision']   relations: ['reports']
+[3] SPARQL template: events_of_product[RegulatoryDecision] (event)
+      SELECT ?event ?eventLabel ?date ?regulator ?regulatorLabel ?news ?headline ?iis ?car WHERE {
+        ?event a fin:RegulatoryDecision ; fin:relatesTo <http://example.org/gild-kg/resource/Yescarta> ; rdfs:label ?eventLabel ; fin:eventDate ?date .
+        OPTIONAL { ?event fin:decidedBy ?regulator . ?regulator rdfs:label ?regulatorLabel . }
+        ?news fin:reports ?event ; fin:headline ?headline .
+        OPTIONAL { ?event fin:isAssociatedWith ?mi . ?mi fin:iisScore ?iis ; fin:carValue ?car . }
+      } ORDER BY ?date ?news
+      -> 4 result rows
+[4] Retrieved 10 nodes and 7 relationships:
+      E05 --decidedBy--> FDA   (E05 -> FDA)
+      E15 --decidedBy--> EMA_CHMP   (E15 -> EMA_CHMP)
+      E17 --decidedBy--> EuropeanCommission   (E17 -> EuropeanCommission)
+      News_A06 --reports--> E05   (News_A06 -> E05)
+      News_A07 --reports--> E05   (News_A07 -> E05)
+      News_A15 --reports--> E15   (News_A15 -> E15)
+      News_A17 --reports--> E17   (News_A17 -> E17)
+[6] Supporting news articles (4):
+      [A06] 2017-10-18 Hal Lindon             Gilead Subsidiary Kite Announces FDA Approval For Yescarta  (press release)
+      [A07] 2017-10-19 Jayson Derrick         Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug  (headline only)
+      [A15] 2018-06-29 Seeking Alpha          Rival Novartis, Gilead CAR-T therapies win CHMP recommendations  (press release)
+      [A17] 2018-08-27 luke@benzinga.com      Gilead's Yescarta Resceives European Marketing Authorization  (press release)
+[7] Context for gpt-oss: 3,395 characters, 7 graph facts, 4 articles
+[8] Answer (gpt-oss):
+      The U.S. Food and Drug Administration (FDA) granted regular approval for Yescarta on 2017-10-18, reported by news articles A06 and A07. The European Medicines Agency’s Committee for Medicinal Products for Human Use (EMA CHMP) issued a positive recommendation for Yescarta on 2018-06-29, reported by article A15. The European Commission granted marketing authorization for Yescarta on 2018-08-27, reported by article A17.
+      cited sources: ['A06', 'A07', 'A15', 'A17']  | all cited ids were in the context: True
+
+====================================================================================================
+GraphRAG question 3 (multi-hop)
+====================================================================================================
+[1] Question: Which company developed the product whose approval was reported in the news article 'Gilead Subsidiary Kite Announces FDA Approval For Yescarta', which company acquired that developer, and what market impact was associated with the approval and with the acquisition?
+[2] Entities and relations identified:
+      news article   News_A06  "Gilead Subsidiary Kite Announces FDA Approval For Yescarta"
+      event types: ['RegulatoryDecision', 'AcquisitionEvent']   relations: ['develops', 'acquirer', 'isAssociatedWith', 'reports']
+[3] SPARQL template: news_event_product_developer_acquirer_impact (multi-hop)
+      SELECT ?news ?event ?eventLabel ?eventDate ?product ?productLabel ?developer ?developerLabel
+             ?mi1 ?iis1 ?car1 ?day1 ?acq ?acqLabel ?acqDate ?acquirer ?acquirerLabel ?mi2 ?iis2 ?car2 ?day2 ?parent WHERE {
+        BIND(<http://example.org/gild-kg/resource/News_A06> AS ?news)
+        ?news fin:reports ?event .                                   # hop 1: FinancialNews -> Event
+        ?event fin:relatesTo ?product ;                              # hop 2: Event -> ProductOrService
+               rdfs:label ?eventLabel ; fin:eventDate ?eventDate ;
+               fin:isAssociatedWith ?mi1 .                           # Event -> MarketImpact
+        ?mi1 fin:iisScore ?iis1 ; fin:carValue ?car1 ; fin:tradingDate ?day1 .
+        ?product rdfs:label ?productLabel .
+        ?developer fin:develops ?product ; rdfs:label ?developerLabel .   # hop 3: Product <- Company
+        OPTIONAL {
+          ?acq fin:acquiredCompany ?developer ;                      # hop 4: Company <- AcquisitionEvent
+               fin:acquirer ?acquirer ;                              # hop 5: AcquisitionEvent -> Company
+               rdfs:label ?acqLabel ; fin:eventDate ?acqDate ;
+               fin:isAssociatedWith ?mi2 .                           # hop 6: AcquisitionEvent -> MarketImpact
+          ?acquirer rdfs:label ?acquirerLabel .
+          ?mi2 fin:iisScore ?iis2 ; fin:carValue ?car2 ; fin:tradingDate ?day2 .
+        }
+        OPTIONAL { ?developer fin:subsidiaryOf ?parent . }
+      }
+      -> 1 result rows
+[4] Retrieved 12 nodes and 21 relationships:
+      E01 --acquiredCompany--> KitePharma   (E01 -> KitePharma)
+      E01 --acquirer--> Gilead   (E01 -> Gilead)
+      E01 --isAssociatedWith--> MI_GILD_20170828   (E01 -> MI_GILD_20170828)
+      E01 --relatesTo--> Yescarta   (E01 -> Yescarta)
+      E05 --involves--> Gilead   (E05 -> Gilead)
+      E05 --involves--> KitePharma   (E05 -> KitePharma)
+      E05 --isAssociatedWith--> MI_GILD_20171018   (E05 -> MI_GILD_20171018)
+      E05 --relatesTo--> Yescarta   (E05 -> Yescarta)
+      KitePharma --develops--> Yescarta   (KitePharma -> Yescarta)
+      KitePharma --subsidiaryOf--> Gilead   (KitePharma -> Gilead)
+      MI_GILD_20170828 --impactOn--> Gilead   (MI_GILD_20170828 -> Gilead)
+      MI_GILD_20171018 --impactOn--> Gilead   (MI_GILD_20171018 -> Gilead)
+      News_A01 --isAssociatedWith--> MI_GILD_20170828   (News_A01 -> MI_GILD_20170828)
+      News_A01 --reports--> E01   (News_A01 -> E01)
+      News_A02 --isAssociatedWith--> MI_GILD_20170828   (News_A02 -> MI_GILD_20170828)
+      News_A02 --reports--> E01   (News_A02 -> E01)
+      News_A03 --isAssociatedWith--> MI_GILD_20170828   (News_A03 -> MI_GILD_20170828)
+      News_A03 --reports--> E01   (News_A03 -> E01)
+      News_A06 --isAssociatedWith--> MI_GILD_20171018   (News_A06 -> MI_GILD_20171018)
+      News_A06 --reports--> E05   (News_A06 -> E05)
+      News_A07 --reports--> E05   (News_A07 -> E05)
+[5] Multi-hop path(s) traversed (5 relationships in the longest):
+      News_A06 --reports--> E05 [FDA approves Yescarta] --relatesTo--> Yescarta <--develops-- KitePharma [Kite Pharma] <--acquiredCompany-- E01 [Gilead agrees to acquire Kite Pharma] --acquirer--> Gilead [Gilead Sciences]
+      E05 --isAssociatedWith--> MI_GILD_20171018 (IIS +0, CAR +0.25%, 2017-10-18)
+      E01 --isAssociatedWith--> MI_GILD_20170828 (IIS +3, CAR +9.47%, 2017-08-28)
+[6] Supporting news articles (5):
+      [A01] 2017-08-28 Paul Quintaro          Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share  (press release)
+      [A02] 2017-08-28 Shanthi Rexaline       Gilead Seeks Diversification Into Immuno-oncology Space With $11.9 Billion Kite   (headline only)
+      [A03] 2017-08-28 Joel Elconin           Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma  (headline only)
+      [A06] 2017-10-18 Hal Lindon             Gilead Subsidiary Kite Announces FDA Approval For Yescarta  (press release)
+      [A07] 2017-10-19 Jayson Derrick         Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug  (headline only)
+[7] Context for gpt-oss: 4,182 characters, 21 graph facts, 5 articles
+[8] Answer (gpt-oss):
+      The product Yescarta (axicabtagene ciloleucel) was developed by Kite Pharma, which is a subsidiary of Gilead Sciences. Gilead acquired Kite Pharma in the August 2017 acquisition. The FDA approval of Yescarta reported in the news article “Gilead Subsidiary Kite Announces FDA Approval For Yescarta” was associated with a market impact of IIS 0 and a cumulative abnormal return (CAR) of +0.25% for Gilead on the trading day of the approval. The acquisition of Kite Pharma was associated with a market impact of IIS +3 and a CAR of +9.47% for Gilead on the trading day of the acquisition.
+      cited sources: ['A01', 'A06']  | all cited ids were in the context: True
+
+Saved outputs/qa_runs/graphrag_q1..q3.json

@@ -1,0 +1,195 @@
+{
+  "model": "rag",
+  "n": 1981,
+  "accuracy": 0.5618374558303887,
+  "macro_precision": 0.15777788453881111,
+  "macro_recall": 0.17075542235992675,
+  "macro_f1": 0.16013210788215265,
+  "balanced_accuracy": 0.17075542235992675,
+  "weighted_f1": 0.5720699179928851,
+  "per_class": {
+    "-3": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 29,
+      "predicted": 1
+    },
+    "-2": {
+      "precision": 0.0625,
+      "recall": 0.16326530612244897,
+      "f1": 0.0903954802259887,
+      "support": 49,
+      "predicted": 128
+    },
+    "-1": {
+      "precision": 0.09032258064516129,
+      "recall": 0.07179487179487179,
+      "f1": 0.08,
+      "support": 195,
+      "predicted": 155
+    },
+    "0": {
+      "precision": 0.7611510791366907,
+      "recall": 0.7221843003412969,
+      "f1": 0.7411558669001751,
+      "support": 1465,
+      "predicted": 1390
+    },
+    "1": {
+      "precision": 0.11152416356877323,
+      "recall": 0.16304347826086957,
+      "f1": 0.13245033112582782,
+      "support": 184,
+      "predicted": 269
+    },
+    "2": {
+      "precision": 0.07894736842105263,
+      "recall": 0.075,
+      "f1": 0.07692307692307693,
+      "support": 40,
+      "predicted": 38
+    },
+    "3": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 19,
+      "predicted": 0
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      9,
+      3,
+      13,
+      3,
+      1,
+      0
+    ],
+    [
+      1,
+      8,
+      11,
+      22,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      13,
+      14,
+      144,
+      22,
+      2,
+      0
+    ],
+    [
+      0,
+      86,
+      110,
+      1058,
+      191,
+      20,
+      0
+    ],
+    [
+      0,
+      8,
+      11,
+      126,
+      30,
+      9,
+      0
+    ],
+    [
+      0,
+      4,
+      4,
+      21,
+      8,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      6,
+      8,
+      3,
+      0
+    ]
+  ],
+  "predicted_distribution": {
+    "-3": 1,
+    "-2": 128,
+    "-1": 155,
+    "0": 1390,
+    "1": 269,
+    "2": 38,
+    "3": 0
+  },
+  "run": {
+    "generation_settings": {
+      "model": "gpt-oss",
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_tokens": 2048,
+      "reasoning_effort": "low"
+    },
+    "endpoint": "https://ellm.nrp-nautilus.io/v1",
+    "events": 1981,
+    "status_counts": {
+      "ok": 1981
+    },
+    "fallback_count": 0,
+    "retry_count": 0,
+    "llm_calls_total": 1981,
+    "finish_reasons": {
+      "stop": 1981
+    },
+    "completion_tokens_total": 124715,
+    "prompt_tokens_total": 1490688,
+    "mean_completion_tokens": 63.0,
+    "client_stats_this_run": {
+      "api_calls": 0,
+      "cache_hits": 1981,
+      "retries": 0,
+      "errors": 0
+    },
+    "retrieval": {
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "vector_store": "FAISS IndexFlatIP (exact cosine)",
+      "corpus_headlines": 44076,
+      "chunking": "one headline = one chunk, no overlap",
+      "k": 5,
+      "similarity_threshold": 0.5,
+      "near_copy_cutoff": 0.95,
+      "date_rule": "pub_date < first publication date of the target event's headlines"
+    },
+    "leakage_checks": {
+      "retrieved_total": 9617,
+      "on_or_after_target_date": 0,
+      "copies_of_target": 0,
+      "duplicates": 0,
+      "label_fields": 0,
+      "faiss_vs_bruteforce_max_abs_diff": 0.0
+    },
+    "removed_before_ranking": {
+      "removed_exact_copy_of_target": 924,
+      "removed_near_copy_of_target": 7018,
+      "removed_near_duplicate": 4596,
+      "removed_below_threshold": 4685
+    },
+    "context_cases": {
+      "context": 1961,
+      "no_relevant_earlier_headlines": 20
+    },
+    "no_context_events": 20,
+    "no_context_handling": "classified from the target headlines alone; the prompt states that no relevant earlier headline was found (otherwise identical to the RAG prompt)",
+    "mean_retrieved_per_event": 4.855
+  }
+}

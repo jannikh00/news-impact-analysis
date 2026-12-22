@@ -1,0 +1,60 @@
+{
+  "question_id": 1,
+  "question_type": "direct relationship",
+  "question": "Which companies or institutions has Kite Pharma partnered with?",
+  "system": "vector RAG (diverse)",
+  "retrieved": [
+    {
+      "article_id": "A01",
+      "chunk": 6,
+      "similarity": 0.6550999879837036,
+      "text": "[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\nWe are greatly impressed with the Kite team and what they have accomplished, and share their belief that cell therapy will be the cornerstone of treating cancer. Our similar cultures and histories of driving rapid innovation in order to bring more effective and safer products to as many patients as possible make this an excellent strategic fit.\" Research and development as well as the commercialization operations for Kite will remain based in Santa Monica, California , with product manufacturing remaining in El Segundo, California . \"From the release of our pivotal data for axi-cel, to our potential approval by the FDA , this is a year of milestones. Each and every accomplishment is a reflection of the talent that is unique to Kite."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 14,
+      "similarity": 0.6377000212669373,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThis support is designed to assure the safe and effective use of Yescarta for patients and physicians. Kite is actively working to train more than 30 additional centers with an eventual target of 70 to 90 centers across the United States . The latest information on Yescarta authorized centers is available at www.yescarta.com . In support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support."
+    },
+    {
+      "article_id": "A11",
+      "chunk": 10,
+      "similarity": 0.6132000088691711,
+      "text": "[A11] 2018-02-22 | Eddie Staley | Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cell Therapies For Cancer Treatment, Sangamo To Receive Upfront Payment Of $150M With $3.01B In Potential Milestone Payments | Gilead (GILD) market impact on this trading day (2018-02-22): IIS +0, CAR -1.83%\nThe conference call replay numbers for domestic and international callers are (855) 859-2056 and (404) 537-3406, respectively. The conference ID number for the replay is 4392918. Kite, a Gilead Company , is a biopharmaceutical company based in Santa Monica, California . Kite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com ."
+    },
+    {
+      "article_id": "A13",
+      "chunk": 6,
+      "similarity": 0.6100999712944031,
+      "text": "[A13] 2018-05-15 | Benzinga Newsdesk | Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline | Gilead (GILD) market impact on this trading day (2018-05-15): IIS +0, CAR +1.44%\n\u201cWe are proud to be at the forefront of advancing cell therapy, which we believe has the potential to transform cancer treatment,\u201d said Alessandro Riva , MD, Gilead\u2019s Executive Vice President, Oncology Therapeutics & Head, Cell Therapy. \u201cThe addition of these three new facilities and the expanded CRADA with our research collaborators at the NCI will help us bring cell therapies to more people with cancer around the world.\u201d Kite, a Gilead Company , is a biopharmaceutical company based in Santa Monica, California . Kite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com ."
+    },
+    {
+      "article_id": "A18",
+      "chunk": 7,
+      "similarity": 0.5940999984741211,
+      "text": "[A18] 2018-10-02 | Benzinga_Newsdesk | Gilead Subsidiary, Kite, And HiFiBiO Therapeutics Announce Research Collaboration o Develop Technology For The Potential Discovery Of Neoantigen-Reactive T Cell Receptors (TCRs) Cancer Treatment; HiFiBio Will Receive $10M Upfront Payment | Gilead (GILD) market impact on this trading day (2018-10-02): IIS +0, CAR -0.50%\nIn addition, HiFiBiO Therapeutics aspires to address unmet medical needs around the world through open-innovation partnerships with industry and academia. The company features a strong global footprint with cutting-edge laboratories on three continents in Cambridge, Mass. , Paris, France , and Shanghai, China . For more information, please visit www.hifibio.com . Kite, a Gilead Company , is a biopharmaceutical company based in Santa Monica, California . Kite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com ."
+    }
+  ],
+  "retrieved_articles": [
+    "A01",
+    "A06",
+    "A11",
+    "A13",
+    "A18"
+  ],
+  "context": "Retrieved passages:\n[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\nWe are greatly impressed with the Kite team and what they have accomplished, and share their belief that cell therapy will be the cornerstone of treating cancer. Our similar cultures and histories of driving rapid innovation in order to bring more effective and safer products to as many patients as possible make this an excellent strategic fit.\" Research and development as well as the commercialization operations for Kite will remain based in Santa Monica, California , with product manufacturing remaining in El Segundo, California . \"From the release of our pivotal data for axi-cel, to our potential approval by the FDA , this is a year of milestones. Each and every accomplishment is a reflection of the talent that is unique to Kite.\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThis support is designed to assure the safe and effective use of Yescarta for patients and physicians. Kite is actively working to train more than 30 additional centers with an eventual target of 70 to 90 centers across the United States . The latest information on Yescarta authorized centers is available at www.yescarta.com . In support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support.\n\n[A11] 2018-02-22 | Eddie Staley | Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cell Therapies For Cancer Treatment, Sangamo To Receive Upfront Payment Of $150M With $3.01B In Potential Milestone Payments | Gilead (GILD) market impact on this trading day (2018-02-22): IIS +0, CAR -1.83%\nThe conference call replay numbers for domestic and international callers are (855) 859-2056 and (404) 537-3406, respectively. The conference ID number for the replay is 4392918. Kite, a Gilead Company , is a biopharmaceutical company based in Santa Monica, California . Kite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com .\n\n[A13] 2018-05-15 | Benzinga Newsdesk | Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline | Gilead (GILD) market impact on this trading day (2018-05-15): IIS +0, CAR +1.44%\n\u201cWe are proud to be at the forefront of advancing cell therapy, which we believe has the potential to transform cancer treatment,\u201d said Alessandro Riva , MD, Gilead\u2019s Executive Vice President, Oncology Therapeutics & Head, Cell Therapy. \u201cThe addition of these three new facilities and the expanded CRADA with our research collaborators at the NCI will help us bring cell therapies to more people with cancer around the world.\u201d Kite, a Gilead Company , is a biopharmaceutical company based in Santa Monica, California . Kite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com .\n\n[A18] 2018-10-02 | Benzinga_Newsdesk | Gilead Subsidiary, Kite, And HiFiBiO Therapeutics Announce Research Collaboration o Develop Technology For The Potential Discovery Of Neoantigen-Reactive T Cell Receptors (TCRs) Cancer Treatment; HiFiBio Will Receive $10M Upfront Payment | Gilead (GILD) market impact on this trading day (2018-10-02): IIS +0, CAR -0.50%\nIn addition, HiFiBiO Therapeutics aspires to address unmet medical needs around the world through open-innovation partnerships with industry and academia. The company features a strong global footprint with cutting-edge laboratories on three continents in Cambridge, Mass. , Paris, France , and Shanghai, China . For more information, please visit www.hifibio.com . Kite, a Gilead Company , is a biopharmaceutical company based in Santa Monica, California . Kite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com .",
+  "answer": "Kite Pharma has partnered with Sangamo Therapeutics (to develop next\u2011generation engineered cell therapies) [A11], the National Cancer Institute (expanded collaboration to support its cell\u2011therapy pipeline) [A13], and HiFiBiO Therapeutics (research collaboration to develop technology for neoantigen\u2011reactive T\u2011cell receptors) [A18].",
+  "cited_sources": [
+    "A11",
+    "A13",
+    "A18"
+  ],
+  "cited_subset_of_context": true,
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  }
+}

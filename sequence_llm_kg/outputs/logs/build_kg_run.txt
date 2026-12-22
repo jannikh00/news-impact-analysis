@@ -1,0 +1,22 @@
+Ontology: 244 triples -> kg/ontology.ttl
+Knowledge graph: 640 triples, 102 nodes -> kg/knowledge_graph.ttl
+Nodes by class: AcquisitionEvent 3, AnalystAction 1, ClinicalTrial 2, ClinicalTrialResult 5, Company 10, Disease 6, Event 1, FinancialNews 20, MarketImpact 18, MarketReaction 1, PartnershipEvent 5, ProductOrService 10, Publisher 11, Regulator 4, RegulatoryDecision 4, ResearchInstitution 1
+Instance relations by origin:
+   103  LLM-extracted, validated
+    20  news.csv metadata
+    20  event-study data: IIS/CAR of the article's GILD trading day
+    20  event-study data: IIS/CAR of the GILD trading day of the first report
+    18  event-study data
+     6  manual
+All integrity checks passed (domain/range, sources, every event reported and linked to a market impact).
+
+Representative triples (Turtle):
+  kg:News_A06 fin:reports kg:E05 .
+  kg:E05 fin:relatesTo kg:Yescarta .
+  kg:E05 fin:decidedBy kg:FDA .
+  kg:KitePharma fin:develops kg:Yescarta .
+  kg:KitePharma fin:subsidiaryOf kg:Gilead .
+  kg:E01 fin:acquirer kg:Gilead .
+  kg:E01 fin:acquiredCompany kg:KitePharma .
+  kg:E01 fin:isAssociatedWith kg:MI_GILD_20170828 .
+  kg:MI_GILD_20170828 fin:iisScore "3"^^xsd:integer .

@@ -1,0 +1,198 @@
+{
+  "question_id": 1,
+  "question_type": "direct relationship",
+  "question": "Which companies or institutions has Kite Pharma partnered with?",
+  "system": "GraphRAG",
+  "news_linked": [],
+  "entities": {
+    "KitePharma": {
+      "class": "Company",
+      "matched": "Kite Pharma"
+    }
+  },
+  "event_intents": [
+    "PartnershipEvent"
+  ],
+  "relation_intents": [
+    "partnersWith"
+  ],
+  "template": "partners_of_company",
+  "template_kind": "direct",
+  "sparql": "SELECT ?partner ?partnerLabel ?event ?eventLabel ?date ?news WHERE {\n  <http://example.org/gild-kg/resource/KitePharma> fin:partnersWith ?partner .\n  ?partner rdfs:label ?partnerLabel .\n  OPTIONAL { ?event a fin:PartnershipEvent ; fin:partner <http://example.org/gild-kg/resource/KitePharma>, ?partner ;\n             rdfs:label ?eventLabel ; fin:eventDate ?date .\n             ?news fin:reports ?event . }\n} ORDER BY ?date",
+  "rows": [
+    {
+      "partner": "http://example.org/gild-kg/resource/Pfizer",
+      "partnerLabel": "Pfizer",
+      "event": "http://example.org/gild-kg/resource/E08",
+      "eventLabel": "Kite-Pfizer clinical collaboration on Yescarta plus utomilumab",
+      "date": "2018-01-18",
+      "news": "http://example.org/gild-kg/resource/News_A10"
+    },
+    {
+      "partner": "http://example.org/gild-kg/resource/Sangamo",
+      "partnerLabel": "Sangamo Therapeutics",
+      "event": "http://example.org/gild-kg/resource/E09",
+      "eventLabel": "Kite-Sangamo collaboration on ZFN-engineered cell therapies",
+      "date": "2018-02-22",
+      "news": "http://example.org/gild-kg/resource/News_A11"
+    },
+    {
+      "partner": "http://example.org/gild-kg/resource/NCI",
+      "partnerLabel": "National Cancer Institute (NCI)",
+      "event": "http://example.org/gild-kg/resource/E12",
+      "eventLabel": "Kite-NCI research collaboration (CRADA) on neoantigen cell therapies",
+      "date": "2018-05-15",
+      "news": "http://example.org/gild-kg/resource/News_A13"
+    },
+    {
+      "partner": "http://example.org/gild-kg/resource/Gadeta",
+      "partnerLabel": "Gadeta",
+      "event": "http://example.org/gild-kg/resource/E16",
+      "eventLabel": "Kite-Gadeta collaboration on gamma delta TCR therapies",
+      "date": "2018-07-19",
+      "news": "http://example.org/gild-kg/resource/News_A16"
+    },
+    {
+      "partner": "http://example.org/gild-kg/resource/HiFiBiO",
+      "partnerLabel": "HiFiBiO Therapeutics",
+      "event": "http://example.org/gild-kg/resource/E18",
+      "eventLabel": "Kite-HiFiBiO research collaboration on neoantigen-reactive TCRs",
+      "date": "2018-10-02",
+      "news": "http://example.org/gild-kg/resource/News_A18"
+    }
+  ],
+  "nodes": [
+    "E08",
+    "E09",
+    "E12",
+    "E16",
+    "E18",
+    "Gadeta",
+    "HiFiBiO",
+    "NCI",
+    "News_A10",
+    "News_A11",
+    "News_A13",
+    "News_A16",
+    "News_A18",
+    "Pfizer",
+    "Sangamo"
+  ],
+  "relationships": [
+    [
+      "E08",
+      "partner",
+      "Pfizer"
+    ],
+    [
+      "E09",
+      "partner",
+      "Sangamo"
+    ],
+    [
+      "E12",
+      "partner",
+      "NCI"
+    ],
+    [
+      "E16",
+      "partner",
+      "Gadeta"
+    ],
+    [
+      "E18",
+      "partner",
+      "HiFiBiO"
+    ],
+    [
+      "News_A10",
+      "reports",
+      "E08"
+    ],
+    [
+      "News_A11",
+      "reports",
+      "E09"
+    ],
+    [
+      "News_A13",
+      "reports",
+      "E12"
+    ],
+    [
+      "News_A16",
+      "reports",
+      "E16"
+    ],
+    [
+      "News_A18",
+      "reports",
+      "E18"
+    ]
+  ],
+  "paths": [],
+  "supporting_articles": [
+    {
+      "article_id": "A10",
+      "date": "2018-01-18",
+      "publisher": "Paul Quintaro",
+      "headline": "Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational Combo Of Yescarta, Pfizer's Utomilumab In Large B-Cell Lymphoma",
+      "url": "https://www.benzinga.com/news/fda/18/01/11045982/gileads-kite-pharma-reports-clinical-collaboration-to-evaluate-investigation",
+      "press_release": "https://www.gilead.com/news/news-details/2018/kite-announces-clinical-collaboration-to-evaluate-investigational-combination-of-yescarta-axicabtagene-ciloleucel-and-pfizers-utomilumab-in-large-b-cell-lymphoma",
+      "excerpt": "FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)--Jan. 18, 2018-- Kite, a Gilead Company (Nasdaq: GILD), announced it has entered into a clinical trial collaboration with Pfizer, Inc. to evaluate the safety and efficacy of the investigational combination of Yescarta\u2122 (axicabtagene ciloleucel) and Pfizer's utomilumab, a fully humanized 4-1BB agonist monoclonal antibody, in patients with refractory large B-cell lymphoma. A multi-center Phase 1/2 study sponsored by Kite is expected to begin in 2018. The results of this study will be used to evaluate options for further development of ..."
+    },
+    {
+      "article_id": "A11",
+      "date": "2018-02-22",
+      "publisher": "Eddie Staley",
+      "headline": "Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cell Therapies For Cancer Treatment, Sangamo To Receive Upfront Payment Of $150M With $3.01B In Potential Milestone Payments",
+      "url": "https://www.benzinga.com/news/contracts/18/02/11240911/gileads-kite-sangamo-therapeutics-partner-to-develop-generation-engine",
+      "press_release": "https://www.gilead.com/news/news-details/2018/kite-a-gilead-company-and-sangamo-therapeutics-announce-collaboration-to-develop-next-generation-engineered-cell-therapies-for-the-treatment-of-cancer",
+      "excerpt": "-- Kite to Receive Exclusive License to Leverage Sangamo\u2019s Gene Editing Technology in Allogeneic and Autologous Cell Therapy Programs in Oncology -- SANTA MONICA, Calif. & RICHMOND, Calif. --(BUSINESS WIRE)--Feb. 22, 2018-- Kite, a Gilead Company (Nasdaq:GILD) and Sangamo Therapeutics, Inc. (Nasdaq:SGMO) today announced the companies have entered into a worldwide collaboration using Sangamo\u2019s zinc finger nuclease (ZFN) technology platform for the development of next-generation ex vivo cell therapies in oncology. This press release features multimedia. View the full release here: http://www.bus..."
+    },
+    {
+      "article_id": "A13",
+      "date": "2018-05-15",
+      "publisher": "Benzinga Newsdesk",
+      "headline": "Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline",
+      "url": "https://www.benzinga.com/news/fda/18/05/11713233/gileads-kite-pharma-reports-new-global-facilities-expanded-collaboration-wit",
+      "press_release": "https://www.gilead.com/news/news-details/2018/kite-announces-new-worldwide-facilities-and-expanded-collaboration-with-national-cancer-institute-to-support-cell-therapy-pipeline",
+      "excerpt": "-- Facilities in the Netherlands and the United States Will Help Advance Manufacturing of Cell Therapies for People with Cancer -- SANTA MONICA, Calif. --(BUSINESS WIRE)--May 15, 2018-- Kite, a Gilead Company (Nasdaq: GILD), today announced it has leased a new facility in the Netherlands to engineer cell therapies in Europe . The 117,000 square-foot site in Hoofddorp ( SEGRO Park Amsterdam Airport ) will enable Kite to efficiently manufacture and deliver its cell therapies to people living with cancer in Europe and will provide more than 300 new jobs when fully operational in 2020. This press ..."
+    },
+    {
+      "article_id": "A16",
+      "date": "2018-07-19",
+      "publisher": "Benzinga Newsdesk",
+      "headline": "Gilead's Kite, Gadeta Report Strategic Partnership to Advance Gamma Delta T Cell Receptor Technology for Solid Tumors",
+      "url": "https://www.benzinga.com/news/18/07/12043458/gileads-kite-gadeta-report-strategic-partnership-to-advance-gamma-delta-t-cell-r",
+      "press_release": "https://www.gilead.com/news/news-details/2018/kite-and-gadeta-announce-strategic-collaboration-to-advance-gamma-delta-t-cell-receptor-technology-for-solid-tumors",
+      "excerpt": "SANTA MONICA, Calif. & UTRECHT, Netherlands --(BUSINESS WIRE)--Jul. 19, 2018-- Kite, a Gilead Company (Nasdaq: GILD), and Gadeta B.V. , a privately-held company focused on the discovery and development of novel cancer immunotherapies based on gamma delta T cell receptors (TCRs), have entered into a strategic collaboration to develop novel gamma delta TCR therapies in various cancers. Under the financial terms, Kite will provide research and development (R&D) funding for the collaboration and Gadeta will be eligible to receive future payments upon achievement of certain regulatory milestones. I..."
+    },
+    {
+      "article_id": "A18",
+      "date": "2018-10-02",
+      "publisher": "Benzinga Newsdesk",
+      "headline": "Gilead Subsidiary, Kite, And HiFiBiO Therapeutics Announce Research Collaboration o Develop Technology For The Potential Discovery Of Neoantigen-Reactive T Cell Receptors (TCRs) Cancer Treatment; HiFiBio Will Receive $10M Upfront Payment",
+      "url": "https://www.benzinga.com/general/biotech/18/10/12440387/gilead-subsidiary-kite-and-hifibio-therapeutics-announce-research-col",
+      "press_release": "https://www.gilead.com/news/news-details/2018/kite-and-hifibio-therapeutics-announce-a-research-collaboration-to-develop-technology-for-the-potential-discovery-of-neoantigen-reactive-t-cell-receptors-tcrs-for-the-treatment-of-cancer",
+      "excerpt": "SANTA MONICA, Calif. & HONG KONG --(BUSINESS WIRE)--Oct. 2, 2018-- Kite, a Gilead Company (Nasdaq: GILD), and HiFiBiO Therapeutics, a biotechnology company focused on the discovery of therapeutic antibodies through single B cell screening and analysis, announced the companies have entered into a research collaboration and license agreement to develop technology supporting the discovery of neoantigen-reactive T cell receptors (TCRs) for the potential treatment of various cancers, including solid tumors. This press release features multimedia. View the full release here: https://www.businesswire..."
+    }
+  ],
+  "context": "Knowledge-graph facts:\n- E08 [E08] --partner--> Pfizer [Pfizer]\n- E09 [E09] --partner--> Sangamo [Sangamo]\n- E12 [E12] --partner--> NCI [NCI]\n- E16 [E16] --partner--> Gadeta [Gadeta]\n- E18 [E18] --partner--> HiFiBiO [HiFiBiO]\n- News_A10 [News_A10] --reports--> E08 [E08]\n- News_A11 [News_A11] --reports--> E09 [E09]\n- News_A13 [News_A13] --reports--> E12 [E12]\n- News_A16 [News_A16] --reports--> E16 [E16]\n- News_A18 [News_A18] --reports--> E18 [E18]\n\nEvent and market-impact details:\n- E08 E08 | PartnershipEvent | 2018-01-18 | Phase 1/2 study of Yescarta combined with Pfizer's utomilumab in refractory large B-cell lymphoma, sponsored by Kite. | reported by [A10]\n- E09 E09 | PartnershipEvent | 2018-02-22 | Worldwide collaboration using Sangamo's ZFN technology for next-generation ex vivo cell therapies; $150 million upfront, up to $3.01 billion in payments. | reported by [A11]\n- E12 E12 | PartnershipEvent | 2018-05-15 | New Cooperative Research and Development Agreement with the National Cancer Institute, supported by a leased site in Gaithersburg, Maryland. | reported by [A13]\n- E16 E16 | PartnershipEvent | 2018-07-19 | Strategic collaboration on gamma delta TCR therapies; Kite funds R&D, buys equity and holds an exclusive option to acquire Gadeta. | reported by [A16]\n- E18 E18 | PartnershipEvent | 2018-10-02 | Research collaboration and license agreement; Kite holds an exclusive option to license HiFiBiO's platform for TCR-engineered T cell therapies. | reported by [A18]\n\nSupporting news articles:\n[A10] 2018-01-18 | Paul Quintaro | \"Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational Combo Of Yescarta, Pfizer's Utomilumab In Large B-Cell Lymphoma\"\n     press release excerpt: FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)--Jan. 18, 2018-- Kite, a Gilead Company (Nasdaq: GILD), announced it has entered into a clinical trial collaboration with Pfizer, Inc. to evaluate the safety and efficacy of the investigational combination of Yescarta\u2122 (axicabtagene ciloleucel) and Pfizer's utomilumab, a fully humanized 4-1BB agonist monoclonal antibody, in patients with refractory large B-cell lymphoma. A multi-center Phase 1/2 study sponsored by Kite is expected to begin in 2018. The results of this study will be used to evaluate options for further development of ...\n[A11] 2018-02-22 | Eddie Staley | \"Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cell Therapies For Cancer Treatment, Sangamo To Receive Upfront Payment Of $150M With $3.01B In Potential Milestone Payments\"\n     press release excerpt: -- Kite to Receive Exclusive License to Leverage Sangamo\u2019s Gene Editing Technology in Allogeneic and Autologous Cell Therapy Programs in Oncology -- SANTA MONICA, Calif. & RICHMOND, Calif. --(BUSINESS WIRE)--Feb. 22, 2018-- Kite, a Gilead Company (Nasdaq:GILD) and Sangamo Therapeutics, Inc. (Nasdaq:SGMO) today announced the companies have entered into a worldwide collaboration using Sangamo\u2019s zinc finger nuclease (ZFN) technology platform for the development of next-generation ex vivo cell therapies in oncology. This press release features multimedia. View the full release here: http://www.bus...\n[A13] 2018-05-15 | Benzinga Newsdesk | \"Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline\"\n     press release excerpt: -- Facilities in the Netherlands and the United States Will Help Advance Manufacturing of Cell Therapies for People with Cancer -- SANTA MONICA, Calif. --(BUSINESS WIRE)--May 15, 2018-- Kite, a Gilead Company (Nasdaq: GILD), today announced it has leased a new facility in the Netherlands to engineer cell therapies in Europe . The 117,000 square-foot site in Hoofddorp ( SEGRO Park Amsterdam Airport ) will enable Kite to efficiently manufacture and deliver its cell therapies to people living with cancer in Europe and will provide more than 300 new jobs when fully operational in 2020. This press ...\n[A16] 2018-07-19 | Benzinga Newsdesk | \"Gilead's Kite, Gadeta Report Strategic Partnership to Advance Gamma Delta T Cell Receptor Technology for Solid Tumors\"\n     press release excerpt: SANTA MONICA, Calif. & UTRECHT, Netherlands --(BUSINESS WIRE)--Jul. 19, 2018-- Kite, a Gilead Company (Nasdaq: GILD), and Gadeta B.V. , a privately-held company focused on the discovery and development of novel cancer immunotherapies based on gamma delta T cell receptors (TCRs), have entered into a strategic collaboration to develop novel gamma delta TCR therapies in various cancers. Under the financial terms, Kite will provide research and development (R&D) funding for the collaboration and Gadeta will be eligible to receive future payments upon achievement of certain regulatory milestones. I...\n[A18] 2018-10-02 | Benzinga Newsdesk | \"Gilead Subsidiary, Kite, And HiFiBiO Therapeutics Announce Research Collaboration o Develop Technology For The Potential Discovery Of Neoantigen-Reactive T Cell Receptors (TCRs) Cancer Treatment; HiFiBio Will Receive $10M Upfront Payment\"\n     press release excerpt: SANTA MONICA, Calif. & HONG KONG --(BUSINESS WIRE)--Oct. 2, 2018-- Kite, a Gilead Company (Nasdaq: GILD), and HiFiBiO Therapeutics, a biotechnology company focused on the discovery of therapeutic antibodies through single B cell screening and analysis, announced the companies have entered into a research collaboration and license agreement to develop technology supporting the discovery of neoantigen-reactive T cell receptors (TCRs) for the potential treatment of various cancers, including solid tumors. This press release features multimedia. View the full release here: https://www.businesswire...",
+  "answer": "Kite Pharma has partnered with Pfizer, Sangamo Therapeutics, the National Cancer Institute (NCI), Gadeta B.V., and HiFiBiO Therapeutics.",
+  "cited_sources": [
+    "A10",
+    "A11",
+    "A13",
+    "A16",
+    "A18"
+  ],
+  "cited_subset_of_context": true,
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  }
+}

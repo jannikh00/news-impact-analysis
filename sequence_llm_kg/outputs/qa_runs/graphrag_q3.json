@@ -1,0 +1,236 @@
+{
+  "question_id": 3,
+  "question_type": "multi-hop",
+  "question": "Which company developed the product whose approval was reported in the news article 'Gilead Subsidiary Kite Announces FDA Approval For Yescarta', which company acquired that developer, and what market impact was associated with the approval and with the acquisition?",
+  "system": "GraphRAG",
+  "news_linked": [
+    "News_A06"
+  ],
+  "entities": {},
+  "event_intents": [
+    "RegulatoryDecision",
+    "AcquisitionEvent"
+  ],
+  "relation_intents": [
+    "develops",
+    "acquirer",
+    "isAssociatedWith",
+    "reports"
+  ],
+  "template": "news_event_product_developer_acquirer_impact",
+  "template_kind": "multi-hop",
+  "sparql": "SELECT ?news ?event ?eventLabel ?eventDate ?product ?productLabel ?developer ?developerLabel\n       ?mi1 ?iis1 ?car1 ?day1 ?acq ?acqLabel ?acqDate ?acquirer ?acquirerLabel ?mi2 ?iis2 ?car2 ?day2 ?parent WHERE {\n  BIND(<http://example.org/gild-kg/resource/News_A06> AS ?news)\n  ?news fin:reports ?event .                                   # hop 1: FinancialNews -> Event\n  ?event fin:relatesTo ?product ;                              # hop 2: Event -> ProductOrService\n         rdfs:label ?eventLabel ; fin:eventDate ?eventDate ;\n         fin:isAssociatedWith ?mi1 .                           # Event -> MarketImpact\n  ?mi1 fin:iisScore ?iis1 ; fin:carValue ?car1 ; fin:tradingDate ?day1 .\n  ?product rdfs:label ?productLabel .\n  ?developer fin:develops ?product ; rdfs:label ?developerLabel .   # hop 3: Product <- Company\n  OPTIONAL {\n    ?acq fin:acquiredCompany ?developer ;                      # hop 4: Company <- AcquisitionEvent\n         fin:acquirer ?acquirer ;                              # hop 5: AcquisitionEvent -> Company\n         rdfs:label ?acqLabel ; fin:eventDate ?acqDate ;\n         fin:isAssociatedWith ?mi2 .                           # hop 6: AcquisitionEvent -> MarketImpact\n    ?acquirer rdfs:label ?acquirerLabel .\n    ?mi2 fin:iisScore ?iis2 ; fin:carValue ?car2 ; fin:tradingDate ?day2 .\n  }\n  OPTIONAL { ?developer fin:subsidiaryOf ?parent . }\n}",
+  "rows": [
+    {
+      "news": "http://example.org/gild-kg/resource/News_A06",
+      "event": "http://example.org/gild-kg/resource/E05",
+      "eventLabel": "FDA approves Yescarta",
+      "eventDate": "2017-10-18",
+      "product": "http://example.org/gild-kg/resource/Yescarta",
+      "productLabel": "Yescarta (axicabtagene ciloleucel, axi-cel)",
+      "developer": "http://example.org/gild-kg/resource/KitePharma",
+      "developerLabel": "Kite Pharma",
+      "mi1": "http://example.org/gild-kg/resource/MI_GILD_20171018",
+      "iis1": "0",
+      "car1": "0.00254",
+      "day1": "2017-10-18",
+      "acq": "http://example.org/gild-kg/resource/E01",
+      "acqLabel": "Gilead agrees to acquire Kite Pharma",
+      "acqDate": "2017-08-28",
+      "acquirer": "http://example.org/gild-kg/resource/Gilead",
+      "acquirerLabel": "Gilead Sciences",
+      "mi2": "http://example.org/gild-kg/resource/MI_GILD_20170828",
+      "iis2": "3",
+      "car2": "0.09472",
+      "day2": "2017-08-28",
+      "parent": "http://example.org/gild-kg/resource/Gilead"
+    }
+  ],
+  "nodes": [
+    "E01",
+    "E05",
+    "Gilead",
+    "KitePharma",
+    "MI_GILD_20170828",
+    "MI_GILD_20171018",
+    "News_A01",
+    "News_A02",
+    "News_A03",
+    "News_A06",
+    "News_A07",
+    "Yescarta"
+  ],
+  "relationships": [
+    [
+      "E01",
+      "acquiredCompany",
+      "KitePharma"
+    ],
+    [
+      "E01",
+      "acquirer",
+      "Gilead"
+    ],
+    [
+      "E01",
+      "isAssociatedWith",
+      "MI_GILD_20170828"
+    ],
+    [
+      "E01",
+      "relatesTo",
+      "Yescarta"
+    ],
+    [
+      "E05",
+      "involves",
+      "Gilead"
+    ],
+    [
+      "E05",
+      "involves",
+      "KitePharma"
+    ],
+    [
+      "E05",
+      "isAssociatedWith",
+      "MI_GILD_20171018"
+    ],
+    [
+      "E05",
+      "relatesTo",
+      "Yescarta"
+    ],
+    [
+      "KitePharma",
+      "develops",
+      "Yescarta"
+    ],
+    [
+      "KitePharma",
+      "subsidiaryOf",
+      "Gilead"
+    ],
+    [
+      "MI_GILD_20170828",
+      "impactOn",
+      "Gilead"
+    ],
+    [
+      "MI_GILD_20171018",
+      "impactOn",
+      "Gilead"
+    ],
+    [
+      "News_A01",
+      "isAssociatedWith",
+      "MI_GILD_20170828"
+    ],
+    [
+      "News_A01",
+      "reports",
+      "E01"
+    ],
+    [
+      "News_A02",
+      "isAssociatedWith",
+      "MI_GILD_20170828"
+    ],
+    [
+      "News_A02",
+      "reports",
+      "E01"
+    ],
+    [
+      "News_A03",
+      "isAssociatedWith",
+      "MI_GILD_20170828"
+    ],
+    [
+      "News_A03",
+      "reports",
+      "E01"
+    ],
+    [
+      "News_A06",
+      "isAssociatedWith",
+      "MI_GILD_20171018"
+    ],
+    [
+      "News_A06",
+      "reports",
+      "E05"
+    ],
+    [
+      "News_A07",
+      "reports",
+      "E05"
+    ]
+  ],
+  "paths": [
+    "News_A06 --reports--> E05 [FDA approves Yescarta] --relatesTo--> Yescarta <--develops-- KitePharma [Kite Pharma] <--acquiredCompany-- E01 [Gilead agrees to acquire Kite Pharma] --acquirer--> Gilead [Gilead Sciences]",
+    "E05 --isAssociatedWith--> MI_GILD_20171018 (IIS +0, CAR +0.25%, 2017-10-18)",
+    "E01 --isAssociatedWith--> MI_GILD_20170828 (IIS +3, CAR +9.47%, 2017-08-28)"
+  ],
+  "supporting_articles": [
+    {
+      "article_id": "A01",
+      "date": "2017-08-28",
+      "publisher": "Paul Quintaro",
+      "headline": "Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share",
+      "url": "https://www.benzinga.com/news/m-a/17/08/9981526/gilead-to-acquire-kite-pharma-for-11-9b-cash-180share",
+      "press_release": "https://www.gilead.com/news/news-details/2017/gilead-sciences-to-acquire-kite-pharma-for-119-billion",
+      "excerpt": "-- Immediately Positions Gilead as a Leader in Cell Therapy -- -- Kite's Lead CAR T Therapy Candidate, Axicabtagene Ciloleucel, Under Priority Review in the U.S. and Expedited Review in the EU -- -- Provides Broad Pipeline in Hematologic Malignances and Solid Tumors and Robust Platform for Continued Innovation -- -- Leverages Gilead's Expertise in Rapidly Advancing Therapies to Address Unmet Patient Needs -- FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)-- Gilead Sciences, Inc. (Nasdaq: GILD) and Kite Pharma, Inc. (Nasdaq: KITE) announced today that the companies have entered int..."
+    },
+    {
+      "article_id": "A02",
+      "date": "2017-08-28",
+      "publisher": "Shanthi Rexaline",
+      "headline": "Gilead Seeks Diversification Into Immuno-oncology Space With $11.9 Billion Kite Pharma Acquisition",
+      "url": "https://www.benzinga.com/general/biotech/17/08/9982043/gilead-seeks-diversification-into-immuno-oncology-space-with-11-9-bill",
+      "press_release": "",
+      "excerpt": ""
+    },
+    {
+      "article_id": "A03",
+      "date": "2017-08-28",
+      "publisher": "Joel Elconin",
+      "headline": "Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma",
+      "url": "https://www.benzinga.com/trading-ideas/technicals/17/08/9983470/juno-therapeutics-jumps-17-after-gileads-purchase-of-kite-pha",
+      "press_release": "",
+      "excerpt": ""
+    },
+    {
+      "article_id": "A06",
+      "date": "2017-10-18",
+      "publisher": "Hal Lindon",
+      "headline": "Gilead Subsidiary Kite Announces FDA Approval For Yescarta",
+      "url": "https://www.benzinga.com/general/biotech/17/10/10196833/gilead-subsidiary-kite-announces-fda-approval-for-yescarta",
+      "press_release": "https://www.gilead.com/news/news-details/2017/kites-yescarta-axicabtagene-ciloleucel-becomes-first-car-t-therapy-approved-by-the-fda-for-the-treatment-of-adult-patients-with-relapsed-or-refractory-large-b-cell-lymphoma-after-two-or-more",
+      "excerpt": "-- Manufacturing Success Rate of 99 Percent in ZUMA-1 Pivotal Trial with a Median 17 Day Turnaround Time -- FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)--Oct. 18, 2017-- Kite, a Gilead Company, (Nasdaq: GILD) today announced that the U.S. Food and Drug Administration ( FDA ) has granted regular approval to Yescarta\u2122 (axicabtagene ciloleucel), the first chimeric antigen receptor T cell (CAR T) therapy for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) n..."
+    },
+    {
+      "article_id": "A07",
+      "date": "2017-10-19",
+      "publisher": "Jayson Derrick",
+      "headline": "Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug",
+      "url": "https://www.benzinga.com/analyst-ratings/analyst-color/17/10/10200571/gileads-yescarta-cancer-treatment-approved-some-analyst",
+      "press_release": "",
+      "excerpt": ""
+    }
+  ],
+  "context": "Knowledge-graph facts:\n- E01 [E01] --acquiredCompany--> KitePharma [KitePharma]\n- E01 [E01] --acquirer--> Gilead [Gilead]\n- E01 [E01] --isAssociatedWith--> MI_GILD_20170828 [MI_GILD_20170828]\n- E01 [E01] --relatesTo--> Yescarta [Yescarta]\n- E05 [E05] --involves--> Gilead [Gilead]\n- E05 [E05] --involves--> KitePharma [KitePharma]\n- E05 [E05] --isAssociatedWith--> MI_GILD_20171018 [MI_GILD_20171018]\n- E05 [E05] --relatesTo--> Yescarta [Yescarta]\n- KitePharma [KitePharma] --develops--> Yescarta [Yescarta]\n- KitePharma [KitePharma] --subsidiaryOf--> Gilead [Gilead]\n- MI_GILD_20170828 [MI_GILD_20170828] --impactOn--> Gilead [Gilead]\n- MI_GILD_20171018 [MI_GILD_20171018] --impactOn--> Gilead [Gilead]\n- News_A01 [News_A01] --isAssociatedWith--> MI_GILD_20170828 [MI_GILD_20170828]\n- News_A01 [News_A01] --reports--> E01 [E01]\n- News_A02 [News_A02] --isAssociatedWith--> MI_GILD_20170828 [MI_GILD_20170828]\n- News_A02 [News_A02] --reports--> E01 [E01]\n- News_A03 [News_A03] --isAssociatedWith--> MI_GILD_20170828 [MI_GILD_20170828]\n- News_A03 [News_A03] --reports--> E01 [E01]\n- News_A06 [News_A06] --isAssociatedWith--> MI_GILD_20171018 [MI_GILD_20171018]\n- News_A06 [News_A06] --reports--> E05 [E05]\n- News_A07 [News_A07] --reports--> E05 [E05]\n\nEvent and market-impact details:\n- E01 E01 | AcquisitionEvent | 2017-08-28 | Definitive agreement: Gilead to acquire Kite for $180.00 per share in cash (about $11.9 billion); Kite's lead CAR T candidate axi-cel was under FDA priority review. | reported by [A01], [A02], [A03]\n- E05 E05 | RegulatoryDecision | 2017-10-18 | First CAR T therapy approved for adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy; US list price $373,000. | reported by [A06], [A07]\n- MI_GILD_20170828: Gilead (GILD) market impact on trading day 2017-08-28: IIS +3, CAR +9.47%\n- MI_GILD_20171018: Gilead (GILD) market impact on trading day 2017-10-18: IIS +0, CAR +0.25%\n\nMulti-hop paths in the graph:\n- News_A06 --reports--> E05 [FDA approves Yescarta] --relatesTo--> Yescarta <--develops-- KitePharma [Kite Pharma] <--acquiredCompany-- E01 [Gilead agrees to acquire Kite Pharma] --acquirer--> Gilead [Gilead Sciences]\n- E05 --isAssociatedWith--> MI_GILD_20171018 (IIS +0, CAR +0.25%, 2017-10-18)\n- E01 --isAssociatedWith--> MI_GILD_20170828 (IIS +3, CAR +9.47%, 2017-08-28)\n\nSupporting news articles:\n[A01] 2017-08-28 | Paul Quintaro | \"Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share\"\n     press release excerpt: -- Immediately Positions Gilead as a Leader in Cell Therapy -- -- Kite's Lead CAR T Therapy Candidate, Axicabtagene Ciloleucel, Under Priority Review in the U.S. and Expedited Review in the EU -- -- Provides Broad Pipeline in Hematologic Malignances and Solid Tumors and Robust Platform for Continued Innovation -- -- Leverages Gilead's Expertise in Rapidly Advancing Therapies to Address Unmet Patient Needs -- FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)-- Gilead Sciences, Inc. (Nasdaq: GILD) and Kite Pharma, Inc. (Nasdaq: KITE) announced today that the companies have entered int...\n[A02] 2017-08-28 | Shanthi Rexaline | \"Gilead Seeks Diversification Into Immuno-oncology Space With $11.9 Billion Kite Pharma Acquisition\"\n[A03] 2017-08-28 | Joel Elconin | \"Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma\"\n[A06] 2017-10-18 | Hal Lindon | \"Gilead Subsidiary Kite Announces FDA Approval For Yescarta\"\n     press release excerpt: -- Manufacturing Success Rate of 99 Percent in ZUMA-1 Pivotal Trial with a Median 17 Day Turnaround Time -- FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)--Oct. 18, 2017-- Kite, a Gilead Company, (Nasdaq: GILD) today announced that the U.S. Food and Drug Administration ( FDA ) has granted regular approval to Yescarta\u2122 (axicabtagene ciloleucel), the first chimeric antigen receptor T cell (CAR T) therapy for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) n...\n[A07] 2017-10-19 | Jayson Derrick | \"Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug\"",
+  "answer": "The product Yescarta (axicabtagene ciloleucel) was developed by Kite Pharma, which is a subsidiary of Gilead Sciences. Gilead acquired Kite Pharma in the August\u202f2017 acquisition. The FDA approval of Yescarta reported in the news article \u201cGilead Subsidiary Kite Announces FDA Approval For Yescarta\u201d was associated with a market impact of IIS\u202f0 and a cumulative abnormal return (CAR) of +0.25% for Gilead on the trading day of the approval. The acquisition of Kite Pharma was associated with a market impact of IIS\u202f+3 and a CAR of +9.47% for Gilead on the trading day of the acquisition.",
+  "cited_sources": [
+    "A01",
+    "A06"
+  ],
+  "cited_subset_of_context": true,
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  }
+}

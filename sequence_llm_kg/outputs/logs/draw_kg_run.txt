@@ -1,0 +1,1 @@
+wrote outputs/figures/ontology_diagram.png, kg_overview.png, kg_multihop_q3.png

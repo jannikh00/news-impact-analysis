@@ -1,0 +1,52 @@
+Corpus: 20 articles -> 165 chunks (<= 800 chars, ~150 chars sentence overlap) | sentence-transformers/all-MiniLM-L6-v2 | FAISS exact cosine | K = 5
+gpt-oss model gpt-oss | temperature 0.0 | max_tokens 2048 | reasoning_effort low  (same as GraphRAG)
+
+====================================================================================================
+Vector-RAG question 1 (direct relationship)
+====================================================================================================
+[1] Question: Which companies or institutions has Kite Pharma partnered with?
+[2] Retrieved top-5 chunks by cosine similarity (sentence-transformers/all-MiniLM-L6-v2, FAISS IndexFlatIP):
+      0.655  [A01] chunk 6: We are greatly impressed with the Kite team and what they have accomplished, and share their be
+      0.638  [A06] chunk 14: This support is designed to assure the safe and effective use of Yescarta for patients and phys
+      0.637  [A01] chunk 16: This submission comes after positive results from Kite's ZUMA-1 pivotal trial with axi-cel in p
+      0.634  [A06] chunk 15: In support of Yescarta therapy, Kite has developed Kite Konnect™, a program enabled by an integ
+      0.629  [A01] chunk 1: (Nasdaq: KITE) announced today that the companies have entered into a definitive agreement purs
+[3] Articles represented: ['A01', 'A06']
+[4] Context for gpt-oss: 4,134 characters
+[5] Answer (gpt-oss):
+      The provided context does not contain information about any companies or institutions that Kite Pharma has partnered with.
+      cited sources: []  | all cited ids were retrieved: True
+
+====================================================================================================
+Vector-RAG question 2 (event / multiple entities)
+====================================================================================================
+[1] Question: Which regulators approved or recommended Yescarta, on which dates, and which news articles reported these decisions?
+[2] Retrieved top-5 chunks by cosine similarity (sentence-transformers/all-MiniLM-L6-v2, FAISS IndexFlatIP):
+      0.478  [A06] chunk 16: The list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priorit
+      0.457  [A06] chunk 6: “With the combined innovation, talent and drive of the Kite and Gilead teams, we will rapidly a
+      0.435  [A06] chunk 18: The most common (≥ 10%) Grade 3 or higher reactions include febrile neutropenia, fever, CRS, en
+      0.427  [A19] chunk 2: View the full release here: https://www.businesswire.com/news/home/20181202005058/en/ In Octobe
+      0.426  [A06] chunk 15: In support of Yescarta therapy, Kite has developed Kite Konnect™, a program enabled by an integ
+[3] Articles represented: ['A06', 'A19']
+[4] Context for gpt-oss: 4,428 characters
+[5] Answer (gpt-oss):
+      The U.S. Food and Drug Administration (FDA) approved Yescarta on 2017-10-18, as reported in the Hal Lindon article (A06). The European Union granted Priority Medicines (PRIME) regulatory support for Yescarta (no specific date given), also mentioned in the same A06 article.
+      cited sources: ['A06']  | all cited ids were retrieved: True
+
+====================================================================================================
+Vector-RAG question 3 (multi-hop)
+====================================================================================================
+[1] Question: Which company developed the product whose approval was reported in the news article 'Gilead Subsidiary Kite Announces FDA Approval For Yescarta', which company acquired that developer, and what market impact was associated with the approval and with the acquisition?
+[2] Retrieved top-5 chunks by cosine similarity (sentence-transformers/all-MiniLM-L6-v2, FAISS IndexFlatIP):
+      0.775  [A17] chunk 9: Kite is engaged in the development of innovative cancer immunotherapies. The company is focused
+      0.752  [A06] chunk 13: In the ZUMA-1 pivotal trial, Kite demonstrated a 99 percent manufacturing success rate with a m
+      0.749  [A06] chunk 12: “Together, Gilead and Kite will accelerate studies of CAR T therapy in multiple blood cancers a
+      0.748  [A06] chunk 15: In support of Yescarta therapy, Kite has developed Kite Konnect™, a program enabled by an integ
+      0.737  [A06] chunk 4: This approval would not have been possible without the courageous commitment of patients and cl
+[3] Articles represented: ['A06', 'A17']
+[4] Context for gpt-oss: 4,072 characters
+[5] Answer (gpt-oss):
+      The product Yescarta was developed by Kite, which is a subsidiary of Gilead Sciences. The news article does not mention any company acquiring Kite, so that information is not available in the provided context. The market impact associated with the FDA approval of Yescarta was an Information Impact Score (IIS) of +0 and a cumulative abnormal return (CAR) of +0.25% on the trading day of the announcement [A06]. No market impact data is provided for an acquisition, as no acquisition is described in the context.
+      cited sources: ['A06']  | all cited ids were retrieved: True
+
+Saved outputs/qa_runs/vectorrag_q1..q3.json

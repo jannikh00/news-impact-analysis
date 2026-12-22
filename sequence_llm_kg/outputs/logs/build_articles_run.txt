@@ -1,0 +1,22 @@
+A01 2017-08-28 IIS +3  gilead.com press release   200 (cached)   7848 chars  Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share
+A02 2017-08-28 IIS +3  headline only                                0 chars  Gilead Seeks Diversification Into Immuno-oncology Space With $11.9 Bil
+A03 2017-08-28 IIS +3  headline only                                0 chars  Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma
+A04 2017-08-31 IIS +0  headline only                                0 chars  Gilead Gets An Upgrade Amid 'Game-Changing' Kite Deal
+A05 2017-09-26 IIS -2  gilead.com press release   200 (cached)   2144 chars  Gilead, Kite Pharma Report Expiration Of HSR Waiting Period
+A06 2017-10-18 IIS +0  gilead.com press release   200 (cached)   8663 chars  Gilead Subsidiary Kite Announces FDA Approval For Yescarta
+A07 2017-10-19 IIS +0  headline only                                0 chars  Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug
+A08 2017-12-07 IIS +0  gilead.com press release   200 (cached)   5108 chars  Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Desi
+A09 2017-12-10 IIS +0  gilead.com press release   200 (cached)   5238 chars  Gilead's Kite Announces Long-Term Data From Pivotal ZUMA-1 Study of Ye
+A10 2018-01-18 IIS +0  gilead.com press release   200 (cached)   2460 chars  Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Invest
+A11 2018-02-22 IIS +0  gilead.com press release   200 (cached)   4398 chars  Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engi
+A12 2018-04-18 IIS +0  headline only                                0 chars  Gilead Subsidiary Kite Acquires Certain Facilities From Astellas, No T
+A13 2018-05-15 IIS +0  gilead.com press release   200 (cached)   2908 chars  Gilead's Kite Pharma Reports New Global Facilities, Expanded Collabora
+A14 2018-06-04 IIS +1  gilead.com press release   200 (cached)   6602 chars  Gilead's Kite Rports ZUMA-1 Data Suggest Patient Response To Yescarta 
+A15 2018-06-29 IIS +0  gilead.com press release   200 (cached)   3391 chars  Rival Novartis, Gilead CAR-T therapies win CHMP recommendations
+A16 2018-07-19 IIS +0  gilead.com press release   200 (cached)   3826 chars  Gilead's Kite, Gadeta Report Strategic Partnership to Advance Gamma De
+A17 2018-08-27 IIS +0  gilead.com press release   200 (cached)   4117 chars  Gilead's Yescarta Resceives European Marketing Authorization
+A18 2018-10-02 IIS +0  gilead.com press release   200 (cached)   3383 chars  Gilead Subsidiary, Kite, And HiFiBiO Therapeutics Announce Research Co
+A19 2018-12-02 IIS +0  gilead.com press release   200 (cached)   4236 chars  Gilead's Kite Announces Two-Year Data for Yescarta in Patients With Re
+A20 2018-12-04 IIS +1  gilead.com press release   200 (cached)   3847 chars  Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in A
+
+20 articles; with press-release text: 15; headline only: 5

@@ -1,0 +1,84 @@
+{
+  "token_embedding": {
+    "type": "trained from scratch (random init, nn.Embedding)",
+    "dim": 128,
+    "scaled_by": "sqrt(d_model)"
+  },
+  "positional_embedding": "sinusoidal (fixed)",
+  "max_len": 128,
+  "encoder": {
+    "layers": 2,
+    "d_model": 128,
+    "attention_heads": 4,
+    "feedforward_dim": 256,
+    "activation": "gelu",
+    "dropout": 0.2,
+    "norm_first": true,
+    "padding": "src_key_padding_mask"
+  },
+  "classification": "masked mean pooling over non-padding tokens -> dropout -> Linear(128, 7)",
+  "optimizer": "Adam",
+  "train": {
+    "lr": 0.0005,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "max_epochs": 40,
+    "patience": 10,
+    "grad_clip": 1.0,
+    "seed": 42
+  },
+  "trainable_parameters": 1137927,
+  "class_weights": {
+    "-3": 10.4475,
+    "-2": 6.0583,
+    "-1": 1.44,
+    "0": 0.2004,
+    "1": 1.3706,
+    "2": 5.3887,
+    "3": 7.2103
+  },
+  "preprocessing": {
+    "vocab_size": 6811,
+    "train_token_types": 12203,
+    "max_len": 128,
+    "min_freq": 2,
+    "train": {
+      "events": 7167,
+      "truncated": 159,
+      "oov_rate": 0.0279,
+      "mean_len": 26.2
+    },
+    "val": {
+      "events": 876,
+      "truncated": 22,
+      "oov_rate": 0.0636,
+      "mean_len": 29.5
+    },
+    "test": {
+      "events": 1981,
+      "truncated": 78,
+      "oov_rate": 0.0751,
+      "mean_len": 35.0
+    }
+  },
+  "runs": {
+    "transformer": {
+      "epochs_run": 40,
+      "best_epoch": 30,
+      "selection": "max validation macro-F1",
+      "best_val_macro_f1": 0.18346,
+      "best_val_loss": 1.9925,
+      "train_seconds": 629.3,
+      "loss": "cross-entropy"
+    },
+    "transformer_weighted": {
+      "epochs_run": 13,
+      "best_epoch": 3,
+      "selection": "max validation macro-F1",
+      "best_val_macro_f1": 0.15062,
+      "best_val_loss": 2.00829,
+      "train_seconds": 233.7,
+      "loss": "class-weighted cross-entropy"
+    }
+  }
+}

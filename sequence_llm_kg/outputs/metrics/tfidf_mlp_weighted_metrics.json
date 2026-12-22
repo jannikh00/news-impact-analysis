@@ -1,0 +1,158 @@
+{
+  "model": "tfidf_mlp_weighted",
+  "n": 1981,
+  "accuracy": 0.607269056032307,
+  "macro_precision": 0.14032538840160494,
+  "macro_recall": 0.1940260206831071,
+  "macro_f1": 0.15624926334874661,
+  "balanced_accuracy": 0.1940260206831071,
+  "weighted_f1": 0.5862332724582746,
+  "per_class": {
+    "-3": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 29,
+      "predicted": 0
+    },
+    "-2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 49,
+      "predicted": 0
+    },
+    "-1": {
+      "precision": 0.1015625,
+      "recall": 0.2,
+      "f1": 0.13471502590673576,
+      "support": 195,
+      "predicted": 384
+    },
+    "0": {
+      "precision": 0.7557152188112345,
+      "recall": 0.7897610921501707,
+      "f1": 0.7723631508678238,
+      "support": 1465,
+      "predicted": 1531
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 184,
+      "predicted": 10
+    },
+    "2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 40,
+      "predicted": 0
+    },
+    "3": {
+      "precision": 0.125,
+      "recall": 0.3684210526315789,
+      "f1": 0.18666666666666668,
+      "support": 19,
+      "predicted": 56
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      5,
+      13,
+      0,
+      0,
+      11
+    ],
+    [
+      0,
+      0,
+      10,
+      35,
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      39,
+      149,
+      1,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      283,
+      1157,
+      8,
+      0,
+      17
+    ],
+    [
+      0,
+      0,
+      34,
+      144,
+      0,
+      0,
+      6
+    ],
+    [
+      0,
+      0,
+      11,
+      24,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      0,
+      2,
+      9,
+      1,
+      0,
+      7
+    ]
+  ],
+  "predicted_distribution": {
+    "-3": 0,
+    "-2": 0,
+    "-1": 384,
+    "0": 1531,
+    "1": 10,
+    "2": 0,
+    "3": 56
+  },
+  "run": {
+    "epochs_run": 11,
+    "best_epoch": 1,
+    "selection": "max validation macro-F1",
+    "best_val_macro_f1": 0.13158,
+    "best_val_loss": 1.94902,
+    "train_seconds": 1.1,
+    "config": {
+      "hidden": [
+        256,
+        64
+      ],
+      "dropout": 0.5,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "max_epochs": 40,
+      "patience": 10,
+      "seed": 42,
+      "grad_clip": 1000000000.0
+    },
+    "loss": "class-weighted cross-entropy"
+  }
+}

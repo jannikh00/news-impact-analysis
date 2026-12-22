@@ -1,0 +1,92 @@
+gpt-oss endpoint https://ellm.nrp-nautilus.io/v1 | model gpt-oss | temperature 0.0 | top_p 1.0 | max_tokens 2048 | reasoning_effort low
+Vector store: loaded FAISS IndexFlatIP with 44,076 headline vectors (384-d, sentence-transformers/all-MiniLM-L6-v2)
+Retrieval: sentence-transformers/all-MiniLM-L6-v2 | FAISS exact cosine | K = 5 | relevance threshold 0.5 | near-copy cutoff 0.95 | date filter: published before the event's first headline date
+  embedding 6,886 texts with sentence-transformers/all-MiniLM-L6-v2 (worker process) ...
+
+Leakage and retrieval checks:
+  retrieved headlines in total ............................ 9,617 for 1,981 events
+  published on/after the target's first headline date ...... 0  (OK)
+  published on/after the event date ........................ 0  (OK)
+  identical to a target headline ........................... 0  (OK)
+  duplicates within one context ............................ 0  (OK)
+  label fields attached to retrieved headlines ............. 0  (OK)
+  removed before ranking: exact copies of target 924, near copies (cos >= 0.95) 7,018, near-duplicates 4,596, below threshold 4,685
+  FAISS vs brute-force cosine on 25 random targets: max |diff| = 0.00e+00  (OK)
+  context cases: {'context': 1961, 'no_relevant_earlier_headlines': 20}
+  -> 20 events without relevant earlier headlines: classified from the target alone with the note 'none found'
+
+--- example RAG prompt (user message; the system prompt is identical to llm_classifier.py) ---
+Company: Broadcom (ticker AVGO)
+Headlines about the company on the news day:
+1. IBM Names Veteran James Kavanaugh as the New CFO in 2018
+2. 5 Top Stocks With Impressive Net Profit Margin
+3. Seagate (STX) Rises More Than 4%: Can the Rally Continue?
+
+Earlier related headlines retrieved from the news archive (all published before this news day; they may concern other companies; background only):
+1. [WDC, 2550 days earlier] Seagate Drops 3% On Earnings (STX)
+2. [WDC, 2900 days earlier] Seagate Technology (STX) Continues to Impress
+3. [WDC, 231 days earlier] 5 Top-Ranked Stocks with Strong Sales Growth to Buy Now
+4. [CSX, 184 days earlier] 5 Buy-Ranked Stocks Poised To Beat Earnings
+5. [WDC, 1355 days earlier] Is Seagate Technology (STX) Poised to Beat Earnings Estimates? - Analyst Blog
+
+Predict the Information Impact Score of this news day for the company's stock.
+--- end of example prompt ---
+
+  [rag]   100/1981 classified  (    21 s, api calls 95, cache hits 5, retries 0)
+  [rag]   200/1981 classified  (    42 s, api calls 195, cache hits 5, retries 0)
+  [rag]   300/1981 classified  (    64 s, api calls 296, cache hits 5, retries 0)
+  [rag]   400/1981 classified  (    85 s, api calls 395, cache hits 5, retries 0)
+  [rag]   500/1981 classified  (   108 s, api calls 495, cache hits 5, retries 0)
+  [rag]   600/1981 classified  (   130 s, api calls 595, cache hits 5, retries 0)
+  [rag]   700/1981 classified  (   154 s, api calls 695, cache hits 5, retries 0)
+  [rag]   800/1981 classified  (   176 s, api calls 795, cache hits 5, retries 0)
+  [rag]   900/1981 classified  (   198 s, api calls 895, cache hits 5, retries 0)
+  [rag]  1000/1981 classified  (   219 s, api calls 995, cache hits 5, retries 0)
+  [rag]  1100/1981 classified  (   243 s, api calls 1095, cache hits 5, retries 0)
+  [rag]  1200/1981 classified  (   266 s, api calls 1195, cache hits 5, retries 0)
+  [rag]  1300/1981 classified  (   288 s, api calls 1295, cache hits 5, retries 0)
+  [rag]  1400/1981 classified  (   313 s, api calls 1395, cache hits 5, retries 0)
+  [rag]  1500/1981 classified  (   335 s, api calls 1495, cache hits 5, retries 0)
+  [rag]  1600/1981 classified  (   358 s, api calls 1597, cache hits 5, retries 0)
+  [rag]  1700/1981 classified  (   381 s, api calls 1696, cache hits 5, retries 0)
+  [rag]  1800/1981 classified  (   465 s, api calls 1795, cache hits 5, retries 0)
+  [rag]  1900/1981 classified  (   488 s, api calls 1895, cache hits 5, retries 0)
+  [rag]  1981/1981 classified  (   641 s, api calls 1976, cache hits 5, retries 1)
+
+Sample predictions:
+  AVGO_20180112  true +0  pred +0  'IBM Names Veteran James Kavanaugh as the New CFO in 2018 | 5' -> No direct Broadcom news; likely neutral impact
+  CSX_20180112   true -1  pred -1  'Scotiabank Downgrades CSX to Sector Perform | A Warning Sign' -> Downgrade signals weaker outlook; cost‑cutting query adds uncertainty,
+  FCX_20180112   true +0  pred +0  'Freeport McMoRan Joins Elite List Of Stocks With 95-Plus Com' -> Mixed positive rating and regulatory uncertainty likely offset, result
+  FDX_20180112   true +0  pred +0  'Big Banks Fire First Salvos Of Earnings Season, And Most Res' -> General earnings season overview, no FedEx-specific news, likely neutr
+  KR_20180112    true +0  pred +0  'TD Ameritrade Index Indicates Retail Investors Are At Their ' -> Mixed, low‑impact coverage; no clear material news to move stock
+  MDT_20180112   true +0  pred +0  'K2M Looking To Move Past A Disappointing 2017 With Innovatio' -> Generic, non‑material coverage; unlikely to move stock significantly
+
+==============================================================================
+TEST RESULTS - RAG (gpt-oss + top-5 earlier headlines from FAISS)   (n = 1,981 test events, 2018)
+==============================================================================
+  valid on first try 1981, after one retry 0, fallback rule (-> 0) 0; events without context 20
+  accuracy          0.5618
+  macro-precision   0.1578
+  macro-recall      0.1708
+  macro-F1          0.1601
+  balanced accuracy 0.1708   weighted-F1 0.5721
+
+  per class      precision  recall     F1   support  predicted
+  IIS -3            0.000   0.000  0.000        29          1
+  IIS -2            0.062   0.163  0.090        49        128
+  IIS -1            0.090   0.072  0.080       195        155
+  IIS +0            0.761   0.722  0.741      1465       1390
+  IIS +1            0.112   0.163  0.132       184        269
+  IIS +2            0.079   0.075  0.077        40         38
+  IIS +3            0.000   0.000  0.000        19          0
+
+  confusion matrix (rows = observed IIS, columns = predicted IIS)
+              -3    -2    -1     0     1     2     3
+     -3        0     9     3    13     3     1     0
+     -2        1     8    11    22     7     0     0
+     -1        0    13    14   144    22     2     0
+     +0        0    86   110  1058   191    20     0
+     +1        0     8    11   126    30     9     0
+     +2        0     4     4    21     8     3     0
+     +3        0     0     2     6     8     3     0
+==============================================================================

@@ -1,0 +1,38 @@
+252 LLM-extracted candidate triples from 20 articles
+  evidence quote found in the article text: 220 (87.3%)
+  relation and types fit the ontology:      233 (92.5%)
+  verdict Y (supported): 168 (66.7%)
+  verdict P (partially supported): 38 (15.1%)
+  verdict N (not supported): 46 (18.3%)
+
+Error types (P and N):
+error_type
+invented_market_impact     21
+fabricated_evidence        14
+type_or_direction_error    11
+too_generic                 8
+off_schema                  5
+wrong_class                 4
+wrong_relation              4
+not_in_article              4
+type_error                  3
+unsupported_inference       3
+imprecise                   2
+wrong_fact                  2
+temporal_error              1
+entity_error                1
+indirect                    1
+
+Verdict share by article text source:
+review_verdict                N      P      Y
+text_source                                  
+gilead.com press release  0.125  0.149  0.726
+headline only             0.455  0.159  0.386
+
+Human sample: 40 triples (2 per article), column human_confirm
+  confirmed: 40; human verdict equals review verdict: 37 of 40
+human   N  P   Y
+review          
+N       6  0   0
+P       0  4   0
+Y       0  3  27

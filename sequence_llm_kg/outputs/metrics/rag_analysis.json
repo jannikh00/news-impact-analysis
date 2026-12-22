@@ -1,0 +1,73 @@
+{
+  "overall": {
+    "events": 1981,
+    "changed_by_rag": 362,
+    "fixed": 139,
+    "broken": 111,
+    "pred0_llm": 0.6739,
+    "pred0_rag": 0.7017,
+    "mean_abs_pred_llm": 0.416,
+    "mean_abs_pred_rag": 0.3831,
+    "changes_toward_0": 208,
+    "changes_away_from_0": 144,
+    "sign_flips": 13
+  },
+  "examples": [
+    {
+      "sample_id": "AVGO_20180118",
+      "case": "RAG fixed the LLM-only answer",
+      "IIS": -1,
+      "llm": 0,
+      "rag": -1
+    },
+    {
+      "sample_id": "FCX_20180122",
+      "case": "RAG fixed the LLM-only answer",
+      "IIS": -1,
+      "llm": 0,
+      "rag": -1
+    },
+    {
+      "sample_id": "KR_20180125",
+      "case": "RAG fixed the LLM-only answer",
+      "IIS": 1,
+      "llm": 0,
+      "rag": 1
+    },
+    {
+      "sample_id": "AVGO_20180206",
+      "case": "RAG fixed the LLM-only answer",
+      "IIS": 2,
+      "llm": 0,
+      "rag": 2
+    },
+    {
+      "sample_id": "AVGO_20180125",
+      "case": "RAG broke a correct LLM-only answer",
+      "IIS": -2,
+      "llm": -2,
+      "rag": -1
+    },
+    {
+      "sample_id": "VTRS_20180130",
+      "case": "RAG broke a correct LLM-only answer",
+      "IIS": -1,
+      "llm": -1,
+      "rag": 0
+    },
+    {
+      "sample_id": "AVGO_20180201",
+      "case": "RAG broke a correct LLM-only answer",
+      "IIS": 1,
+      "llm": 1,
+      "rag": 2
+    },
+    {
+      "sample_id": "HD_20180228",
+      "case": "RAG broke a correct LLM-only answer",
+      "IIS": -1,
+      "llm": -1,
+      "rag": 0
+    }
+  ]
+}

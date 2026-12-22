@@ -1,0 +1,55 @@
+{
+  "question_id": 2,
+  "question_type": "event / multiple entities",
+  "question": "Which regulators approved or recommended Yescarta, on which dates, and which news articles reported these decisions?",
+  "system": "vector RAG",
+  "retrieved": [
+    {
+      "article_id": "A06",
+      "chunk": 16,
+      "similarity": 0.4781999886035919,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThe list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union . A Marketing Authorization Application (MAA) for axicabtagene ciloleucel is currently under review with the European Medicines Agency (EMA) and potential approval is expected in the first half of 2018. Yescarta (axicabtagene ciloleucel) Pivotal Trial Results The approval of Yescarta is supported by data from the ZUMA-1 pivotal trial. In this study, 72 percent of patients treated with a single infusion of Yescarta (n=101) responded to therapy (overall response rate) including 51 percent of patients who had no detectable cancer remaining (complete remission; 95% CI: 41, 62)."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 6,
+      "similarity": 0.4569999873638153,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\n\u201cWith the combined innovation, talent and drive of the Kite and Gilead teams, we will rapidly advance cell therapy research and aim to bring new options to patients with many other types of cancer.\u201d Yescarta has a Boxed Warning in its product label regarding the risks of cytokine release syndrome (CRS) and neurologic toxicities. A Risk Evaluation and Mitigation Strategy (REMS) has been approved by the FDA for Yescarta. The REMS program will inform and educate healthcare professionals about the risks associated with Yescarta therapy. Training and certification on the REMS program will be an integral part of the final authorization for centers offering Yescarta. Additional information about the REMS program can be found at www.yescartarems.com ."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 18,
+      "similarity": 0.43549999594688416,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThe most common (\u2265 10%) Grade 3 or higher reactions include febrile neutropenia, fever, CRS, encephalopathy, infections-pathogen unspecified, hypotension, hypoxia and lung infections. Serious adverse reactions occurred in 52% of patients and included CRS, neurologic toxicity, prolonged cytopenias (including neutropenia, thrombocytopenia and anemia), and serious infections. Fatal cases of CRS and neurologic toxicity occurred. FDA approved Yescarta with a Risk Evaluation and Mitigation Strategy."
+    },
+    {
+      "article_id": "A19",
+      "chunk": 2,
+      "similarity": 0.42660000920295715,
+      "text": "[A19] 2018-12-02 | Charles Gross | Gilead's Kite Announces Two-Year Data for Yescarta in Patients With Refractory Large B-Cell Lymphoma at ASH 2018; Median Duration Of Complete Response Was Not Reached; Median Overall Survival Was Not Reached | Gilead (GILD) market impact on this trading day (2018-12-03): IIS +0, CAR -0.03%\nView the full release here: https://www.businesswire.com/news/home/20181202005058/en/ In October 2017 , Yescarta became the first chimeric antigen receptor T (CAR T) cell therapy to be approved by the U.S. Food and Drug Administration ( FDA ) for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma (PMBCL), high grade B-cell lymphoma and DLBCL arising from follicular lymphoma. Yescarta is not indicated for the treatment of patients with primary central nervous system lymphoma. The U.S."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 15,
+      "similarity": 0.4262000024318695,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support. Healthcare providers and patients can reach Kite Konnect at www.KiteKonnect.com or 1-844-454-KITE (1-844-454-5483). The list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union ."
+    }
+  ],
+  "retrieved_articles": [
+    "A06",
+    "A19"
+  ],
+  "context": "Retrieved passages:\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThe list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union . A Marketing Authorization Application (MAA) for axicabtagene ciloleucel is currently under review with the European Medicines Agency (EMA) and potential approval is expected in the first half of 2018. Yescarta (axicabtagene ciloleucel) Pivotal Trial Results The approval of Yescarta is supported by data from the ZUMA-1 pivotal trial. In this study, 72 percent of patients treated with a single infusion of Yescarta (n=101) responded to therapy (overall response rate) including 51 percent of patients who had no detectable cancer remaining (complete remission; 95% CI: 41, 62).\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\n\u201cWith the combined innovation, talent and drive of the Kite and Gilead teams, we will rapidly advance cell therapy research and aim to bring new options to patients with many other types of cancer.\u201d Yescarta has a Boxed Warning in its product label regarding the risks of cytokine release syndrome (CRS) and neurologic toxicities. A Risk Evaluation and Mitigation Strategy (REMS) has been approved by the FDA for Yescarta. The REMS program will inform and educate healthcare professionals about the risks associated with Yescarta therapy. Training and certification on the REMS program will be an integral part of the final authorization for centers offering Yescarta. Additional information about the REMS program can be found at www.yescartarems.com .\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThe most common (\u2265 10%) Grade 3 or higher reactions include febrile neutropenia, fever, CRS, encephalopathy, infections-pathogen unspecified, hypotension, hypoxia and lung infections. Serious adverse reactions occurred in 52% of patients and included CRS, neurologic toxicity, prolonged cytopenias (including neutropenia, thrombocytopenia and anemia), and serious infections. Fatal cases of CRS and neurologic toxicity occurred. FDA approved Yescarta with a Risk Evaluation and Mitigation Strategy.\n\n[A19] 2018-12-02 | Charles Gross | Gilead's Kite Announces Two-Year Data for Yescarta in Patients With Refractory Large B-Cell Lymphoma at ASH 2018; Median Duration Of Complete Response Was Not Reached; Median Overall Survival Was Not Reached | Gilead (GILD) market impact on this trading day (2018-12-03): IIS +0, CAR -0.03%\nView the full release here: https://www.businesswire.com/news/home/20181202005058/en/ In October 2017 , Yescarta became the first chimeric antigen receptor T (CAR T) cell therapy to be approved by the U.S. Food and Drug Administration ( FDA ) for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) not otherwise specified, primary mediastinal large B-cell lymphoma (PMBCL), high grade B-cell lymphoma and DLBCL arising from follicular lymphoma. Yescarta is not indicated for the treatment of patients with primary central nervous system lymphoma. The U.S.\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support. Healthcare providers and patients can reach Kite Konnect at www.KiteKonnect.com or 1-844-454-KITE (1-844-454-5483). The list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union .",
+  "answer": "The U.S. Food and Drug Administration (FDA) approved Yescarta on 2017-10-18, as reported in the Hal Lindon article (A06). The European Union granted Priority Medicines (PRIME) regulatory support for Yescarta (no specific date given), also mentioned in the same A06 article.",
+  "cited_sources": [
+    "A06"
+  ],
+  "cited_subset_of_context": true,
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  }
+}

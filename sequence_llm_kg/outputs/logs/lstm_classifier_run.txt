@@ -1,0 +1,158 @@
+Preprocessing / tokenization example (test event FCX_20180112):
+  raw headlines : Freeport McMoRan Joins Elite List Of Stocks With 95-Plus Composite Rating | Indonesia lays groundwork for local control of Freeport's Grasberg mine
+  cleaned text  : freeport mcmoran joins elite list of stocks with numtoken plus composite rating | indonesia lays groundwork for local control of freeport s grasberg m
+  tokens        : ['freeport', 'mcmoran', 'joins', 'elite', 'list', 'of', 'stocks', 'with', 'numtoken', 'plus', 'composite', 'rating', '<sep>', 'indonesia', 'lays', 'groundwork', 'for', 'local', 'control', 'of', 'freeport', 'grasberg', 'mine']
+  token ids     : [2383, 3623, 3175, 1, 3431, 4067, 5718, 6686, 4030, 4450, 1235, 4780, 2, 2949, 1, 1, 2333, 3455, 1317, 4067, 2383, 2556, 3735]
+Vocabulary (training events only, min freq 2): 6,811 ids (incl. <pad>, <unk>, <sep>) from 12,203 token types
+  train events 7,167  mean length  26.2  truncated at 128: 159  OOV rate 0.028
+  val   events   876  mean length  29.5  truncated at 128:  22  OOV rate 0.064
+  test  events 1,981  mean length  35.0  truncated at 128:  78  OOV rate 0.075
+
+Training LSTM  (972,039 trainable parameters)
+  [lstm] epoch  1  train loss 1.2678  val loss 1.1041  val acc 0.701  val macro-F1 0.118  *
+  [lstm] epoch  2  train loss 1.0317  val loss 1.0936  val acc 0.701  val macro-F1 0.118  *
+  [lstm] epoch  3  train loss 1.0206  val loss 1.0805  val acc 0.701  val macro-F1 0.118  *
+  [lstm] epoch  4  train loss 1.0086  val loss 1.0758  val acc 0.701  val macro-F1 0.118  *
+  [lstm] epoch  5  train loss 0.9988  val loss 1.0801  val acc 0.701  val macro-F1 0.118
+  [lstm] epoch  6  train loss 0.9861  val loss 1.0898  val acc 0.701  val macro-F1 0.118
+  [lstm] epoch  7  train loss 0.9721  val loss 1.0962  val acc 0.701  val macro-F1 0.118
+  [lstm] epoch  8  train loss 0.9588  val loss 1.1020  val acc 0.701  val macro-F1 0.118
+  [lstm] epoch  9  train loss 0.9404  val loss 1.1094  val acc 0.701  val macro-F1 0.118
+  [lstm] epoch 10  train loss 0.9339  val loss 1.1054  val acc 0.700  val macro-F1 0.118
+  [lstm] epoch 11  train loss 0.9100  val loss 1.1253  val acc 0.699  val macro-F1 0.118
+  [lstm] epoch 12  train loss 0.8939  val loss 1.1563  val acc 0.694  val macro-F1 0.120  *
+  [lstm] epoch 13  train loss 0.8678  val loss 1.1664  val acc 0.686  val macro-F1 0.138  *
+  [lstm] epoch 14  train loss 0.8422  val loss 1.1979  val acc 0.692  val macro-F1 0.120
+  [lstm] epoch 15  train loss 0.8188  val loss 1.2127  val acc 0.683  val macro-F1 0.122
+  [lstm] epoch 16  train loss 0.7848  val loss 1.3068  val acc 0.680  val macro-F1 0.140  *
+  [lstm] epoch 17  train loss 0.7448  val loss 1.3310  val acc 0.678  val macro-F1 0.148  *
+  [lstm] epoch 18  train loss 0.6993  val loss 1.3753  val acc 0.651  val macro-F1 0.150  *
+  [lstm] epoch 19  train loss 0.6685  val loss 1.4151  val acc 0.655  val macro-F1 0.126
+  [lstm] epoch 20  train loss 0.6266  val loss 1.4690  val acc 0.640  val macro-F1 0.147
+  [lstm] epoch 21  train loss 0.5940  val loss 1.5267  val acc 0.642  val macro-F1 0.133
+  [lstm] epoch 22  train loss 0.5544  val loss 1.6311  val acc 0.643  val macro-F1 0.128
+  [lstm] epoch 23  train loss 0.5236  val loss 1.6822  val acc 0.618  val macro-F1 0.148
+  [lstm] epoch 24  train loss 0.4861  val loss 1.7952  val acc 0.648  val macro-F1 0.157  *
+  [lstm] epoch 25  train loss 0.4471  val loss 1.8411  val acc 0.632  val macro-F1 0.142
+  [lstm] epoch 26  train loss 0.4288  val loss 1.8437  val acc 0.623  val macro-F1 0.163  *
+  [lstm] epoch 27  train loss 0.4045  val loss 1.8929  val acc 0.624  val macro-F1 0.170  *
+  [lstm] epoch 28  train loss 0.3769  val loss 1.9704  val acc 0.624  val macro-F1 0.162
+  [lstm] epoch 29  train loss 0.3536  val loss 2.0207  val acc 0.642  val macro-F1 0.149
+  [lstm] epoch 30  train loss 0.3409  val loss 2.0920  val acc 0.636  val macro-F1 0.166
+  [lstm] epoch 31  train loss 0.3129  val loss 2.1352  val acc 0.624  val macro-F1 0.163
+  [lstm] epoch 32  train loss 0.3022  val loss 2.2620  val acc 0.629  val macro-F1 0.163
+  [lstm] epoch 33  train loss 0.2836  val loss 2.2780  val acc 0.624  val macro-F1 0.157
+  [lstm] epoch 34  train loss 0.2658  val loss 2.2700  val acc 0.610  val macro-F1 0.155
+  [lstm] epoch 35  train loss 0.2498  val loss 2.5488  val acc 0.650  val macro-F1 0.143
+  [lstm] epoch 36  train loss 0.2469  val loss 2.4010  val acc 0.615  val macro-F1 0.168
+  [lstm] epoch 37  train loss 0.2231  val loss 2.3488  val acc 0.628  val macro-F1 0.150
+  -> best epoch 27 of 37 (211.8 s)
+
+Training LSTM, class-weighted  (972,039 trainable parameters)
+  [lstm_weighted] epoch  1  train loss 1.9543  val loss 1.9600  val acc 0.196  val macro-F1 0.101  *
+  [lstm_weighted] epoch  2  train loss 1.9121  val loss 1.9618  val acc 0.204  val macro-F1 0.100
+  [lstm_weighted] epoch  3  train loss 1.8745  val loss 1.9739  val acc 0.268  val macro-F1 0.120  *
+  [lstm_weighted] epoch  4  train loss 1.8347  val loss 1.9968  val acc 0.345  val macro-F1 0.126  *
+  [lstm_weighted] epoch  5  train loss 1.7776  val loss 1.9799  val acc 0.223  val macro-F1 0.112
+  [lstm_weighted] epoch  6  train loss 1.7140  val loss 2.0337  val acc 0.266  val macro-F1 0.126  *
+  [lstm_weighted] epoch  7  train loss 1.6393  val loss 2.1556  val acc 0.265  val macro-F1 0.109
+  [lstm_weighted] epoch  8  train loss 1.5771  val loss 2.2208  val acc 0.255  val macro-F1 0.106
+  [lstm_weighted] epoch  9  train loss 1.4896  val loss 2.2843  val acc 0.258  val macro-F1 0.125
+  [lstm_weighted] epoch 10  train loss 1.4063  val loss 2.4116  val acc 0.280  val macro-F1 0.120
+  [lstm_weighted] epoch 11  train loss 1.3477  val loss 2.5657  val acc 0.234  val macro-F1 0.112
+  [lstm_weighted] epoch 12  train loss 1.2841  val loss 2.5870  val acc 0.215  val macro-F1 0.110
+  [lstm_weighted] epoch 13  train loss 1.1798  val loss 2.7890  val acc 0.220  val macro-F1 0.127  *
+  [lstm_weighted] epoch 14  train loss 1.1431  val loss 2.7829  val acc 0.227  val macro-F1 0.115
+  [lstm_weighted] epoch 15  train loss 1.0883  val loss 3.0360  val acc 0.312  val macro-F1 0.129  *
+  [lstm_weighted] epoch 16  train loss 1.0380  val loss 3.1819  val acc 0.280  val macro-F1 0.130  *
+  [lstm_weighted] epoch 17  train loss 0.9651  val loss 3.3242  val acc 0.224  val macro-F1 0.112
+  [lstm_weighted] epoch 18  train loss 0.9405  val loss 3.5206  val acc 0.228  val macro-F1 0.121
+  [lstm_weighted] epoch 19  train loss 0.8999  val loss 3.5048  val acc 0.342  val macro-F1 0.141  *
+  [lstm_weighted] epoch 20  train loss 0.8270  val loss 3.3614  val acc 0.276  val macro-F1 0.129
+  [lstm_weighted] epoch 21  train loss 0.7877  val loss 3.6649  val acc 0.256  val macro-F1 0.119
+  [lstm_weighted] epoch 22  train loss 0.7506  val loss 3.8866  val acc 0.257  val macro-F1 0.120
+  [lstm_weighted] epoch 23  train loss 0.7269  val loss 4.1955  val acc 0.269  val macro-F1 0.118
+  [lstm_weighted] epoch 24  train loss 0.7101  val loss 4.1919  val acc 0.317  val macro-F1 0.132
+  [lstm_weighted] epoch 25  train loss 0.6691  val loss 4.2092  val acc 0.370  val macro-F1 0.143  *
+  [lstm_weighted] epoch 26  train loss 0.6798  val loss 4.3791  val acc 0.312  val macro-F1 0.133
+  [lstm_weighted] epoch 27  train loss 0.6409  val loss 4.2931  val acc 0.333  val macro-F1 0.139
+  [lstm_weighted] epoch 28  train loss 0.6073  val loss 4.5686  val acc 0.267  val macro-F1 0.124
+  [lstm_weighted] epoch 29  train loss 0.6005  val loss 4.3599  val acc 0.341  val macro-F1 0.125
+  [lstm_weighted] epoch 30  train loss 0.5473  val loss 4.6818  val acc 0.316  val macro-F1 0.129
+  [lstm_weighted] epoch 31  train loss 0.5437  val loss 4.5961  val acc 0.354  val macro-F1 0.142
+  [lstm_weighted] epoch 32  train loss 0.5097  val loss 4.8499  val acc 0.395  val macro-F1 0.151  *
+  [lstm_weighted] epoch 33  train loss 0.4904  val loss 4.5716  val acc 0.325  val macro-F1 0.139
+  [lstm_weighted] epoch 34  train loss 0.4548  val loss 5.0292  val acc 0.350  val macro-F1 0.144
+  [lstm_weighted] epoch 35  train loss 0.4372  val loss 5.3743  val acc 0.366  val macro-F1 0.147
+  [lstm_weighted] epoch 36  train loss 0.4348  val loss 5.0293  val acc 0.381  val macro-F1 0.156  *
+  [lstm_weighted] epoch 37  train loss 0.3888  val loss 5.1542  val acc 0.376  val macro-F1 0.142
+  [lstm_weighted] epoch 38  train loss 0.3966  val loss 5.4280  val acc 0.451  val macro-F1 0.148
+  [lstm_weighted] epoch 39  train loss 0.3690  val loss 5.3654  val acc 0.429  val macro-F1 0.154
+  [lstm_weighted] epoch 40  train loss 0.3743  val loss 5.4353  val acc 0.463  val macro-F1 0.160  *
+  -> best epoch 40 of 40 (226.2 s)
+
+==============================================================================
+TEST RESULTS - LSTM (plain cross-entropy)   (n = 1,981 test events, 2018)
+==============================================================================
+  accuracy          0.6426
+  macro-precision   0.1767
+  macro-recall      0.1604
+  macro-F1          0.1633
+  balanced accuracy 0.1604   weighted-F1 0.6148
+
+  per class      precision  recall     F1   support  predicted
+  IIS -3            0.111   0.034  0.053        29          9
+  IIS -2            0.115   0.061  0.080        49         26
+  IIS -1            0.103   0.092  0.098       195        174
+  IIS +0            0.763   0.842  0.801      1465       1618
+  IIS +1            0.144   0.092  0.113       184        118
+  IIS +2            0.000   0.000  0.000        40         21
+  IIS +3            0.000   0.000  0.000        19         15
+
+  confusion matrix (rows = observed IIS, columns = predicted IIS)
+              -3    -2    -1     0     1     2     3
+     -3        1     1     4    14     4     1     4
+     -2        1     3     5    38     1     1     0
+     -1        0     6    18   156     9     4     2
+     +0        4    11   118  1234    80    13     5
+     +1        1     4    23   135    17     2     2
+     +2        1     1     3    29     4     0     2
+     +3        1     0     3    12     3     0     0
+==============================================================================
+
+==============================================================================
+TEST RESULTS - LSTM (class-weighted cross-entropy)   (n = 1,981 test events, 2018)
+==============================================================================
+  accuracy          0.4538
+  macro-precision   0.1710
+  macro-recall      0.1790
+  macro-F1          0.1670
+  balanced accuracy 0.1790   weighted-F1 0.5041
+
+  per class      precision  recall     F1   support  predicted
+  IIS -3            0.059   0.069  0.063        29         34
+  IIS -2            0.070   0.061  0.065        49         43
+  IIS -1            0.103   0.205  0.137       195        388
+  IIS +0            0.757   0.553  0.639      1465       1070
+  IIS +1            0.110   0.212  0.145       184        353
+  IIS +2            0.061   0.100  0.075        40         66
+  IIS +3            0.037   0.053  0.043        19         27
+
+  confusion matrix (rows = observed IIS, columns = predicted IIS)
+              -3    -2    -1     0     1     2     3
+     -3        2     1     2     9    10     1     4
+     -2        2     3     7    25    10     1     1
+     -1        4     2    40   106    37     4     2
+     +0       22    31   294   810   242    49    17
+     +1        2     5    34    96    39     6     2
+     +2        1     1    10    16     8     4     0
+     +3        1     0     1     8     7     1     1
+==============================================================================
+
+Same 1,981 test events - LSTM next to the TF-IDF baseline:
+             model  accuracy  macro_precision  macro_recall  macro_f1
+          majority    0.7395           0.1056        0.1429    0.1215
+         tfidf_mlp    0.6719           0.2401        0.1845    0.1948
+tfidf_mlp_weighted    0.6073           0.1403        0.1940    0.1562
+              lstm    0.6426           0.1767        0.1604    0.1633
+     lstm_weighted    0.4538           0.1710        0.1790    0.1670
