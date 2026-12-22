@@ -8,7 +8,7 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 
-# Supplied news archive and large generated datasets (see docs/data-feasibility.md)
+# News archive and large generated datasets (see docs/data-feasibility.md)
 pipeline/datasets/news_datasets.zip
 pipeline/datasets/analyst_ratings.csv
 pipeline/datasets/headlines.csv

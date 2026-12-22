@@ -1,4 +1,4 @@
-"""Milestone A: timezone-offset evidence and ticker-alias coverage.
+"""Timezone-offset evidence and ticker-alias coverage.
 
 1. Tests whether the fixed ``-04:00`` offsets in ``analyst_ratings.csv`` are
    true instants or mislabeled New York wall-clock times, by comparing the
@@ -19,7 +19,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-PIPELINE = ROOT / "pipeline" if (ROOT / "pipeline").exists() else ROOT  # repo layout, or the course's Assignment_3/
+PIPELINE = ROOT / "pipeline"
 DATASETS = PIPELINE / "datasets"
 OUT = ROOT / "results" / "feasibility" / "timestamps_aliases.json"
 RECURRING = {

@@ -1,4 +1,4 @@
-"""Milestone D: choose the MLP training settings on the validation tail.
+"""Choose the MLP training settings on the validation tail.
 
 The vectorizers used by 3_classify.py and 4_regression.py are fit on all
 training text (inner part plus validation tail). For tuning, that would let the
@@ -30,7 +30,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-PIPELINE = ROOT / "pipeline" if (ROOT / "pipeline").exists() else ROOT  # repo layout, or the course's Assignment_3/
+PIPELINE = ROOT / "pipeline"
 sys.path.insert(0, str(PIPELINE))
 sys.path.insert(0, str(ROOT / "tests"))
 from conftest import load_script  # noqa: E402

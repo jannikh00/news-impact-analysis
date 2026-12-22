@@ -27,7 +27,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-PIPELINE = ROOT / "pipeline" if (ROOT / "pipeline").exists() else ROOT
+PIPELINE = ROOT / "pipeline"
 sys.path.insert(0, str(PIPELINE))
 from utils import DEFAULT_DATA_DIR, DEFAULT_OUT_DIR, clean_text  # noqa: E402
 

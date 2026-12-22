@@ -1,4 +1,4 @@
-"""Milestone A: prototype prices and market capitalization for a few companies.
+"""Prototype prices and market capitalization for a few companies.
 
 Downloads daily OHLC/adjusted prices from Yahoo Finance for a small ticker
 sample plus the S&P 500 index (stored as ``^sp500``), then compares three
@@ -9,7 +9,7 @@ market-capitalization methods:
                     (as reported, ~2009+). Only runs when the environment
                     variable SEC_USER_AGENT is set ("Name email@example.com"),
                     because the SEC rejects requests without a contact.
-3. ``ratio``      - the assignment's fallback: current market cap scaled by
+3. ``ratio``      - the fallback: current market cap scaled by
                     split-adjusted close_t / close_today (constant share count).
 
 Yahoo's ``Close`` is split-adjusted to today's share basis, while reported
