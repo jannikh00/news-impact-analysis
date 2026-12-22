@@ -1,4 +1,4 @@
-"""Prepare news.csv and historical_prices.csv from the supplied news and Yahoo/SEC data.
+"""Prepare news.csv and historical_prices.csv from the raw news archive and Yahoo/SEC data.
 
 News: streams both files out of ``news_datasets.zip``, normalizes the headers
 (``stock -> symbol``, ``url -> URL``, drops the unnamed index), drops rows whose

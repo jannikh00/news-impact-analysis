@@ -1,4 +1,4 @@
-"""Milestone A: chunked profile of the two supplied news datasets.
+"""Chunked profile of the two raw news datasets.
 
 Streams each CSV directly out of ``news_datasets.zip`` (no extracted copy) and
 writes a JSON profile plus a few small CSV tables to ``results/feasibility/``.
@@ -18,7 +18,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-PIPELINE = ROOT / "pipeline" if (ROOT / "pipeline").exists() else ROOT  # repo layout, or the course's Assignment_3/
+PIPELINE = ROOT / "pipeline"
 DEFAULT_ZIP = PIPELINE / "datasets" / "news_datasets.zip"
 DEFAULT_SP500 = PIPELINE / "datasets" / "sp500.csv"
 OUT_DIR = ROOT / "results" / "feasibility"

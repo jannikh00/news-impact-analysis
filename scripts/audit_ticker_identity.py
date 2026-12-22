@@ -1,4 +1,4 @@
-"""Milestone C: flag ticker-years whose headlines rarely name the current company.
+"""Flag ticker-years whose headlines rarely name the current company.
 
 A ticker can be reused: before 2021 ``COR`` was CoreSite Realty, while Yahoo's
 ``COR`` history (and today's S&P 500 member) is Cencora. Such news would be
@@ -22,7 +22,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-PIPELINE = ROOT / "pipeline" if (ROOT / "pipeline").exists() else ROOT  # repo layout, or the course's Assignment_3/
+PIPELINE = ROOT / "pipeline"
 sys.path.insert(0, str(PIPELINE))
 from prepare_data import NEWS_FILES, load_universe  # noqa: E402
 

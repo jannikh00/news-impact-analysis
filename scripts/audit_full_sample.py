@@ -1,4 +1,4 @@
-"""Milestone C: coverage, exclusion and split audit of the full event dataset.
+"""Coverage, exclusion and split audit of the full event dataset.
 
 Reads the manifests and tables written by prepare_data.py and pipeline scripts
 1-2 and writes to ``results/full_sample/``:
@@ -23,7 +23,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-PIPELINE = ROOT / "pipeline" if (ROOT / "pipeline").exists() else ROOT  # repo layout, or the course's Assignment_3/
+PIPELINE = ROOT / "pipeline"
 sys.path.insert(0, str(PIPELINE))
 from utils import DEFAULT_DATA_DIR, DEFAULT_OUT_DIR, MARKET_SYMBOL, write_json  # noqa: E402
 
