@@ -1,0 +1,46 @@
+==============================================================================
+Shared top-10 dataset (company-day events, pipeline labels and split)
+==============================================================================
+Top 10 companies by headline count in news.csv:
+  KR (5,057), GILD (4,938), VTRS (4,416), MDT (4,414), HD (4,409), FDX (4,356), FCX (4,252), WDC (4,176), AVGO (4,130), CSX (3,928)
+  note: VTRS carries Mylan (MYL) headlines through the pipeline's alias mapping in ticker_aliases.csv
+
+Match check (headline -> company-day event -> IIS):
+  rebuilt_events                              15,181
+  pipeline_events_top10                       15,181
+  rebuilt_events_without_pipeline_label            0
+  pipeline_events_not_rebuilt                      0
+  text_identical_to_pipeline                  15,181
+  n_headlines_identical_to_pipeline           15,181
+  impacts_duplicate_keys                           0
+  split_events_joined_to_one_impact_row       10,024
+  split_events_iis_equal_to_impacts           10,024
+
+Headline accounting (every top-10 headline in exactly one place):
+  top10_headlines_in_news_csv                 44,076
+  in_inner_train                              19,182
+  in_excluded_outside_period                  15,517
+  in_test                                      6,886
+  in_validation                                2,393
+  in_excluded_window_beyond_period                39
+  in_excluded_window_crosses_test                 35
+  in_excluded_window_crosses_validation           24
+
+Split (chronological, pipeline partitions reused):
+  train  2012-01-03 .. 2017-06-30   events  7,167   headlines 19,182
+  val    2017-07-06 .. 2018-01-09   events    876   headlines  2,393
+  test   2018-01-12 .. 2018-12-27   events  1,981   headlines  6,886
+
+IIS distribution (events):
+split  train  val  test
+IIS                    
+-3        98   18    29
+-2       169   26    49
+-1       711   92   195
+ 0      5110  614  1465
+ 1       747   89   184
+ 2       190   24    40
+ 3       142   13    19
+
+RAG corpus: 44,076 headlines, 2009-07-21 .. 2020-06-11
+All match checks passed.

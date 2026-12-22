@@ -1,0 +1,52 @@
+Corpus: 20 articles -> 165 chunks (<= 800 chars, ~150 chars sentence overlap) | sentence-transformers/all-MiniLM-L6-v2 | FAISS exact cosine | K = 5
+gpt-oss model gpt-oss | temperature 0.0 | max_tokens 2048 | reasoning_effort low  (same as GraphRAG)
+
+====================================================================================================
+Vector-RAG (diverse: 1 chunk per article) question 1 (direct relationship)
+====================================================================================================
+[1] Question: Which companies or institutions has Kite Pharma partnered with?
+[2] Retrieved top-5 articles (best chunk each) by cosine similarity (sentence-transformers/all-MiniLM-L6-v2, FAISS IndexFlatIP):
+      0.655  [A01] chunk 6: We are greatly impressed with the Kite team and what they have accomplished, and share their be
+      0.638  [A06] chunk 14: This support is designed to assure the safe and effective use of Yescarta for patients and phys
+      0.613  [A11] chunk 10: The conference call replay numbers for domestic and international callers are (855) 859-2056 an
+      0.610  [A13] chunk 6: “We are proud to be at the forefront of advancing cell therapy, which we believe has the potent
+      0.594  [A18] chunk 7: In addition, HiFiBiO Therapeutics aspires to address unmet medical needs around the world throu
+[3] Articles represented: ['A01', 'A06', 'A11', 'A13', 'A18']
+[4] Context for gpt-oss: 4,760 characters
+[5] Answer (gpt-oss):
+      Kite Pharma has partnered with Sangamo Therapeutics (to develop next‑generation engineered cell therapies) [A11], the National Cancer Institute (expanded collaboration to support its cell‑therapy pipeline) [A13], and HiFiBiO Therapeutics (research collaboration to develop technology for neoantigen‑reactive T‑cell receptors) [A18].
+      cited sources: ['A11', 'A13', 'A18']  | all cited ids were retrieved: True
+
+====================================================================================================
+Vector-RAG (diverse: 1 chunk per article) question 2 (event / multiple entities)
+====================================================================================================
+[1] Question: Which regulators approved or recommended Yescarta, on which dates, and which news articles reported these decisions?
+[2] Retrieved top-5 articles (best chunk each) by cosine similarity (sentence-transformers/all-MiniLM-L6-v2, FAISS IndexFlatIP):
+      0.478  [A06] chunk 16: The list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priorit
+      0.427  [A19] chunk 2: View the full release here: https://www.businesswire.com/news/home/20181202005058/en/ In Octobe
+      0.400  [A14] chunk 6: Food and Drug Administration ( FDA ) for the treatment of adult patients with relapsed or refra
+      0.393  [A09] chunk 1: With a minimum follow-up of one year after a single infusion of Yescarta (median follow-up of 1
+      0.393  [A07] chunk 0: [A07] 2017-10-19 | Jayson Derrick | Gilead's Yescarta Cancer Treatment Approved, Some Analysts 
+[3] Articles represented: ['A06', 'A07', 'A09', 'A14', 'A19']
+[4] Context for gpt-oss: 3,987 characters
+[5] Answer (gpt-oss):
+      The U.S. Food and Drug Administration (FDA) approved Yescarta on October 18, 2017, as reported in the article titled “Gilead Subsidiary Kite Announces FDA Approval For Yescarta” (source [A06]). Subsequent news releases (sources [A07], [A09], [A14], and [A19]) also reference this FDA approval, but the original approval date remains October 18, 2017.
+      cited sources: ['A06', 'A07', 'A09', 'A14', 'A19']  | all cited ids were retrieved: True
+
+====================================================================================================
+Vector-RAG (diverse: 1 chunk per article) question 3 (multi-hop)
+====================================================================================================
+[1] Question: Which company developed the product whose approval was reported in the news article 'Gilead Subsidiary Kite Announces FDA Approval For Yescarta', which company acquired that developer, and what market impact was associated with the approval and with the acquisition?
+[2] Retrieved top-5 articles (best chunk each) by cosine similarity (sentence-transformers/all-MiniLM-L6-v2, FAISS IndexFlatIP):
+      0.775  [A17] chunk 9: Kite is engaged in the development of innovative cancer immunotherapies. The company is focused
+      0.752  [A06] chunk 13: In the ZUMA-1 pivotal trial, Kite demonstrated a 99 percent manufacturing success rate with a m
+      0.730  [A01] chunk 1: (Nasdaq: KITE) announced today that the companies have entered into a definitive agreement purs
+      0.725  [A15] chunk 8: Kite, a Gilead Company, is a biopharmaceutical company based in Santa Monica, California . Kite
+      0.701  [A08] chunk 7: “We are excited about the potential of the synNotch and Throttle technology platforms and the a
+[3] Articles represented: ['A01', 'A06', 'A08', 'A15', 'A17']
+[4] Context for gpt-oss: 3,476 characters
+[5] Answer (gpt-oss):
+      The FDA approval for Yescarta was announced for Gilead’s subsidiary Kite Pharma, which developed the product. Kite Pharma was later acquired by Gilead Sciences (the acquisition was announced on 2017-08-28). The market impact associated with the FDA approval was an Information Impact Score (IIS) of +0 and a cumulative abnormal return (CAR) of +0.25% [A06]. The market impact associated with the acquisition of Kite Pharma by Gilead was an IIS of +3 and a CAR of +9.47% [A01].
+      cited sources: ['A01', 'A06']  | all cited ids were retrieved: True
+
+Saved outputs/qa_runs/vectorrag_diverse_q1..q3.json

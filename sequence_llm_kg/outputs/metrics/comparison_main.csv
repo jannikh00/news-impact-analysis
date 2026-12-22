@@ -1,0 +1,15 @@
+model,name,family,role,accuracy,acc_ci_low,acc_ci_high,macro_precision,macro_recall,macro_f1,f1_ci_low,f1_ci_high,balanced_accuracy,weighted_f1,share_pred_0
+majority,Majority class (IIS 0),baseline,main,0.7395,0.7214,0.7587,0.1056,0.1429,0.1215,0.1197,0.1233,0.1429,0.6288,1.0
+tfidf_logreg,TF-IDF logistic regression,TF-IDF,main,0.7395,0.7218,0.7582,0.2485,0.1503,0.1357,0.12,0.1634,0.1503,0.6297,0.999
+tfidf_mlp,TF-IDF MLP,TF-IDF,main,0.6719,0.6517,0.6926,0.2401,0.1845,0.1948,0.1608,0.2305,0.1845,0.6253,0.8682
+tfidf_mlp_weighted,"TF-IDF MLP, class-weighted",TF-IDF,main,0.6073,0.5856,0.629,0.1403,0.194,0.1562,0.1383,0.1741,0.194,0.5862,0.7728
+lstm,LSTM,LSTM,main,0.6426,0.6214,0.6648,0.1767,0.1604,0.1633,0.1452,0.1858,0.1604,0.6148,0.8168
+lstm_weighted,"LSTM, class-weighted",LSTM,main,0.4538,0.4316,0.476,0.171,0.179,0.167,0.1443,0.1907,0.179,0.5041,0.5401
+transformer,Transformer,Transformer,main,0.632,0.6103,0.6517,0.1759,0.1603,0.1632,0.1435,0.1856,0.1603,0.6079,0.8077
+transformer_weighted,"Transformer, class-weighted",Transformer,main,0.4811,0.4604,0.5038,0.1625,0.1964,0.1556,0.1369,0.1731,0.1964,0.5287,0.5936
+llm_only,LLM only (gpt-oss),LLM,main,0.5477,0.5265,0.5699,0.1903,0.1867,0.1733,0.1519,0.2002,0.1867,0.5651,0.6739
+rag,RAG (gpt-oss + FAISS),LLM,main,0.5618,0.5401,0.584,0.1578,0.1708,0.1601,0.1446,0.1759,0.1708,0.5721,0.7017
+pipeline_allcompany_tfidf_mlp,"Pipeline TF-IDF MLP, all companies (context)",pipeline,context,0.7415,0.7229,0.7602,0.2632,0.1726,0.1718,0.1333,0.2134,0.1726,0.6343,0.9955
+pipeline_allcompany_tfidf_mlp_weighted,"Pipeline TF-IDF MLP weighted, all companies (context)",pipeline,context,0.4069,0.3857,0.4306,0.1696,0.2813,0.1557,0.1403,0.1708,0.2813,0.4767,0.4674
+tfidf_mlp_losssel,"TF-IDF MLP, min-val-loss rule (supplementary)",TF-IDF,context,0.7395,0.7214,0.7587,0.1056,0.1429,0.1215,0.1197,0.1233,0.1429,0.6288,1.0
+tfidf_mlp_weighted_losssel,"TF-IDF MLP weighted, min-val-loss rule (suppl.)",TF-IDF,context,0.6073,0.5856,0.629,0.1403,0.194,0.1562,0.1383,0.1741,0.194,0.5862,0.7728

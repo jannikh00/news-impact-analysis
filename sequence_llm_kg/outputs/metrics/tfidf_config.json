@@ -1,0 +1,37 @@
+{
+  "vectorizer": {
+    "token_pattern": "\\b[a-z][a-z-]+\\b",
+    "lowercase": false,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 5,
+    "max_df": 0.95,
+    "max_features": 1000
+  },
+  "vectorizer_fit_on": "top-10 training events only (2012-01-03 .. 2017-06-30)",
+  "vocabulary_size": 1000,
+  "mlp_config": {
+    "hidden": [
+      256,
+      64
+    ],
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "patience": 10,
+    "seed": 42
+  },
+  "class_weights": {
+    "-3": 10.4475,
+    "-2": 6.0583,
+    "-1": 1.44,
+    "0": 0.2004,
+    "1": 1.3706,
+    "2": 5.3887,
+    "3": 7.2103
+  }
+}

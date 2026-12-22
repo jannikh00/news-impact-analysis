@@ -1,0 +1,59 @@
+{
+  "question_id": 3,
+  "question_type": "multi-hop",
+  "question": "Which company developed the product whose approval was reported in the news article 'Gilead Subsidiary Kite Announces FDA Approval For Yescarta', which company acquired that developer, and what market impact was associated with the approval and with the acquisition?",
+  "system": "vector RAG (diverse)",
+  "retrieved": [
+    {
+      "article_id": "A17",
+      "chunk": 9,
+      "similarity": 0.7749000191688538,
+      "text": "[A17] 2018-08-27 | luke@benzinga.com | Gilead's Yescarta Resceives European Marketing Authorization | Gilead (GILD) market impact on this trading day (2018-08-27): IIS +0, CAR +1.38%\nKite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com ."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 13,
+      "similarity": 0.751800000667572,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn the ZUMA-1 pivotal trial, Kite demonstrated a 99 percent manufacturing success rate with a median manufacturing turnaround time of 17 days, which is important to patients given the potential for rapid disease progression in this population. In 2017, Kite established a multi-disciplinary field team focused on providing education and logistics training for centers. Upon Yescarta\u2019s approval, this team will provide final site certification to 16 centers, enabling them to make Yescarta available to appropriate patients. This support is designed to assure the safe and effective use of Yescarta for patients and physicians. Kite is actively working to train more than 30 additional centers with an eventual target of 70 to 90 centers across the United States ."
+    },
+    {
+      "article_id": "A01",
+      "chunk": 1,
+      "similarity": 0.7299000024795532,
+      "text": "[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\n(Nasdaq: KITE) announced today that the companies have entered into a definitive agreement pursuant to which Gilead will acquire Kite for $180.00 per share in cash. The transaction, which values Kite at approximately $11.9 billion , was unanimously approved by both the Gilead and Kite Boards of Directors and is anticipated to close in the fourth quarter of 2017. The transaction will provide opportunities for diversification of revenues, and is expected to be neutral to earnings by year three and accretive thereafter. This Smart News Release features multimedia. View the full release here: http://www.businesswire.com/news/home/20170828005415/en/ Kite is an industry leader in the emerging field of cell therapy, which uses a patient's own immune cells to fight cancer."
+    },
+    {
+      "article_id": "A15",
+      "chunk": 8,
+      "similarity": 0.7253000140190125,
+      "text": "[A15] 2018-06-29 | Seeking Alpha | Rival Novartis, Gilead CAR-T therapies win CHMP recommendations | Gilead (GILD) market impact on this trading day (2018-06-29): IIS +0, CAR +1.73%\nKite, a Gilead Company, is a biopharmaceutical company based in Santa Monica, California . Kite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com ."
+    },
+    {
+      "article_id": "A08",
+      "chunk": 7,
+      "similarity": 0.7009999752044678,
+      "text": "[A08] 2017-12-07 | Paul Quintaro | Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M | Gilead (GILD) market impact on this trading day (2017-12-07): IIS +0, CAR +2.29%\n\u201cWe are excited about the potential of the synNotch and Throttle technology platforms and the application of these technologies to complement ongoing Kite research and development efforts,\u201d said John F. Milligan, PhD, Gilead\u2019s President and Chief Executive Officer. \u201cThis acquisition demonstrates our deep commitment to continuing to invest in future innovation in the field of cellular therapy, both internally and externally."
+    }
+  ],
+  "retrieved_articles": [
+    "A01",
+    "A06",
+    "A08",
+    "A15",
+    "A17"
+  ],
+  "context": "Retrieved passages:\n[A17] 2018-08-27 | luke@benzinga.com | Gilead's Yescarta Resceives European Marketing Authorization | Gilead (GILD) market impact on this trading day (2018-08-27): IIS +0, CAR +1.38%\nKite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com .\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn the ZUMA-1 pivotal trial, Kite demonstrated a 99 percent manufacturing success rate with a median manufacturing turnaround time of 17 days, which is important to patients given the potential for rapid disease progression in this population. In 2017, Kite established a multi-disciplinary field team focused on providing education and logistics training for centers. Upon Yescarta\u2019s approval, this team will provide final site certification to 16 centers, enabling them to make Yescarta available to appropriate patients. This support is designed to assure the safe and effective use of Yescarta for patients and physicians. Kite is actively working to train more than 30 additional centers with an eventual target of 70 to 90 centers across the United States .\n\n[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\n(Nasdaq: KITE) announced today that the companies have entered into a definitive agreement pursuant to which Gilead will acquire Kite for $180.00 per share in cash. The transaction, which values Kite at approximately $11.9 billion , was unanimously approved by both the Gilead and Kite Boards of Directors and is anticipated to close in the fourth quarter of 2017. The transaction will provide opportunities for diversification of revenues, and is expected to be neutral to earnings by year three and accretive thereafter. This Smart News Release features multimedia. View the full release here: http://www.businesswire.com/news/home/20170828005415/en/ Kite is an industry leader in the emerging field of cell therapy, which uses a patient's own immune cells to fight cancer.\n\n[A15] 2018-06-29 | Seeking Alpha | Rival Novartis, Gilead CAR-T therapies win CHMP recommendations | Gilead (GILD) market impact on this trading day (2018-06-29): IIS +0, CAR +1.73%\nKite, a Gilead Company, is a biopharmaceutical company based in Santa Monica, California . Kite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com .\n\n[A08] 2017-12-07 | Paul Quintaro | Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M | Gilead (GILD) market impact on this trading day (2017-12-07): IIS +0, CAR +2.29%\n\u201cWe are excited about the potential of the synNotch and Throttle technology platforms and the application of these technologies to complement ongoing Kite research and development efforts,\u201d said John F. Milligan, PhD, Gilead\u2019s President and Chief Executive Officer. \u201cThis acquisition demonstrates our deep commitment to continuing to invest in future innovation in the field of cellular therapy, both internally and externally.",
+  "answer": "The FDA approval for Yescarta was announced for Gilead\u2019s subsidiary Kite Pharma, which developed the product. Kite Pharma was later acquired by Gilead Sciences (the acquisition was announced on 2017-08-28). The market impact associated with the FDA approval was an Information Impact Score (IIS) of +0 and a cumulative abnormal return (CAR) of +0.25% [A06]. The market impact associated with the acquisition of Kite Pharma by Gilead was an IIS of +3 and a CAR of +9.47% [A01].",
+  "cited_sources": [
+    "A01",
+    "A06"
+  ],
+  "cited_subset_of_context": true,
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  }
+}

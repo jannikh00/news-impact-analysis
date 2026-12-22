@@ -1,0 +1,138 @@
+{
+  "model": "majority",
+  "n": 1981,
+  "accuracy": 0.7395254921756689,
+  "macro_precision": 0.10564649888223841,
+  "macro_recall": 0.14285714285714285,
+  "macro_f1": 0.12146588176768094,
+  "balanced_accuracy": 0.14285714285714285,
+  "weighted_f1": 0.628789811977571,
+  "per_class": {
+    "-3": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 29,
+      "predicted": 0
+    },
+    "-2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 49,
+      "predicted": 0
+    },
+    "-1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 195,
+      "predicted": 0
+    },
+    "0": {
+      "precision": 0.7395254921756689,
+      "recall": 1.0,
+      "f1": 0.8502611723737666,
+      "support": 1465,
+      "predicted": 1981
+    },
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 184,
+      "predicted": 0
+    },
+    "2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 40,
+      "predicted": 0
+    },
+    "3": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 19,
+      "predicted": 0
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      29,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      49,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      195,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1465,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      184,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      40,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      19,
+      0,
+      0,
+      0
+    ]
+  ],
+  "predicted_distribution": {
+    "-3": 0,
+    "-2": 0,
+    "-1": 0,
+    "0": 1981,
+    "1": 0,
+    "2": 0,
+    "3": 0
+  },
+  "run": {
+    "predicts": 0
+  }
+}

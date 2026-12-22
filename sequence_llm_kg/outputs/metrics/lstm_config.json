@@ -1,0 +1,79 @@
+{
+  "embedding": {
+    "type": "trained from scratch (random init, nn.Embedding)",
+    "dim": 128,
+    "padding_idx": 0
+  },
+  "lstm": {
+    "hidden_per_direction": 64,
+    "layers": 1,
+    "bidirectional": true,
+    "input": "packed sequence (padding skipped)"
+  },
+  "classification": "concat(last forward, last backward hidden state) -> dropout -> Linear(128, 7)",
+  "dropout": 0.4,
+  "optimizer": "Adam",
+  "train": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "max_epochs": 40,
+    "patience": 10,
+    "grad_clip": 1.0,
+    "seed": 42
+  },
+  "trainable_parameters": 972039,
+  "class_weights": {
+    "-3": 10.4475,
+    "-2": 6.0583,
+    "-1": 1.44,
+    "0": 0.2004,
+    "1": 1.3706,
+    "2": 5.3887,
+    "3": 7.2103
+  },
+  "preprocessing": {
+    "vocab_size": 6811,
+    "train_token_types": 12203,
+    "max_len": 128,
+    "min_freq": 2,
+    "train": {
+      "events": 7167,
+      "truncated": 159,
+      "oov_rate": 0.0279,
+      "mean_len": 26.2
+    },
+    "val": {
+      "events": 876,
+      "truncated": 22,
+      "oov_rate": 0.0636,
+      "mean_len": 29.5
+    },
+    "test": {
+      "events": 1981,
+      "truncated": 78,
+      "oov_rate": 0.0751,
+      "mean_len": 35.0
+    }
+  },
+  "runs": {
+    "lstm": {
+      "epochs_run": 37,
+      "best_epoch": 27,
+      "selection": "max validation macro-F1",
+      "best_val_macro_f1": 0.16963,
+      "best_val_loss": 1.8929,
+      "train_seconds": 213.0,
+      "loss": "cross-entropy"
+    },
+    "lstm_weighted": {
+      "epochs_run": 40,
+      "best_epoch": 40,
+      "selection": "max validation macro-F1",
+      "best_val_macro_f1": 0.15986,
+      "best_val_loss": 5.43529,
+      "train_seconds": 222.3,
+      "loss": "class-weighted cross-entropy"
+    }
+  }
+}

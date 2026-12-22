@@ -1,0 +1,164 @@
+{
+  "model": "llm_only",
+  "n": 1981,
+  "accuracy": 0.5477031802120141,
+  "macro_precision": 0.19027420041251783,
+  "macro_recall": 0.18667384408511636,
+  "macro_f1": 0.17327318506160336,
+  "balanced_accuracy": 0.18667384408511636,
+  "weighted_f1": 0.5651336893877563,
+  "per_class": {
+    "-3": {
+      "precision": 0.2,
+      "recall": 0.034482758620689655,
+      "f1": 0.058823529411764705,
+      "support": 29,
+      "predicted": 5
+    },
+    "-2": {
+      "precision": 0.09448818897637795,
+      "recall": 0.24489795918367346,
+      "f1": 0.13636363636363635,
+      "support": 49,
+      "predicted": 127
+    },
+    "-1": {
+      "precision": 0.1032258064516129,
+      "recall": 0.08205128205128205,
+      "f1": 0.09142857142857143,
+      "support": 195,
+      "predicted": 155
+    },
+    "0": {
+      "precision": 0.7617977528089888,
+      "recall": 0.6941979522184301,
+      "f1": 0.7264285714285714,
+      "support": 1465,
+      "predicted": 1335
+    },
+    "1": {
+      "precision": 0.11526479750778816,
+      "recall": 0.20108695652173914,
+      "f1": 0.14653465346534653,
+      "support": 184,
+      "predicted": 321
+    },
+    "2": {
+      "precision": 0.05714285714285714,
+      "recall": 0.05,
+      "f1": 0.05333333333333334,
+      "support": 40,
+      "predicted": 35
+    },
+    "3": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 19,
+      "predicted": 3
+    }
+  },
+  "confusion_matrix": [
+    [
+      1,
+      9,
+      2,
+      14,
+      3,
+      0,
+      0
+    ],
+    [
+      1,
+      12,
+      6,
+      23,
+      5,
+      2,
+      0
+    ],
+    [
+      0,
+      10,
+      16,
+      136,
+      29,
+      4,
+      0
+    ],
+    [
+      3,
+      83,
+      115,
+      1017,
+      228,
+      17,
+      2
+    ],
+    [
+      0,
+      10,
+      9,
+      120,
+      37,
+      7,
+      1
+    ],
+    [
+      0,
+      3,
+      6,
+      20,
+      9,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      5,
+      10,
+      3,
+      0
+    ]
+  ],
+  "predicted_distribution": {
+    "-3": 5,
+    "-2": 127,
+    "-1": 155,
+    "0": 1335,
+    "1": 321,
+    "2": 35,
+    "3": 3
+  },
+  "run": {
+    "generation_settings": {
+      "model": "gpt-oss",
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_tokens": 2048,
+      "reasoning_effort": "low"
+    },
+    "endpoint": "https://ellm.nrp-nautilus.io/v1",
+    "events": 1981,
+    "status_counts": {
+      "ok": 1981
+    },
+    "fallback_count": 0,
+    "retry_count": 0,
+    "llm_calls_total": 1981,
+    "finish_reasons": {
+      "stop": 1981
+    },
+    "completion_tokens_total": 117127,
+    "prompt_tokens_total": 1176214,
+    "mean_completion_tokens": 59.1,
+    "client_stats_this_run": {
+      "api_calls": 0,
+      "cache_hits": 1981,
+      "retries": 0,
+      "errors": 0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,balanced_accuracy
+tfidf_mlp,0.6719,0.2401,0.1845,0.1948,0.1845
+tfidf_mlp_weighted,0.6073,0.1403,0.194,0.1562,0.194
+tfidf_mlp_losssel,0.7395,0.1056,0.1429,0.1215,0.1429
+tfidf_mlp_weighted_losssel,0.6073,0.1403,0.194,0.1562,0.194
+tfidf_logreg,0.7395,0.2485,0.1503,0.1357,0.1503
+majority,0.7395,0.1056,0.1429,0.1215,0.1429
+pipeline_allcompany_tfidf_mlp,0.7415,0.2632,0.1726,0.1718,0.1726
+pipeline_allcompany_tfidf_mlp_weighted,0.4069,0.1696,0.2813,0.1557,0.2813

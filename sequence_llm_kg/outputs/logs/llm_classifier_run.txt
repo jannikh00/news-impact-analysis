@@ -1,0 +1,93 @@
+gpt-oss endpoint https://ellm.nrp-nautilus.io/v1 | model gpt-oss | temperature 0.0 | top_p 1.0 | max_tokens 2048 | reasoning_effort low
+Classifying 1,981 test events (LLM only, no retrieval) ...
+
+--- example prompt (first test event) ---
+[system]
+You are an equity analyst. You estimate how a company's stock reacts to the news published about it on one trading day.
+
+The reaction is measured by the Information Impact Score (IIS), defined as follows. A market model (stock return = alpha + beta x S&P 500 return, fitted on trading days t-139 .. t-20) gives the return the stock would have earned anyway. The abnormal return is the part it does not explain. The cumulative abnormal return (CAR) sums the abnormal returns of the news day and the next two trading days. The CAR is then standardized against the same company's own history of three-day abnormal returns (Z = (CAR - mean) / std), so a move counts as large relative to how much this particular stock normally moves. Z is binned into the IIS:
+
+  -3  extremely negative   Z <= -3
+  -2  strongly negative    -3 < Z <= -2
+  -1  moderately negative  -2 < Z <= -1
+   0  neutral / normal     -1 < Z < 1
+  +1  moderately positive  1 <= Z < 2
+  +2  strongly positive    2 <= Z < 3
+  +3  extremely positive   Z >= 3
+
+For calibration: in historical news days of these companies the scores were distributed as -3: 1.4%, -2: 2.4%, -1: 9.9%, +0: 71.3%, +1: 10.4%, +2: 2.7%, +3: 2.0%. Most news days are neutral.
+
+Judge direction (good or bad news for this company's shareholders, relative to expectations) and magnitude (how surprising and material the news is). Routine coverage, opinion pieces, lists and general market commentary usually lead to 0.
+
+Answer with exactly one JSON object and nothing else:
+{"impact_score": <one integer from -3 to 3>, "reason": "<at most 25 words>"}
+[user]
+Company: Broadcom (ticker AVGO)
+Headlines about the company on the news day:
+1. IBM Names Veteran James Kavanaugh as the New CFO in 2018
+2. 5 Top Stocks With Impressive Net Profit Margin
+3. Seagate (STX) Rises More Than 4%: Can the Rally Continue?
+
+Predict the Information Impact Score of this news day for the company's stock.
+--- end of example prompt ---
+
+  [llm_only]   100/1981 classified  (    20 s, api calls 95, cache hits 5, retries 0)
+  [llm_only]   200/1981 classified  (    42 s, api calls 195, cache hits 5, retries 0)
+  [llm_only]   300/1981 classified  (    65 s, api calls 295, cache hits 5, retries 0)
+  [llm_only]   400/1981 classified  (    86 s, api calls 395, cache hits 5, retries 0)
+  [llm_only]   500/1981 classified  (   106 s, api calls 494, cache hits 6, retries 0)
+  [llm_only]   600/1981 classified  (   127 s, api calls 594, cache hits 6, retries 0)
+  [llm_only]   700/1981 classified  (   145 s, api calls 694, cache hits 6, retries 0)
+  [llm_only]   800/1981 classified  (   164 s, api calls 794, cache hits 6, retries 0)
+  [llm_only]   900/1981 classified  (   183 s, api calls 894, cache hits 6, retries 0)
+  [llm_only]  1000/1981 classified  (   204 s, api calls 994, cache hits 6, retries 0)
+  [llm_only]  1100/1981 classified  (   223 s, api calls 1094, cache hits 6, retries 0)
+  [llm_only]  1200/1981 classified  (   242 s, api calls 1194, cache hits 7, retries 0)
+  [llm_only]  1300/1981 classified  (   262 s, api calls 1293, cache hits 7, retries 0)
+  [llm_only]  1400/1981 classified  (   282 s, api calls 1393, cache hits 7, retries 0)
+  [llm_only]  1500/1981 classified  (   302 s, api calls 1491, cache hits 9, retries 0)
+  [llm_only]  1600/1981 classified  (   321 s, api calls 1591, cache hits 9, retries 0)
+  [llm_only]  1700/1981 classified  (   341 s, api calls 1691, cache hits 9, retries 0)
+  [llm_only]  1800/1981 classified  (   361 s, api calls 1791, cache hits 9, retries 0)
+  [llm_only]  1900/1981 classified  (   382 s, api calls 1889, cache hits 11, retries 0)
+  [llm_only]  1981/1981 classified  (   398 s, api calls 1969, cache hits 12, retries 0)
+
+Sample predictions:
+  AVGO_20180112  true +0  pred +0  [ok]  'IBM Names Veteran James Kavanaugh as the New CFO in 2018 | 5 Top Stock'  -> Unrelated coverage; no material news for Broadcom shareholders
+  CSX_20180112   true -1  pred -1  [ok]  'Scotiabank Downgrades CSX to Sector Perform | A Warning Sign Of High D'  -> Downgrade and mixed cost‑cutting talk suggest modestly negative surpri
+  FCX_20180112   true +0  pred +0  [ok]  'Freeport McMoRan Joins Elite List Of Stocks With 95-Plus Composite Rat'  -> Mixed news; rating boost offset by operational uncertainty, likely net
+  FDX_20180112   true +0  pred +0  [ok]  'Big Banks Fire First Salvos Of Earnings Season, And Most Results Look '  -> General earnings season overview, no FedEx-specific news; likely neutr
+  KR_20180112    true +0  pred +1  [ok]  'TD Ameritrade Index Indicates Retail Investors Are At Their Most Bulli'  -> Acquisition interest and bullish retail sentiment suggest modest posit
+  MDT_20180112   true +0  pred +0  [ok]  'K2M Looking To Move Past A Disappointing 2017 With Innovation-Fueled G'  -> General commentary, no material news; likely neutral impact
+  VTRS_20180112  true +0  pred +0  [ok]  'Daily Insider Ratings Round Up 1/10/18: SHLD, RE, SWZ, DEX, NXRT | Myl'  -> Routine coverage and rankings, no material news affecting shareholders
+  WDC_20180112   true +0  pred +0  [ok]  'Zacks.com featured highlights include: Western Digital, Citizens Finan'  -> Routine industry mention, no specific company news; likely minimal sto
+
+==============================================================================
+TEST RESULTS - LLM only (gpt-oss, no retrieval)   (n = 1,981 test events, 2018)
+==============================================================================
+  valid on first try 1981, after one retry 0, fallback rule (-> 0) 0
+  accuracy          0.5477
+  macro-precision   0.1903
+  macro-recall      0.1867
+  macro-F1          0.1733
+  balanced accuracy 0.1867   weighted-F1 0.5651
+
+  per class      precision  recall     F1   support  predicted
+  IIS -3            0.200   0.034  0.059        29          5
+  IIS -2            0.094   0.245  0.136        49        127
+  IIS -1            0.103   0.082  0.091       195        155
+  IIS +0            0.762   0.694  0.726      1465       1335
+  IIS +1            0.115   0.201  0.147       184        321
+  IIS +2            0.057   0.050  0.053        40         35
+  IIS +3            0.000   0.000  0.000        19          3
+
+  confusion matrix (rows = observed IIS, columns = predicted IIS)
+              -3    -2    -1     0     1     2     3
+     -3        1     9     2    14     3     0     0
+     -2        1    12     6    23     5     2     0
+     -1        0    10    16   136    29     4     0
+     +0        3    83   115  1017   228    17     2
+     +1        0    10     9   120    37     7     1
+     +2        0     3     6    20     9     2     0
+     +3        0     0     1     5    10     3     0
+==============================================================================

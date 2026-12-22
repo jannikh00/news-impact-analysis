@@ -1,0 +1,29 @@
+{
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  },
+  "endpoint": "https://ellm.nrp-nautilus.io/v1",
+  "events": 1981,
+  "status_counts": {
+    "ok": 1981
+  },
+  "fallback_count": 0,
+  "retry_count": 0,
+  "llm_calls_total": 1981,
+  "finish_reasons": {
+    "stop": 1981
+  },
+  "completion_tokens_total": 117127,
+  "prompt_tokens_total": 1176214,
+  "mean_completion_tokens": 59.1,
+  "client_stats_this_run": {
+    "api_calls": 0,
+    "cache_hits": 1981,
+    "retries": 0,
+    "errors": 0
+  }
+}

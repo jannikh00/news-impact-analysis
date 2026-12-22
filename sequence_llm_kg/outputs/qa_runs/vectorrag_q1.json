@@ -1,0 +1,53 @@
+{
+  "question_id": 1,
+  "question_type": "direct relationship",
+  "question": "Which companies or institutions has Kite Pharma partnered with?",
+  "system": "vector RAG",
+  "retrieved": [
+    {
+      "article_id": "A01",
+      "chunk": 6,
+      "similarity": 0.6550999879837036,
+      "text": "[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\nWe are greatly impressed with the Kite team and what they have accomplished, and share their belief that cell therapy will be the cornerstone of treating cancer. Our similar cultures and histories of driving rapid innovation in order to bring more effective and safer products to as many patients as possible make this an excellent strategic fit.\" Research and development as well as the commercialization operations for Kite will remain based in Santa Monica, California , with product manufacturing remaining in El Segundo, California . \"From the release of our pivotal data for axi-cel, to our potential approval by the FDA , this is a year of milestones. Each and every accomplishment is a reflection of the talent that is unique to Kite."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 14,
+      "similarity": 0.6377000212669373,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThis support is designed to assure the safe and effective use of Yescarta for patients and physicians. Kite is actively working to train more than 30 additional centers with an eventual target of 70 to 90 centers across the United States . The latest information on Yescarta authorized centers is available at www.yescarta.com . In support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support."
+    },
+    {
+      "article_id": "A01",
+      "chunk": 16,
+      "similarity": 0.6366000175476074,
+      "text": "[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\nThis submission comes after positive results from Kite's ZUMA-1 pivotal trial with axi-cel in patients with chemorefractory aggressive non-Hodgkin lymphoma. Kite is based in Santa Monica, California . For more information on Kite, please visit www.kitepharma.com ."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 15,
+      "similarity": 0.6340000033378601,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support. Healthcare providers and patients can reach Kite Konnect at www.KiteKonnect.com or 1-844-454-KITE (1-844-454-5483). The list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union ."
+    },
+    {
+      "article_id": "A01",
+      "chunk": 1,
+      "similarity": 0.6292999982833862,
+      "text": "[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\n(Nasdaq: KITE) announced today that the companies have entered into a definitive agreement pursuant to which Gilead will acquire Kite for $180.00 per share in cash. The transaction, which values Kite at approximately $11.9 billion , was unanimously approved by both the Gilead and Kite Boards of Directors and is anticipated to close in the fourth quarter of 2017. The transaction will provide opportunities for diversification of revenues, and is expected to be neutral to earnings by year three and accretive thereafter. This Smart News Release features multimedia. View the full release here: http://www.businesswire.com/news/home/20170828005415/en/ Kite is an industry leader in the emerging field of cell therapy, which uses a patient's own immune cells to fight cancer."
+    }
+  ],
+  "retrieved_articles": [
+    "A01",
+    "A06"
+  ],
+  "context": "Retrieved passages:\n[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\nWe are greatly impressed with the Kite team and what they have accomplished, and share their belief that cell therapy will be the cornerstone of treating cancer. Our similar cultures and histories of driving rapid innovation in order to bring more effective and safer products to as many patients as possible make this an excellent strategic fit.\" Research and development as well as the commercialization operations for Kite will remain based in Santa Monica, California , with product manufacturing remaining in El Segundo, California . \"From the release of our pivotal data for axi-cel, to our potential approval by the FDA , this is a year of milestones. Each and every accomplishment is a reflection of the talent that is unique to Kite.\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThis support is designed to assure the safe and effective use of Yescarta for patients and physicians. Kite is actively working to train more than 30 additional centers with an eventual target of 70 to 90 centers across the United States . The latest information on Yescarta authorized centers is available at www.yescarta.com . In support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support.\n\n[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\nThis submission comes after positive results from Kite's ZUMA-1 pivotal trial with axi-cel in patients with chemorefractory aggressive non-Hodgkin lymphoma. Kite is based in Santa Monica, California . For more information on Kite, please visit www.kitepharma.com .\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support. Healthcare providers and patients can reach Kite Konnect at www.KiteKonnect.com or 1-844-454-KITE (1-844-454-5483). The list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union .\n\n[A01] 2017-08-28 | Paul Quintaro | Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share | Gilead (GILD) market impact on this trading day (2017-08-28): IIS +3, CAR +9.47%\n(Nasdaq: KITE) announced today that the companies have entered into a definitive agreement pursuant to which Gilead will acquire Kite for $180.00 per share in cash. The transaction, which values Kite at approximately $11.9 billion , was unanimously approved by both the Gilead and Kite Boards of Directors and is anticipated to close in the fourth quarter of 2017. The transaction will provide opportunities for diversification of revenues, and is expected to be neutral to earnings by year three and accretive thereafter. This Smart News Release features multimedia. View the full release here: http://www.businesswire.com/news/home/20170828005415/en/ Kite is an industry leader in the emerging field of cell therapy, which uses a patient's own immune cells to fight cancer.",
+  "answer": "The provided context does not contain information about any companies or institutions that Kite Pharma has partnered with.",
+  "cited_sources": [],
+  "cited_subset_of_context": true,
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  }
+}

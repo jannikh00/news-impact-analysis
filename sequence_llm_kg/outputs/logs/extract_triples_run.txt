@@ -1,0 +1,44 @@
+A01: 15 candidate triples  (cached)
+A02:  7 candidate triples  (cached)
+A03:  8 candidate triples  (cached)
+A04: 15 candidate triples  (cached)
+A05: 12 candidate triples  (cached)
+A06: 15 candidate triples  (cached)
+A07:  8 candidate triples  (cached)
+A08: 13 candidate triples  (cached)
+A09: 15 candidate triples  (cached)
+A10: 10 candidate triples  (cached)
+A11: 15 candidate triples  (cached)
+A12:  6 candidate triples  (cached)
+A13: 15 candidate triples  (cached)
+A14: 15 candidate triples  (cached)
+A15: 15 candidate triples  (cached)
+A16: 15 candidate triples  (cached)
+A17: 13 candidate triples  (cached)
+A18: 10 candidate triples  (cached)
+A19: 15 candidate triples  (cached)
+A20: 15 candidate triples  (cached)
+
+252 candidate triples from 20 articles; {'ok': 20, 'retry': 0, 'failed': 0}
+relation
+involves              41
+develops              26
+indicatedFor          26
+reports               23
+relatesTo             21
+publishedBy           18
+isAssociatedWith      18
+subsidiaryOf          12
+decidedBy             10
+partnersWith          10
+impactOn               8
+studiedIn              8
+concernsTrial          8
+acquirer               7
+acquiredCompany        7
+competesWith           2
+partner                2
+developedBy            2
+hasBoxedWarningFor     1
+presentedAt            1
+publishedIn            1

@@ -1,0 +1,28 @@
+ question               system  retrieved_articles  event_recall  article_precision  facts_found  facts_total                             wrong_claims  path_shown
+        1             GraphRAG A10 A11 A13 A16 A18         1.000                1.0            5            5                                                False
+        2             GraphRAG     A06 A07 A15 A17         1.000                1.0            9            9                                                False
+        3             GraphRAG A01 A02 A03 A06 A07         1.000                1.0            6            6                                                 True
+        1           vector RAG             A01 A06         0.000                0.0            0            5                                                False
+        2           vector RAG             A06 A19         0.333                0.5            3            9          PRIME support called a decision       False
+        3           vector RAG             A06 A17         0.500                0.5            3            6                                                False
+        1 vector RAG (diverse) A01 A06 A11 A13 A18         0.600                0.6            3            5                                                False
+        2 vector RAG (diverse) A06 A07 A09 A14 A19         0.333                0.4            3            9                                                False
+        3 vector RAG (diverse) A01 A06 A08 A15 A17         1.000                0.4            6            6 says acquisition came after the approval       False
+
+Q1 GraphRAG: missing [-] | Complete and correct; the answer text has no inline [A..] tags, but the sources field lists all five partnership articles, each linked to its PartnershipEvent node.
+
+Q2 GraphRAG: missing [-] | Complete: three regulators with dates and the four reporting articles, read from the RegulatoryDecision events.
+
+Q3 GraphRAG: missing [-] | Complete and correct; the printed path shows every hop from the article to the developer, the acquirer and both market impacts.
+
+Q1 vector RAG: missing [Pfizer; Sangamo; NCI; Gadeta; HiFiBiO] | Failure: all five chunks come from A01/A06 (generic 'Kite team' text); no partnership article retrieved, so the LLM correctly says the context has no partners.
+
+Q2 vector RAG: missing [CHMP; CHMP date 2018-06-29; European Commission; EC date 2018-08-27; cites A15; cites A17] | Partial: only the FDA approval (A06 dominates the top-5); it presents the EU PRIME support designation as a regulatory decision and misses the CHMP opinion and the EC authorization.
+
+Q3 vector RAG: missing [acquirer Gilead; acquisition IIS +3; acquisition CAR +9.47%] | Partial: developer and approval-day impact correct; the acquisition article was not retrieved, so the acquirer and the acquisition impact are missing (the LLM says so).
+
+Q1 vector RAG (diverse): missing [Pfizer; Gadeta] | Partial: 3 of 5 partners (misses Pfizer and Gadeta).
+
+Q2 vector RAG (diverse): missing [CHMP; CHMP date 2018-06-29; European Commission; EC date 2018-08-27; cites A15; cites A17] | Partial: FDA only; the CHMP (A15) and EC (A17) articles were not among the top-5.
+
+Q3 vector RAG (diverse): missing [-] | All facts present, but it says Kite was 'later' acquired - the deal (Aug 2017) came before the approval (Oct 2017); the chain is not shown.

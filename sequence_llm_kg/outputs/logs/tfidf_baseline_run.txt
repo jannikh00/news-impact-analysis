@@ -1,0 +1,127 @@
+Top-10 events: train 7,167 | val 876 | test 1,981
+TF-IDF vocabulary fit on training text only: 1000 uni/bigrams (min_df=5, max_df=0.95); test events with an all-zero vector: 0
+
+Training TF-IDF MLP (pipeline architecture and optimizer, selection on validation macro-F1) ...
+  [tfidf_mlp] epoch  1  train loss 1.2598  val loss 1.0732  val acc 0.701  val macro-F1 0.118  *
+  [tfidf_mlp] epoch  2  train loss 1.0138  val loss 1.0787  val acc 0.701  val macro-F1 0.118
+  [tfidf_mlp] epoch  3  train loss 0.9876  val loss 1.0720  val acc 0.701  val macro-F1 0.118  *
+  [tfidf_mlp] epoch  4  train loss 0.9742  val loss 1.0734  val acc 0.701  val macro-F1 0.118
+  [tfidf_mlp] epoch  5  train loss 0.9616  val loss 1.0800  val acc 0.701  val macro-F1 0.118
+  [tfidf_mlp] epoch  6  train loss 0.9550  val loss 1.0950  val acc 0.701  val macro-F1 0.118
+  [tfidf_mlp] epoch  7  train loss 0.9459  val loss 1.1019  val acc 0.701  val macro-F1 0.118
+  [tfidf_mlp] epoch  8  train loss 0.9327  val loss 1.1047  val acc 0.701  val macro-F1 0.118
+  [tfidf_mlp] epoch  9  train loss 0.9142  val loss 1.1104  val acc 0.701  val macro-F1 0.118
+  [tfidf_mlp] epoch 10  train loss 0.8959  val loss 1.1167  val acc 0.701  val macro-F1 0.118
+  [tfidf_mlp] epoch 11  train loss 0.8707  val loss 1.1437  val acc 0.701  val macro-F1 0.118
+  [tfidf_mlp] epoch 12  train loss 0.8495  val loss 1.1570  val acc 0.700  val macro-F1 0.118  *
+  [tfidf_mlp] epoch 13  train loss 0.8243  val loss 1.1683  val acc 0.694  val macro-F1 0.118
+  [tfidf_mlp] epoch 14  train loss 0.8060  val loss 1.2003  val acc 0.700  val macro-F1 0.118
+  [tfidf_mlp] epoch 15  train loss 0.7754  val loss 1.2332  val acc 0.689  val macro-F1 0.122  *
+  [tfidf_mlp] epoch 16  train loss 0.7444  val loss 1.2517  val acc 0.676  val macro-F1 0.129  *
+  [tfidf_mlp] epoch 17  train loss 0.7233  val loss 1.2916  val acc 0.674  val macro-F1 0.129  *
+  [tfidf_mlp] epoch 18  train loss 0.6908  val loss 1.3356  val acc 0.666  val macro-F1 0.136  *
+  [tfidf_mlp] epoch 19  train loss 0.6687  val loss 1.3605  val acc 0.671  val macro-F1 0.142  *
+  [tfidf_mlp] epoch 20  train loss 0.6351  val loss 1.3942  val acc 0.663  val macro-F1 0.138
+  [tfidf_mlp] epoch 21  train loss 0.5951  val loss 1.4405  val acc 0.660  val macro-F1 0.135
+  [tfidf_mlp] epoch 22  train loss 0.5624  val loss 1.4996  val acc 0.646  val macro-F1 0.148  *
+  [tfidf_mlp] epoch 23  train loss 0.5357  val loss 1.5497  val acc 0.652  val macro-F1 0.144
+  [tfidf_mlp] epoch 24  train loss 0.4905  val loss 1.5814  val acc 0.647  val macro-F1 0.142
+  [tfidf_mlp] epoch 25  train loss 0.4654  val loss 1.6557  val acc 0.667  val macro-F1 0.148
+  [tfidf_mlp] epoch 26  train loss 0.4346  val loss 1.6574  val acc 0.637  val macro-F1 0.156  *
+  [tfidf_mlp] epoch 27  train loss 0.3959  val loss 1.7591  val acc 0.654  val macro-F1 0.138
+  [tfidf_mlp] epoch 28  train loss 0.3706  val loss 1.8351  val acc 0.664  val macro-F1 0.139
+  [tfidf_mlp] epoch 29  train loss 0.3382  val loss 1.9024  val acc 0.663  val macro-F1 0.145
+  [tfidf_mlp] epoch 30  train loss 0.3177  val loss 1.8964  val acc 0.646  val macro-F1 0.146
+  [tfidf_mlp] epoch 31  train loss 0.3030  val loss 1.9337  val acc 0.652  val macro-F1 0.147
+  [tfidf_mlp] epoch 32  train loss 0.2758  val loss 2.0162  val acc 0.653  val macro-F1 0.146
+  [tfidf_mlp] epoch 33  train loss 0.2649  val loss 2.0418  val acc 0.646  val macro-F1 0.139
+  [tfidf_mlp] epoch 34  train loss 0.2357  val loss 2.1178  val acc 0.655  val macro-F1 0.139
+  [tfidf_mlp] epoch 35  train loss 0.2302  val loss 2.2212  val acc 0.668  val macro-F1 0.141
+  [tfidf_mlp] epoch 36  train loss 0.2204  val loss 2.2343  val acc 0.650  val macro-F1 0.138
+  -> best epoch 26 of 36 (3.7 s)
+
+Training TF-IDF MLP, class-weighted (pipeline architecture and optimizer, selection on validation macro-F1) ...
+  [tfidf_mlp_weighted] epoch  1  train loss 1.9436  val loss 1.9490  val acc 0.570  val macro-F1 0.132  *
+  [tfidf_mlp_weighted] epoch  2  train loss 1.8858  val loss 2.0077  val acc 0.452  val macro-F1 0.123
+  [tfidf_mlp_weighted] epoch  3  train loss 1.7798  val loss 2.1394  val acc 0.276  val macro-F1 0.119
+  [tfidf_mlp_weighted] epoch  4  train loss 1.6551  val loss 2.2135  val acc 0.186  val macro-F1 0.099
+  [tfidf_mlp_weighted] epoch  5  train loss 1.5027  val loss 2.3420  val acc 0.136  val macro-F1 0.086
+  [tfidf_mlp_weighted] epoch  6  train loss 1.3574  val loss 2.6721  val acc 0.162  val macro-F1 0.095
+  [tfidf_mlp_weighted] epoch  7  train loss 1.2350  val loss 2.7962  val acc 0.199  val macro-F1 0.104
+  [tfidf_mlp_weighted] epoch  8  train loss 1.1267  val loss 3.0355  val acc 0.240  val macro-F1 0.115
+  [tfidf_mlp_weighted] epoch  9  train loss 1.0433  val loss 3.1194  val acc 0.139  val macro-F1 0.091
+  [tfidf_mlp_weighted] epoch 10  train loss 0.9408  val loss 3.3529  val acc 0.171  val macro-F1 0.099
+  [tfidf_mlp_weighted] epoch 11  train loss 0.8711  val loss 3.5235  val acc 0.183  val macro-F1 0.105
+  -> best epoch 1 of 11 (1.1 s)
+Supplementary tfidf_mlp_losssel (pipeline loop, lowest validation loss): best epoch 3 of 13
+Supplementary tfidf_mlp_weighted_losssel (pipeline loop, lowest validation loss): best epoch 1 of 11
+Training logistic regression (supplementary) ...
+
+==============================================================================
+TEST RESULTS - TF-IDF MLP (pipeline recipe, top-10, plain cross-entropy)   (n = 1,981 test events, 2018)
+==============================================================================
+  accuracy          0.6719
+  macro-precision   0.2401
+  macro-recall      0.1845
+  macro-F1          0.1948
+  balanced accuracy 0.1845   weighted-F1 0.6253
+
+  per class      precision  recall     F1   support  predicted
+  IIS -3            0.286   0.069  0.111        29          7
+  IIS -2            0.120   0.061  0.081        49         25
+  IIS -1            0.143   0.082  0.104       195        112
+  IIS +0            0.753   0.884  0.813      1465       1720
+  IIS +1            0.129   0.065  0.087       184         93
+  IIS +2            0.083   0.025  0.038        40         12
+  IIS +3            0.167   0.105  0.129        19         12
+
+  confusion matrix (rows = observed IIS, columns = predicted IIS)
+              -3    -2    -1     0     1     2     3
+     -3        2     3     2    16     4     1     1
+     -2        1     3     6    33     5     0     1
+     -1        0     3    16   172     3     1     0
+     +0        3     8    80  1295    62     9     8
+     +1        0     6     6   160    12     0     0
+     +2        1     2     2    30     4     1     0
+     +3        0     0     0    14     3     0     2
+==============================================================================
+
+==============================================================================
+TEST RESULTS - TF-IDF MLP (pipeline recipe, top-10, class-weighted)   (n = 1,981 test events, 2018)
+==============================================================================
+  accuracy          0.6073
+  macro-precision   0.1403
+  macro-recall      0.1940
+  macro-F1          0.1562
+  balanced accuracy 0.1940   weighted-F1 0.5862
+
+  per class      precision  recall     F1   support  predicted
+  IIS -3            0.000   0.000  0.000        29          0
+  IIS -2            0.000   0.000  0.000        49          0
+  IIS -1            0.102   0.200  0.135       195        384
+  IIS +0            0.756   0.790  0.772      1465       1531
+  IIS +1            0.000   0.000  0.000       184         10
+  IIS +2            0.000   0.000  0.000        40          0
+  IIS +3            0.125   0.368  0.187        19         56
+
+  confusion matrix (rows = observed IIS, columns = predicted IIS)
+              -3    -2    -1     0     1     2     3
+     -3        0     0     5    13     0     0    11
+     -2        0     0    10    35     0     0     4
+     -1        0     0    39   149     1     0     6
+     +0        0     0   283  1157     8     0    17
+     +1        0     0    34   144     0     0     6
+     +2        0     0    11    24     0     0     5
+     +3        0     0     2     9     1     0     7
+==============================================================================
+
+All TF-IDF variants on the same 1,981 top-10 test events:
+                                 model  accuracy  macro_precision  macro_recall  macro_f1  balanced_accuracy
+                             tfidf_mlp    0.6719           0.2401        0.1845    0.1948             0.1845
+                    tfidf_mlp_weighted    0.6073           0.1403        0.1940    0.1562             0.1940
+                     tfidf_mlp_losssel    0.7395           0.1056        0.1429    0.1215             0.1429
+            tfidf_mlp_weighted_losssel    0.6073           0.1403        0.1940    0.1562             0.1940
+                          tfidf_logreg    0.7395           0.2485        0.1503    0.1357             0.1503
+                              majority    0.7395           0.1056        0.1429    0.1215             0.1429
+         pipeline_allcompany_tfidf_mlp    0.7415           0.2632        0.1726    0.1718             0.1726
+pipeline_allcompany_tfidf_mlp_weighted    0.4069           0.1696        0.2813    0.1557             0.2813

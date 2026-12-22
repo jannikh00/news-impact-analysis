@@ -1,0 +1,55 @@
+{
+  "question_id": 3,
+  "question_type": "multi-hop",
+  "question": "Which company developed the product whose approval was reported in the news article 'Gilead Subsidiary Kite Announces FDA Approval For Yescarta', which company acquired that developer, and what market impact was associated with the approval and with the acquisition?",
+  "system": "vector RAG",
+  "retrieved": [
+    {
+      "article_id": "A17",
+      "chunk": 9,
+      "similarity": 0.7749000191688538,
+      "text": "[A17] 2018-08-27 | luke@benzinga.com | Gilead's Yescarta Resceives European Marketing Authorization | Gilead (GILD) market impact on this trading day (2018-08-27): IIS +0, CAR +1.38%\nKite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com ."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 13,
+      "similarity": 0.751800000667572,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn the ZUMA-1 pivotal trial, Kite demonstrated a 99 percent manufacturing success rate with a median manufacturing turnaround time of 17 days, which is important to patients given the potential for rapid disease progression in this population. In 2017, Kite established a multi-disciplinary field team focused on providing education and logistics training for centers. Upon Yescarta\u2019s approval, this team will provide final site certification to 16 centers, enabling them to make Yescarta available to appropriate patients. This support is designed to assure the safe and effective use of Yescarta for patients and physicians. Kite is actively working to train more than 30 additional centers with an eventual target of 70 to 90 centers across the United States ."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 12,
+      "similarity": 0.7493000030517578,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\n\u201cTogether, Gilead and Kite will accelerate studies of CAR T therapy in multiple blood cancers and advance other cell therapy approaches for solid tumors, with the goal of helping patients with diverse cancers benefit from this new era of personalized cancer therapy.\u201d Yescarta will be manufactured in Kite\u2019s state-of-the-art commercial manufacturing facility in El Segundo, California . In the ZUMA-1 pivotal trial, Kite demonstrated a 99 percent manufacturing success rate with a median manufacturing turnaround time of 17 days, which is important to patients given the potential for rapid disease progression in this population. In 2017, Kite established a multi-disciplinary field team focused on providing education and logistics training for centers."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 15,
+      "similarity": 0.7480000257492065,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support. Healthcare providers and patients can reach Kite Konnect at www.KiteKonnect.com or 1-844-454-KITE (1-844-454-5483). The list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union ."
+    },
+    {
+      "article_id": "A06",
+      "chunk": 4,
+      "similarity": 0.7373999953269958,
+      "text": "[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThis approval would not have been possible without the courageous commitment of patients and clinicians, as well as the ongoing dedication of Kite\u2019s employees,\u201d said Arie Belldegrun, MD, FACS, Founder of Kite. \u201cWe must also recognize the FDA for their ability to embrace and support transformational new technologies that treat life-threatening illnesses. We believe this is only the beginning for CAR T therapies.\u201d \u201cToday is an important day for patients with relapsed or refractory large B-cell lymphoma who have run out of options and have been waiting for new treatments that may help them in their fight against cancer,\u201d said John Milligan , PhD, President and Chief Executive Officer of Gilead Sciences ."
+    }
+  ],
+  "retrieved_articles": [
+    "A06",
+    "A17"
+  ],
+  "context": "Retrieved passages:\n[A17] 2018-08-27 | luke@benzinga.com | Gilead's Yescarta Resceives European Marketing Authorization | Gilead (GILD) market impact on this trading day (2018-08-27): IIS +0, CAR +1.38%\nKite is engaged in the development of innovative cancer immunotherapies. The company is focused on chimeric antigen receptor and T cell receptor engineered cell therapies. For more information on Kite, please visit www.kitepharma.com .\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn the ZUMA-1 pivotal trial, Kite demonstrated a 99 percent manufacturing success rate with a median manufacturing turnaround time of 17 days, which is important to patients given the potential for rapid disease progression in this population. In 2017, Kite established a multi-disciplinary field team focused on providing education and logistics training for centers. Upon Yescarta\u2019s approval, this team will provide final site certification to 16 centers, enabling them to make Yescarta available to appropriate patients. This support is designed to assure the safe and effective use of Yescarta for patients and physicians. Kite is actively working to train more than 30 additional centers with an eventual target of 70 to 90 centers across the United States .\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\n\u201cTogether, Gilead and Kite will accelerate studies of CAR T therapy in multiple blood cancers and advance other cell therapy approaches for solid tumors, with the goal of helping patients with diverse cancers benefit from this new era of personalized cancer therapy.\u201d Yescarta will be manufactured in Kite\u2019s state-of-the-art commercial manufacturing facility in El Segundo, California . In the ZUMA-1 pivotal trial, Kite demonstrated a 99 percent manufacturing success rate with a median manufacturing turnaround time of 17 days, which is important to patients given the potential for rapid disease progression in this population. In 2017, Kite established a multi-disciplinary field team focused on providing education and logistics training for centers.\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nIn support of Yescarta therapy, Kite has developed Kite Konnect\u2122, a program enabled by an integrated technology platform that focuses on providing information and assistance throughout the Yescarta therapy process, including courier tracking for shipments and manufacturing status updates. Kite Konnect also will provide information related to insurance benefits and third-party resources available for travel support. Healthcare providers and patients can reach Kite Konnect at www.KiteKonnect.com or 1-844-454-KITE (1-844-454-5483). The list price of Yescarta in the United States is $373,000 . Yescarta has been granted Priority Medicines (PRIME) regulatory support for DLBCL in the European Union .\n\n[A06] 2017-10-18 | Hal Lindon | Gilead Subsidiary Kite Announces FDA Approval For Yescarta | Gilead (GILD) market impact on this trading day (2017-10-18): IIS +0, CAR +0.25%\nThis approval would not have been possible without the courageous commitment of patients and clinicians, as well as the ongoing dedication of Kite\u2019s employees,\u201d said Arie Belldegrun, MD, FACS, Founder of Kite. \u201cWe must also recognize the FDA for their ability to embrace and support transformational new technologies that treat life-threatening illnesses. We believe this is only the beginning for CAR T therapies.\u201d \u201cToday is an important day for patients with relapsed or refractory large B-cell lymphoma who have run out of options and have been waiting for new treatments that may help them in their fight against cancer,\u201d said John Milligan , PhD, President and Chief Executive Officer of Gilead Sciences .",
+  "answer": "The product Yescarta was developed by Kite, which is a subsidiary of Gilead Sciences. The news article does not mention any company acquiring Kite, so that information is not available in the provided context. The market impact associated with the FDA approval of Yescarta was an Information Impact Score (IIS) of +0 and a cumulative abnormal return (CAR) of +0.25% on the trading day of the announcement [A06]. No market impact data is provided for an acquisition, as no acquisition is described in the context.",
+  "cited_sources": [
+    "A06"
+  ],
+  "cited_subset_of_context": true,
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  }
+}

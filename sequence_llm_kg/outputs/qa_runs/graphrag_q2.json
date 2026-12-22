@@ -1,0 +1,172 @@
+{
+  "question_id": 2,
+  "question_type": "event / multiple entities",
+  "question": "Which regulators approved or recommended Yescarta, on which dates, and which news articles reported these decisions?",
+  "system": "GraphRAG",
+  "news_linked": [],
+  "entities": {
+    "Yescarta": {
+      "class": "ProductOrService",
+      "matched": "Yescarta"
+    }
+  },
+  "event_intents": [
+    "RegulatoryDecision"
+  ],
+  "relation_intents": [
+    "reports"
+  ],
+  "template": "events_of_product[RegulatoryDecision]",
+  "template_kind": "event",
+  "sparql": "SELECT ?event ?eventLabel ?date ?regulator ?regulatorLabel ?news ?headline ?iis ?car WHERE {\n  ?event a fin:RegulatoryDecision ; fin:relatesTo <http://example.org/gild-kg/resource/Yescarta> ; rdfs:label ?eventLabel ; fin:eventDate ?date .\n  OPTIONAL { ?event fin:decidedBy ?regulator . ?regulator rdfs:label ?regulatorLabel . }\n  ?news fin:reports ?event ; fin:headline ?headline .\n  OPTIONAL { ?event fin:isAssociatedWith ?mi . ?mi fin:iisScore ?iis ; fin:carValue ?car . }\n} ORDER BY ?date ?news",
+  "rows": [
+    {
+      "event": "http://example.org/gild-kg/resource/E05",
+      "eventLabel": "FDA approves Yescarta",
+      "date": "2017-10-18",
+      "regulator": "http://example.org/gild-kg/resource/FDA",
+      "regulatorLabel": "U.S. Food and Drug Administration (FDA)",
+      "news": "http://example.org/gild-kg/resource/News_A06",
+      "headline": "Gilead Subsidiary Kite Announces FDA Approval For Yescarta",
+      "iis": "0",
+      "car": "0.00254"
+    },
+    {
+      "event": "http://example.org/gild-kg/resource/E05",
+      "eventLabel": "FDA approves Yescarta",
+      "date": "2017-10-18",
+      "regulator": "http://example.org/gild-kg/resource/FDA",
+      "regulatorLabel": "U.S. Food and Drug Administration (FDA)",
+      "news": "http://example.org/gild-kg/resource/News_A07",
+      "headline": "Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug",
+      "iis": "0",
+      "car": "0.00254"
+    },
+    {
+      "event": "http://example.org/gild-kg/resource/E15",
+      "eventLabel": "EMA CHMP positive opinion for Yescarta",
+      "date": "2018-06-29",
+      "regulator": "http://example.org/gild-kg/resource/EMA_CHMP",
+      "regulatorLabel": "EMA Committee for Medicinal Products for Human Use (CHMP)",
+      "news": "http://example.org/gild-kg/resource/News_A15",
+      "headline": "Rival Novartis, Gilead CAR-T therapies win CHMP recommendations",
+      "iis": "0",
+      "car": "0.0173"
+    },
+    {
+      "event": "http://example.org/gild-kg/resource/E17",
+      "eventLabel": "European Commission grants marketing authorization for Yescarta",
+      "date": "2018-08-27",
+      "regulator": "http://example.org/gild-kg/resource/EuropeanCommission",
+      "regulatorLabel": "European Commission (EC)",
+      "news": "http://example.org/gild-kg/resource/News_A17",
+      "headline": "Gilead's Yescarta Resceives European Marketing Authorization",
+      "iis": "0",
+      "car": "0.01383"
+    }
+  ],
+  "nodes": [
+    "E05",
+    "E15",
+    "E17",
+    "EMA_CHMP",
+    "EuropeanCommission",
+    "FDA",
+    "News_A06",
+    "News_A07",
+    "News_A15",
+    "News_A17"
+  ],
+  "relationships": [
+    [
+      "E05",
+      "decidedBy",
+      "FDA"
+    ],
+    [
+      "E15",
+      "decidedBy",
+      "EMA_CHMP"
+    ],
+    [
+      "E17",
+      "decidedBy",
+      "EuropeanCommission"
+    ],
+    [
+      "News_A06",
+      "reports",
+      "E05"
+    ],
+    [
+      "News_A07",
+      "reports",
+      "E05"
+    ],
+    [
+      "News_A15",
+      "reports",
+      "E15"
+    ],
+    [
+      "News_A17",
+      "reports",
+      "E17"
+    ]
+  ],
+  "paths": [],
+  "supporting_articles": [
+    {
+      "article_id": "A06",
+      "date": "2017-10-18",
+      "publisher": "Hal Lindon",
+      "headline": "Gilead Subsidiary Kite Announces FDA Approval For Yescarta",
+      "url": "https://www.benzinga.com/general/biotech/17/10/10196833/gilead-subsidiary-kite-announces-fda-approval-for-yescarta",
+      "press_release": "https://www.gilead.com/news/news-details/2017/kites-yescarta-axicabtagene-ciloleucel-becomes-first-car-t-therapy-approved-by-the-fda-for-the-treatment-of-adult-patients-with-relapsed-or-refractory-large-b-cell-lymphoma-after-two-or-more",
+      "excerpt": "-- Manufacturing Success Rate of 99 Percent in ZUMA-1 Pivotal Trial with a Median 17 Day Turnaround Time -- FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)--Oct. 18, 2017-- Kite, a Gilead Company, (Nasdaq: GILD) today announced that the U.S. Food and Drug Administration ( FDA ) has granted regular approval to Yescarta\u2122 (axicabtagene ciloleucel), the first chimeric antigen receptor T cell (CAR T) therapy for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) n..."
+    },
+    {
+      "article_id": "A07",
+      "date": "2017-10-19",
+      "publisher": "Jayson Derrick",
+      "headline": "Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug",
+      "url": "https://www.benzinga.com/analyst-ratings/analyst-color/17/10/10200571/gileads-yescarta-cancer-treatment-approved-some-analyst",
+      "press_release": "",
+      "excerpt": ""
+    },
+    {
+      "article_id": "A15",
+      "date": "2018-06-29",
+      "publisher": "Seeking Alpha",
+      "headline": "Rival Novartis, Gilead CAR-T therapies win CHMP recommendations",
+      "url": "https://seekingalpha.com/news/3367158-rival-novartis-gilead-car-t-therapies-win-chmp-recommendations?source=partner_benzinga",
+      "press_release": "https://www.gilead.com/news/news-details/2018/european-chmp-adopts-positive-opinion-for-yescarta-axicabtagene-ciloleucel-for-the-treatment-of-relapsed-or-refractory-dlbcl-and-pmbcl-after-two-or-more-lines-of-systemic-therapy",
+      "excerpt": "FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)--Jun. 29, 2018-- Kite, a Gilead Company (Nasdaq: GILD), today announced that the European Medicines Agency\u2019s (EMA) Committee for Medicinal Products for Human Use (CHMP) has issued a positive opinion on the company\u2019s Marketing Authorization Application (MAA) for Yescarta \u00ae (axicabtagene ciloleucel) as a treatment for adult patients with relapsed or refractory diffuse large B-cell lymphoma (DLBCL) and primary mediastinal large B-cell lymphoma (PMBCL), after two or more lines of systemic therapy. This press release features multimedia. ..."
+    },
+    {
+      "article_id": "A17",
+      "date": "2018-08-27",
+      "publisher": "luke@benzinga.com",
+      "headline": "Gilead's Yescarta Resceives European Marketing Authorization",
+      "url": "https://www.benzinga.com/news/18/08/12261506/gileads-yescarta-resceives-european-marketing-authorization",
+      "press_release": "https://www.gilead.com/news/news-details/2018/yescarta-axicabtagene-ciloleucel-receives-european-marketing-authorization-for-the-treatment-of-relapsed-or-refractory-dlbcl-and-pmbcl-after-two-or-more-lines-of-systemic-therapy",
+      "excerpt": "-- New Option for Adult Patients in Europe as Axicabtagene Ciloleucel Becomes the First CAR T to Receive European Approval for Two Types of Aggressive Non-Hodgkin Lymphoma -- SANTA MONICA, Calif. --(BUSINESS WIRE)--Aug. 27, 2018-- Kite, a Gilead Company (Nasdaq: GILD), today announced that the European Commission (EC) has granted Marketing Authorization for Yescarta \u00ae (axicabtagene ciloleucel) as a treatment for adult patients with relapsed or refractory diffuse large B-cell lymphoma (DLBCL) and primary mediastinal large B-cell lymphoma (PMBCL), after two or more lines of systemic therapy.The ..."
+    }
+  ],
+  "context": "Knowledge-graph facts:\n- E05 [E05] --decidedBy--> FDA [FDA]\n- E15 [E15] --decidedBy--> EMA_CHMP [EMA_CHMP]\n- E17 [E17] --decidedBy--> EuropeanCommission [EuropeanCommission]\n- News_A06 [News_A06] --reports--> E05 [E05]\n- News_A07 [News_A07] --reports--> E05 [E05]\n- News_A15 [News_A15] --reports--> E15 [E15]\n- News_A17 [News_A17] --reports--> E17 [E17]\n\nEvent and market-impact details:\n- E05 E05 | RegulatoryDecision | 2017-10-18 | First CAR T therapy approved for adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy; US list price $373,000. | reported by [A06], [A07]\n- E15 E15 | RegulatoryDecision | 2018-06-29 | CHMP recommends approval of Yescarta for r/r DLBCL and PMBCL after two or more lines of therapy; the rival Novartis CAR-T therapy also wins a CHMP recommendation (headline). | reported by [A15]\n- E17 E17 | RegulatoryDecision | 2018-08-27 | Approval for r/r DLBCL and PMBCL after two or more lines of systemic therapy in the 28 EU countries plus Norway, Iceland and Liechtenstein. | reported by [A17]\n\nSupporting news articles:\n[A06] 2017-10-18 | Hal Lindon | \"Gilead Subsidiary Kite Announces FDA Approval For Yescarta\"\n     press release excerpt: -- Manufacturing Success Rate of 99 Percent in ZUMA-1 Pivotal Trial with a Median 17 Day Turnaround Time -- FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)--Oct. 18, 2017-- Kite, a Gilead Company, (Nasdaq: GILD) today announced that the U.S. Food and Drug Administration ( FDA ) has granted regular approval to Yescarta\u2122 (axicabtagene ciloleucel), the first chimeric antigen receptor T cell (CAR T) therapy for the treatment of adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy, including diffuse large B-cell lymphoma (DLBCL) n...\n[A07] 2017-10-19 | Jayson Derrick | \"Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug\"\n[A15] 2018-06-29 | Seeking Alpha | \"Rival Novartis, Gilead CAR-T therapies win CHMP recommendations\"\n     press release excerpt: FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)--Jun. 29, 2018-- Kite, a Gilead Company (Nasdaq: GILD), today announced that the European Medicines Agency\u2019s (EMA) Committee for Medicinal Products for Human Use (CHMP) has issued a positive opinion on the company\u2019s Marketing Authorization Application (MAA) for Yescarta \u00ae (axicabtagene ciloleucel) as a treatment for adult patients with relapsed or refractory diffuse large B-cell lymphoma (DLBCL) and primary mediastinal large B-cell lymphoma (PMBCL), after two or more lines of systemic therapy. This press release features multimedia. ...\n[A17] 2018-08-27 | luke@benzinga.com | \"Gilead's Yescarta Resceives European Marketing Authorization\"\n     press release excerpt: -- New Option for Adult Patients in Europe as Axicabtagene Ciloleucel Becomes the First CAR T to Receive European Approval for Two Types of Aggressive Non-Hodgkin Lymphoma -- SANTA MONICA, Calif. --(BUSINESS WIRE)--Aug. 27, 2018-- Kite, a Gilead Company (Nasdaq: GILD), today announced that the European Commission (EC) has granted Marketing Authorization for Yescarta \u00ae (axicabtagene ciloleucel) as a treatment for adult patients with relapsed or refractory diffuse large B-cell lymphoma (DLBCL) and primary mediastinal large B-cell lymphoma (PMBCL), after two or more lines of systemic therapy.The ...",
+  "answer": "The U.S. Food and Drug Administration (FDA) granted regular approval for Yescarta on 2017-10-18, reported by news articles A06 and A07. The European Medicines Agency\u2019s Committee for Medicinal Products for Human Use (EMA\u202fCHMP) issued a positive recommendation for Yescarta on 2018-06-29, reported by article A15. The European Commission granted marketing authorization for Yescarta on 2018-08-27, reported by article A17.",
+  "cited_sources": [
+    "A06",
+    "A07",
+    "A15",
+    "A17"
+  ],
+  "cited_subset_of_context": true,
+  "generation_settings": {
+    "model": "gpt-oss",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 2048,
+    "reasoning_effort": "low"
+  }
+}
