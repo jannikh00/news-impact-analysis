@@ -1,0 +1,748 @@
+@prefix fin: <http://example.org/gild-kg/ontology#> .
+@prefix kg: <http://example.org/gild-kg/resource/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kg:News_A01 a fin:FinancialNews ;
+    rdfs:label "Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share" ;
+    fin:articleId "A01"^^xsd:string ;
+    fin:headline "Gilead to Acquire Kite Pharma for $11.9B Cash, $180/Share"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20170828 ;
+    fin:publicationDate "2017-08-28"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Paul_Quintaro ;
+    fin:reports kg:E01 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2017/gilead-sciences-to-acquire-kite-pharma-for-119-billion"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/m-a/17/08/9981526/gilead-to-acquire-kite-pharma-for-11-9b-cash-180share"^^xsd:anyURI .
+
+kg:News_A02 a fin:FinancialNews ;
+    rdfs:label "Gilead Seeks Diversification Into Immuno-oncology Space With $11.9 Billion Kite Pharma Acquisition" ;
+    fin:articleId "A02"^^xsd:string ;
+    fin:headline "Gilead Seeks Diversification Into Immuno-oncology Space With $11.9 Billion Kite Pharma Acquisition"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20170828 ;
+    fin:publicationDate "2017-08-28"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Shanthi_Rexaline ;
+    fin:reports kg:E01 ;
+    fin:url "https://www.benzinga.com/general/biotech/17/08/9982043/gilead-seeks-diversification-into-immuno-oncology-space-with-11-9-bill"^^xsd:anyURI .
+
+kg:News_A03 a fin:FinancialNews ;
+    rdfs:label "Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma" ;
+    fin:articleId "A03"^^xsd:string ;
+    fin:headline "Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20170828 ;
+    fin:publicationDate "2017-08-28"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Joel_Elconin ;
+    fin:reports kg:E01,
+        kg:E02 ;
+    fin:url "https://www.benzinga.com/trading-ideas/technicals/17/08/9983470/juno-therapeutics-jumps-17-after-gileads-purchase-of-kite-pha"^^xsd:anyURI .
+
+kg:News_A04 a fin:FinancialNews ;
+    rdfs:label "Gilead Gets An Upgrade Amid 'Game-Changing' Kite Deal" ;
+    fin:articleId "A04"^^xsd:string ;
+    fin:headline "Gilead Gets An Upgrade Amid 'Game-Changing' Kite Deal"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20170831 ;
+    fin:publicationDate "2017-08-31"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Elizabeth_Balboa ;
+    fin:reports kg:E03 ;
+    fin:url "https://www.benzinga.com/analyst-ratings/analyst-color/17/08/10001510/gilead-gets-an-upgrade-amid-game-changing-kite-deal"^^xsd:anyURI .
+
+kg:News_A05 a fin:FinancialNews ;
+    rdfs:label "Gilead, Kite Pharma Report Expiration Of HSR Waiting Period" ;
+    fin:articleId "A05"^^xsd:string ;
+    fin:headline "Gilead, Kite Pharma Report Expiration Of HSR Waiting Period"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20170926 ;
+    fin:publicationDate "2017-09-26"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Paul_Quintaro ;
+    fin:reports kg:E04 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2017/gilead-sciences-and-kite-pharma-announce-expiration-of-hart-scott-rodino-waiting-period"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/m-a/17/09/10100687/gilead-kite-pharma-report-expiration-of-hsr-waiting-period"^^xsd:anyURI .
+
+kg:News_A06 a fin:FinancialNews ;
+    rdfs:label "Gilead Subsidiary Kite Announces FDA Approval For Yescarta" ;
+    fin:articleId "A06"^^xsd:string ;
+    fin:headline "Gilead Subsidiary Kite Announces FDA Approval For Yescarta"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20171018 ;
+    fin:publicationDate "2017-10-18"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Hal_Lindon ;
+    fin:reports kg:E05 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2017/kites-yescarta-axicabtagene-ciloleucel-becomes-first-car-t-therapy-approved-by-the-fda-for-the-treatment-of-adult-patients-with-relapsed-or-refractory-large-b-cell-lymphoma-after-two-or-more"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/general/biotech/17/10/10196833/gilead-subsidiary-kite-announces-fda-approval-for-yescarta"^^xsd:anyURI .
+
+kg:News_A07 a fin:FinancialNews ;
+    rdfs:label "Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug" ;
+    fin:articleId "A07"^^xsd:string ;
+    fin:headline "Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20171019 ;
+    fin:publicationDate "2017-10-19"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Jayson_Derrick ;
+    fin:reports kg:E05 ;
+    fin:url "https://www.benzinga.com/analyst-ratings/analyst-color/17/10/10200571/gileads-yescarta-cancer-treatment-approved-some-analyst"^^xsd:anyURI .
+
+kg:News_A08 a fin:FinancialNews ;
+    rdfs:label "Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M" ;
+    fin:articleId "A08"^^xsd:string ;
+    fin:headline "Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs For ~$567M"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20171207 ;
+    fin:publicationDate "2017-12-07"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Paul_Quintaro ;
+    fin:reports kg:E06 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2017/gilead-sciences-and-kite-to-acquire-cell-design-labs"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/m-a/17/12/10888530/gilead-sciences-reports-deal-with-subsidiary-kite-to-acquire-cell-design-lab"^^xsd:anyURI .
+
+kg:News_A09 a fin:FinancialNews ;
+    rdfs:label "Gilead's Kite Announces Long-Term Data From Pivotal ZUMA-1 Study of Yescarta in Patients With Refractory Large B-cell Lymphoma at #ASH2017" ;
+    fin:articleId "A09"^^xsd:string ;
+    fin:headline "Gilead's Kite Announces Long-Term Data From Pivotal ZUMA-1 Study of Yescarta in Patients With Refractory Large B-cell Lymphoma at #ASH2017"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20171211 ;
+    fin:publicationDate "2017-12-10"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Charles_Gross ;
+    fin:reports kg:E07 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2017/kite-announces-long-term-data-from-pivotal-zuma-1-study-of-yescarta-axicabtagene-ciloleucel-in-patients-with-refractory-large-b-cell-lymphoma"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/17/12/10894884/kite-announces-long-term-data-from-pivotal-zuma-1-study-of-yescarta-in-patients-"^^xsd:anyURI .
+
+kg:News_A10 a fin:FinancialNews ;
+    rdfs:label "Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational Combo Of Yescarta, Pfizer's Utomilumab In Large B-Cell Lymphoma" ;
+    fin:articleId "A10"^^xsd:string ;
+    fin:headline "Gilead's Kite Pharma Reports Clinical Collaboration To Evaluate Investigational Combo Of Yescarta, Pfizer's Utomilumab In Large B-Cell Lymphoma"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20180118 ;
+    fin:publicationDate "2018-01-18"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Paul_Quintaro ;
+    fin:reports kg:E08 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/kite-announces-clinical-collaboration-to-evaluate-investigational-combination-of-yescarta-axicabtagene-ciloleucel-and-pfizers-utomilumab-in-large-b-cell-lymphoma"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/fda/18/01/11045982/gileads-kite-pharma-reports-clinical-collaboration-to-evaluate-investigation"^^xsd:anyURI .
+
+kg:News_A11 a fin:FinancialNews ;
+    rdfs:label "Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cell Therapies For Cancer Treatment, Sangamo To Receive Upfront Payment Of $150M With $3.01B In Potential Milestone Payments" ;
+    fin:articleId "A11"^^xsd:string ;
+    fin:headline "Gilead's Kite, Sangamo Therapeutics Partner To Develop Generation Engineered Cell Therapies For Cancer Treatment, Sangamo To Receive Upfront Payment Of $150M With $3.01B In Potential Milestone Payments"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20180222 ;
+    fin:publicationDate "2018-02-22"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Eddie_Staley ;
+    fin:reports kg:E09 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/kite-a-gilead-company-and-sangamo-therapeutics-announce-collaboration-to-develop-next-generation-engineered-cell-therapies-for-the-treatment-of-cancer"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/contracts/18/02/11240911/gileads-kite-sangamo-therapeutics-partner-to-develop-generation-engine"^^xsd:anyURI .
+
+kg:News_A12 a fin:FinancialNews ;
+    rdfs:label "Gilead Subsidiary Kite Acquires Certain Facilities From Astellas, No Terms Disclosed" ;
+    fin:articleId "A12"^^xsd:string ;
+    fin:headline "Gilead Subsidiary Kite Acquires Certain Facilities From Astellas, No Terms Disclosed"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20180418 ;
+    fin:publicationDate "2018-04-18"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Hal_Lindon ;
+    fin:reports kg:E10 ;
+    fin:url "https://www.benzinga.com/news/m-a/18/04/11540202/gilead-subsidiary-kite-acquires-certain-facilities-from-astellas-no-terms-di"^^xsd:anyURI .
+
+kg:News_A13 a fin:FinancialNews ;
+    rdfs:label "Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline" ;
+    fin:articleId "A13"^^xsd:string ;
+    fin:headline "Gilead's Kite Pharma Reports New Global Facilities, Expanded Collaboration With National Cancer Institute To Support Cell Therapy Pipeline"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20180515 ;
+    fin:publicationDate "2018-05-15"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Benzinga_Newsdesk ;
+    fin:reports kg:E10,
+        kg:E11,
+        kg:E12 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/kite-announces-new-worldwide-facilities-and-expanded-collaboration-with-national-cancer-institute-to-support-cell-therapy-pipeline"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/fda/18/05/11713233/gileads-kite-pharma-reports-new-global-facilities-expanded-collaboration-wit"^^xsd:anyURI .
+
+kg:News_A14 a fin:FinancialNews ;
+    rdfs:label "Gilead's Kite Rports ZUMA-1 Data Suggest Patient Response To Yescarta At 3 Months Could Be Predictive Of Longer-Term Response In refractory B-Cell Lymphoma" ;
+    fin:articleId "A14"^^xsd:string ;
+    fin:headline "Gilead's Kite Rports ZUMA-1 Data Suggest Patient Response To Yescarta At 3 Months Could Be Predictive Of Longer-Term Response In refractory B-Cell Lymphoma"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20180604 ;
+    fin:publicationDate "2018-06-04"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Benzinga_Newsdesk ;
+    fin:reports kg:E13,
+        kg:E14 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/kite-announces-new-data-analyses-for-car-t-therapy-in-patients-with-blood-cancers-at-the-2018-american-society-of-clinical-oncology-meeting"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/18/06/11821887/gileads-kite-rports-zuma-1-data-suggest-patient-response-to-yescarta-at-3-months"^^xsd:anyURI .
+
+kg:News_A15 a fin:FinancialNews ;
+    rdfs:label "Rival Novartis, Gilead CAR-T therapies win CHMP recommendations" ;
+    fin:articleId "A15"^^xsd:string ;
+    fin:headline "Rival Novartis, Gilead CAR-T therapies win CHMP recommendations"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20180629 ;
+    fin:publicationDate "2018-06-29"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Seeking_Alpha ;
+    fin:reports kg:E15 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/european-chmp-adopts-positive-opinion-for-yescarta-axicabtagene-ciloleucel-for-the-treatment-of-relapsed-or-refractory-dlbcl-and-pmbcl-after-two-or-more-lines-of-systemic-therapy"^^xsd:anyURI ;
+    fin:url "https://seekingalpha.com/news/3367158-rival-novartis-gilead-car-t-therapies-win-chmp-recommendations?source=partner_benzinga"^^xsd:anyURI .
+
+kg:News_A16 a fin:FinancialNews ;
+    rdfs:label "Gilead's Kite, Gadeta Report Strategic Partnership to Advance Gamma Delta T Cell Receptor Technology for Solid Tumors" ;
+    fin:articleId "A16"^^xsd:string ;
+    fin:headline "Gilead's Kite, Gadeta Report Strategic Partnership to Advance Gamma Delta T Cell Receptor Technology for Solid Tumors"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20180719 ;
+    fin:publicationDate "2018-07-19"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Benzinga_Newsdesk ;
+    fin:reports kg:E16 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/kite-and-gadeta-announce-strategic-collaboration-to-advance-gamma-delta-t-cell-receptor-technology-for-solid-tumors"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/18/07/12043458/gileads-kite-gadeta-report-strategic-partnership-to-advance-gamma-delta-t-cell-r"^^xsd:anyURI .
+
+kg:News_A17 a fin:FinancialNews ;
+    rdfs:label "Gilead's Yescarta Resceives European Marketing Authorization" ;
+    fin:articleId "A17"^^xsd:string ;
+    fin:headline "Gilead's Yescarta Resceives European Marketing Authorization"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20180827 ;
+    fin:publicationDate "2018-08-27"^^xsd:date ;
+    fin:publishedBy kg:Publisher_luke_benzinga_com ;
+    fin:reports kg:E17 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/yescarta-axicabtagene-ciloleucel-receives-european-marketing-authorization-for-the-treatment-of-relapsed-or-refractory-dlbcl-and-pmbcl-after-two-or-more-lines-of-systemic-therapy"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/18/08/12261506/gileads-yescarta-resceives-european-marketing-authorization"^^xsd:anyURI .
+
+kg:News_A18 a fin:FinancialNews ;
+    rdfs:label "Gilead Subsidiary, Kite, And HiFiBiO Therapeutics Announce Research Collaboration o Develop Technology For The Potential Discovery Of Neoantigen-Reactive T Cell Receptors (TCRs) Cancer Treatment; HiFiBio Will Receive $10M Upfront Payment" ;
+    fin:articleId "A18"^^xsd:string ;
+    fin:headline "Gilead Subsidiary, Kite, And HiFiBiO Therapeutics Announce Research Collaboration o Develop Technology For The Potential Discovery Of Neoantigen-Reactive T Cell Receptors (TCRs) Cancer Treatment; HiFiBio Will Receive $10M Upfront Payment"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20181002 ;
+    fin:publicationDate "2018-10-02"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Benzinga_Newsdesk ;
+    fin:reports kg:E18 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/kite-and-hifibio-therapeutics-announce-a-research-collaboration-to-develop-technology-for-the-potential-discovery-of-neoantigen-reactive-t-cell-receptors-tcrs-for-the-treatment-of-cancer"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/general/biotech/18/10/12440387/gilead-subsidiary-kite-and-hifibio-therapeutics-announce-research-col"^^xsd:anyURI .
+
+kg:News_A19 a fin:FinancialNews ;
+    rdfs:label "Gilead's Kite Announces Two-Year Data for Yescarta in Patients With Refractory Large B-Cell Lymphoma at ASH 2018; Median Duration Of Complete Response Was Not Reached; Median Overall Survival Was Not Reached" ;
+    fin:articleId "A19"^^xsd:string ;
+    fin:headline "Gilead's Kite Announces Two-Year Data for Yescarta in Patients With Refractory Large B-Cell Lymphoma at ASH 2018; Median Duration Of Complete Response Was Not Reached; Median Overall Survival Was Not Reached"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20181203 ;
+    fin:publicationDate "2018-12-02"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Charles_Gross ;
+    fin:reports kg:E19 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/kite-announces-two-year-data-for-yescarta-axicabtagene-ciloleucel-in-patients-with-refractory-large-b-cell-lymphoma"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/18/12/12784272/gileads-kite-announces-two-year-data-for-yescarta-in-patients-with-refractory-la"^^xsd:anyURI .
+
+kg:News_A20 a fin:FinancialNews ;
+    rdfs:label "Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018" ;
+    fin:articleId "A20"^^xsd:string ;
+    fin:headline "Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018"^^xsd:string ;
+    fin:isAssociatedWith kg:MI_GILD_20181204 ;
+    fin:publicationDate "2018-12-04"^^xsd:date ;
+    fin:publishedBy kg:Publisher_Charles_Gross ;
+    fin:reports kg:E20 ;
+    fin:supportingText "https://www.gilead.com/news/news-details/2018/kite-announces-updated-data-from-zuma-3-study-of-kte-x19-in-adult-patients-with-relapsed-or-refractory-acute-lymphoblastic-leukemia"^^xsd:anyURI ;
+    fin:url "https://www.benzinga.com/news/18/12/12792827/gileads-kite-announces-updated-data-from-zuma-3-study-of-kte-x19-in-adult-patien"^^xsd:anyURI .
+
+kg:ALL a fin:Disease ;
+    rdfs:label "relapsed/refractory acute lymphoblastic leukemia (ALL)" ;
+    skos:altLabel "ALL",
+        "acute lymphoblastic leukemia" .
+
+kg:Astellas a fin:Company ;
+    rdfs:label "Astellas Pharma" ;
+    skos:altLabel "Astellas",
+        "Astellas Pharma Inc." .
+
+kg:CellDesignLabs a fin:Company ;
+    rdfs:label "Cell Design Labs" ;
+    fin:develops kg:SynNotch,
+        kg:Throttle ;
+    skos:altLabel "Cell Design Labs, Inc." .
+
+kg:DLBCL a fin:Disease ;
+    rdfs:label "diffuse large B-cell lymphoma (DLBCL)" ;
+    skos:altLabel "DLBCL",
+        "diffuse large B-cell" .
+
+kg:E02 a fin:MarketReaction ;
+    rdfs:label "Juno Therapeutics shares jump 17% after the Gilead-Kite deal" ;
+    fin:description "Shares of CAR-T peer Juno Therapeutics rose 17% on the deal news."^^xsd:string ;
+    fin:eventDate "2017-08-28"^^xsd:date ;
+    fin:involves kg:JunoTherapeutics ;
+    fin:isAssociatedWith kg:MI_GILD_20170828 .
+
+kg:E03 a fin:AnalystAction ;
+    rdfs:label "Analyst upgrade of Gilead after the Kite deal" ;
+    fin:description "Gilead receives an analyst upgrade amid the 'game-changing' Kite deal."^^xsd:string ;
+    fin:eventDate "2017-08-31"^^xsd:date ;
+    fin:involves kg:Gilead ;
+    fin:isAssociatedWith kg:MI_GILD_20170831 .
+
+kg:E04 a fin:RegulatoryDecision ;
+    rdfs:label "HSR antitrust waiting period for the Kite tender offer expires" ;
+    fin:decidedBy kg:FTC_DOJ ;
+    fin:description "The Hart-Scott-Rodino waiting period for Gilead's cash tender offer for Kite expired at 11:59 p.m. on September 25, 2017; closing expected early October 2017."^^xsd:string ;
+    fin:eventDate "2017-09-25"^^xsd:date ;
+    fin:involves kg:Gilead,
+        kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20170926 ;
+    fin:partOf kg:E01 .
+
+kg:E06 a fin:AcquisitionEvent ;
+    rdfs:label "Gilead and Kite agree to acquire Cell Design Labs" ;
+    fin:acquiredCompany kg:CellDesignLabs ;
+    fin:acquirer kg:Gilead ;
+    fin:dealValueUSD 567000000.0 ;
+    fin:description "Gilead to acquire Cell Design Labs (including the ~12.2% held by Kite) for up to about $567 million (~$175 million upfront), adding the synNotch and Throttle platforms."^^xsd:string ;
+    fin:eventDate "2017-12-07"^^xsd:date ;
+    fin:involves kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20171207 ;
+    fin:relatesTo kg:SynNotch,
+        kg:Throttle .
+
+kg:E07 a fin:ClinicalTrialResult ;
+    rdfs:label "Long-term ZUMA-1 data for Yescarta (ASH 2017)" ;
+    fin:concernsTrial kg:ZUMA1 ;
+    fin:description "Minimum one-year follow-up after a single infusion: 42% of patients still responding, 40% in complete remission."^^xsd:string ;
+    fin:eventDate "2017-12-10"^^xsd:date ;
+    fin:involves kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20171211 ;
+    fin:relatesTo kg:Yescarta .
+
+kg:E08 a fin:PartnershipEvent ;
+    rdfs:label "Kite-Pfizer clinical collaboration on Yescarta plus utomilumab" ;
+    fin:description "Phase 1/2 study of Yescarta combined with Pfizer's utomilumab in refractory large B-cell lymphoma, sponsored by Kite."^^xsd:string ;
+    fin:eventDate "2018-01-18"^^xsd:date ;
+    fin:isAssociatedWith kg:MI_GILD_20180118 ;
+    fin:partner kg:KitePharma,
+        kg:Pfizer ;
+    fin:relatesTo kg:Utomilumab,
+        kg:Yescarta .
+
+kg:E09 a fin:PartnershipEvent ;
+    rdfs:label "Kite-Sangamo collaboration on ZFN-engineered cell therapies" ;
+    fin:description "Worldwide collaboration using Sangamo's ZFN technology for next-generation ex vivo cell therapies; $150 million upfront, up to $3.01 billion in payments."^^xsd:string ;
+    fin:eventDate "2018-02-22"^^xsd:date ;
+    fin:isAssociatedWith kg:MI_GILD_20180222 ;
+    fin:partner kg:KitePharma,
+        kg:Sangamo ;
+    fin:relatesTo kg:ZFN .
+
+kg:E11 a fin:Event ;
+    rdfs:label "Kite leases a cell-therapy manufacturing site in the Netherlands" ;
+    fin:description "117,000 sq ft site in Hoofddorp to manufacture cell therapies (incl. axi-cel) for patients in Europe; 300+ jobs when fully operational in 2020."^^xsd:string ;
+    fin:eventDate "2018-05-15"^^xsd:date ;
+    fin:involves kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20180515 ;
+    fin:relatesTo kg:Yescarta .
+
+kg:E12 a fin:PartnershipEvent ;
+    rdfs:label "Kite-NCI research collaboration (CRADA) on neoantigen cell therapies" ;
+    fin:description "New Cooperative Research and Development Agreement with the National Cancer Institute, supported by a leased site in Gaithersburg, Maryland."^^xsd:string ;
+    fin:eventDate "2018-05-15"^^xsd:date ;
+    fin:isAssociatedWith kg:MI_GILD_20180515 ;
+    fin:partner kg:KitePharma,
+        kg:NCI .
+
+kg:E13 a fin:ClinicalTrialResult ;
+    rdfs:label "ZUMA-1 analyses for Yescarta at ASCO 2018" ;
+    fin:concernsTrial kg:ZUMA1 ;
+    fin:description "Response status (e.g. at three months) may predict progression-free survival; responses consistent across prior lines of therapy."^^xsd:string ;
+    fin:eventDate "2018-06-04"^^xsd:date ;
+    fin:involves kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20180604 ;
+    fin:relatesTo kg:Yescarta .
+
+kg:E14 a fin:ClinicalTrialResult ;
+    rdfs:label "ZUMA-3 analysis of KTE-C19 in ALL at ASCO 2018" ;
+    fin:concernsTrial kg:ZUMA3 ;
+    fin:description "Patients with relapsed/refractory ALL responded to KTE-C19 regardless of prior blinatumomab."^^xsd:string ;
+    fin:eventDate "2018-06-04"^^xsd:date ;
+    fin:involves kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20180604 ;
+    fin:relatesTo kg:KTE_X19 .
+
+kg:E15 a fin:RegulatoryDecision ;
+    rdfs:label "EMA CHMP positive opinion for Yescarta" ;
+    fin:decidedBy kg:EMA_CHMP ;
+    fin:description "CHMP recommends approval of Yescarta for r/r DLBCL and PMBCL after two or more lines of therapy; the rival Novartis CAR-T therapy also wins a CHMP recommendation (headline)."^^xsd:string ;
+    fin:eventDate "2018-06-29"^^xsd:date ;
+    fin:involves kg:KitePharma,
+        kg:Novartis ;
+    fin:isAssociatedWith kg:MI_GILD_20180629 ;
+    fin:relatesTo kg:NovartisCART,
+        kg:Yescarta .
+
+kg:E16 a fin:PartnershipEvent ;
+    rdfs:label "Kite-Gadeta collaboration on gamma delta TCR therapies" ;
+    fin:description "Strategic collaboration on gamma delta TCR therapies; Kite funds R&D, buys equity and holds an exclusive option to acquire Gadeta."^^xsd:string ;
+    fin:eventDate "2018-07-19"^^xsd:date ;
+    fin:isAssociatedWith kg:MI_GILD_20180719 ;
+    fin:partner kg:Gadeta,
+        kg:KitePharma ;
+    fin:relatesTo kg:TEGs .
+
+kg:E17 a fin:RegulatoryDecision ;
+    rdfs:label "European Commission grants marketing authorization for Yescarta" ;
+    fin:decidedBy kg:EuropeanCommission ;
+    fin:description "Approval for r/r DLBCL and PMBCL after two or more lines of systemic therapy in the 28 EU countries plus Norway, Iceland and Liechtenstein."^^xsd:string ;
+    fin:eventDate "2018-08-27"^^xsd:date ;
+    fin:involves kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20180827 ;
+    fin:relatesTo kg:Yescarta .
+
+kg:E18 a fin:PartnershipEvent ;
+    rdfs:label "Kite-HiFiBiO research collaboration on neoantigen-reactive TCRs" ;
+    fin:description "Research collaboration and license agreement; Kite holds an exclusive option to license HiFiBiO's platform for TCR-engineered T cell therapies."^^xsd:string ;
+    fin:eventDate "2018-10-02"^^xsd:date ;
+    fin:isAssociatedWith kg:MI_GILD_20181002 ;
+    fin:partner kg:HiFiBiO,
+        kg:KitePharma ;
+    fin:relatesTo kg:HiFiBiO_Platform .
+
+kg:E19 a fin:ClinicalTrialResult ;
+    rdfs:label "Two-year ZUMA-1 data for Yescarta (ASH 2018)" ;
+    fin:concernsTrial kg:ZUMA1 ;
+    fin:description "Minimum two-year follow-up (median 27.1 months): 39% of patients in ongoing response; published in The Lancet Oncology."^^xsd:string ;
+    fin:eventDate "2018-12-02"^^xsd:date ;
+    fin:involves kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20181203 ;
+    fin:relatesTo kg:Yescarta .
+
+kg:E20 a fin:ClinicalTrialResult ;
+    rdfs:label "Updated ZUMA-3 data for KTE-X19 in ALL (ASH 2018)" ;
+    fin:concernsTrial kg:ZUMA3 ;
+    fin:description "Median follow-up 15.1 months: 69% of evaluable patients (25/36) achieved complete remission (CR/CRi); Phase 2 portion now enrolling."^^xsd:string ;
+    fin:eventDate "2018-12-03"^^xsd:date ;
+    fin:involves kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20181204 ;
+    fin:relatesTo kg:KTE_X19 .
+
+kg:EMA_CHMP a fin:Regulator ;
+    rdfs:label "EMA Committee for Medicinal Products for Human Use (CHMP)" ;
+    skos:altLabel "CHMP",
+        "EMA",
+        "European Medicines Agency" .
+
+kg:EuropeanCommission a fin:Regulator ;
+    rdfs:label "European Commission (EC)" ;
+    skos:altLabel "EC",
+        "European Commission" .
+
+kg:FDA a fin:Regulator ;
+    rdfs:label "U.S. Food and Drug Administration (FDA)" ;
+    skos:altLabel "FDA",
+        "Food and Drug Administration" .
+
+kg:FTC_DOJ a fin:Regulator ;
+    rdfs:label "U.S. FTC and DOJ Antitrust Division (HSR Act review)" ;
+    skos:altLabel "FTC",
+        "HSR",
+        "antitrust" .
+
+kg:JunoTherapeutics a fin:Company ;
+    rdfs:label "Juno Therapeutics" ;
+    skos:altLabel "Juno" .
+
+kg:KITE_585 a fin:ProductOrService ;
+    rdfs:label "KITE-585 (anti-BCMA CAR T candidate)" ;
+    fin:indicatedFor kg:MultipleMyeloma ;
+    skos:altLabel "KITE-585" .
+
+kg:LBCL a fin:Disease ;
+    rdfs:label "relapsed/refractory large B-cell lymphoma" ;
+    skos:altLabel "large B-cell lymphoma",
+        "lymphoma" .
+
+kg:MI_GILD_20171019 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2017-10-19: IIS +0" ;
+    fin:carValue -0.00321 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2017-10-19"^^xsd:date .
+
+kg:MultipleMyeloma a fin:Disease ;
+    rdfs:label "multiple myeloma" ;
+    skos:altLabel "multiple myeloma",
+        "myeloma" .
+
+kg:Novartis a fin:Company ;
+    rdfs:label "Novartis" ;
+    fin:develops kg:NovartisCART .
+
+kg:PMBCL a fin:Disease ;
+    rdfs:label "primary mediastinal large B-cell lymphoma (PMBCL)" ;
+    skos:altLabel "PMBCL" .
+
+kg:Publisher_Eddie_Staley a fin:Publisher ;
+    rdfs:label "Eddie Staley" .
+
+kg:Publisher_Elizabeth_Balboa a fin:Publisher ;
+    rdfs:label "Elizabeth Balboa" .
+
+kg:Publisher_Jayson_Derrick a fin:Publisher ;
+    rdfs:label "Jayson Derrick" .
+
+kg:Publisher_Joel_Elconin a fin:Publisher ;
+    rdfs:label "Joel Elconin" .
+
+kg:Publisher_Seeking_Alpha a fin:Publisher ;
+    rdfs:label "Seeking Alpha" .
+
+kg:Publisher_Shanthi_Rexaline a fin:Publisher ;
+    rdfs:label "Shanthi Rexaline" .
+
+kg:Publisher_luke_benzinga_com a fin:Publisher ;
+    rdfs:label "luke@benzinga.com" .
+
+kg:SolidTumors a fin:Disease ;
+    rdfs:label "solid tumors" ;
+    skos:altLabel "solid tumor",
+        "solid tumors" .
+
+kg:E05 a fin:RegulatoryDecision ;
+    rdfs:label "FDA approves Yescarta" ;
+    fin:decidedBy kg:FDA ;
+    fin:description "First CAR T therapy approved for adult patients with relapsed or refractory large B-cell lymphoma after two or more lines of systemic therapy; US list price $373,000."^^xsd:string ;
+    fin:eventDate "2017-10-18"^^xsd:date ;
+    fin:involves kg:Gilead,
+        kg:KitePharma ;
+    fin:isAssociatedWith kg:MI_GILD_20171018 ;
+    fin:relatesTo kg:Yescarta .
+
+kg:E10 a fin:AcquisitionEvent ;
+    rdfs:label "Kite buys a Santa Monica facility from Astellas" ;
+    fin:acquirer kg:KitePharma ;
+    fin:description "Kite acquires a building in Santa Monica from Astellas Pharma for cell therapy research, development and clinical manufacturing (no terms disclosed)."^^xsd:string ;
+    fin:eventDate "2018-04-18"^^xsd:date ;
+    fin:involves kg:Astellas ;
+    fin:isAssociatedWith kg:MI_GILD_20180418 .
+
+kg:Gadeta a fin:Company ;
+    rdfs:label "Gadeta" ;
+    fin:develops kg:TEGs ;
+    skos:altLabel "Gadeta B.V." .
+
+kg:HiFiBiO a fin:Company ;
+    rdfs:label "HiFiBiO Therapeutics" ;
+    fin:develops kg:HiFiBiO_Platform ;
+    skos:altLabel "HiFiBiO" .
+
+kg:HiFiBiO_Platform a fin:ProductOrService ;
+    rdfs:label "HiFiBiO single-cell screening platform" ;
+    skos:altLabel "single cell",
+        "single-cell" .
+
+kg:MI_GILD_20170831 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2017-08-31: IIS +0" ;
+    fin:carValue 0.01439 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2017-08-31"^^xsd:date .
+
+kg:MI_GILD_20170926 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2017-09-26: IIS -2" ;
+    fin:carValue -0.03769 ;
+    fin:iisScore -2 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2017-09-26"^^xsd:date .
+
+kg:MI_GILD_20171018 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2017-10-18: IIS +0" ;
+    fin:carValue 0.00254 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2017-10-18"^^xsd:date .
+
+kg:MI_GILD_20171207 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2017-12-07: IIS +0" ;
+    fin:carValue 0.02289 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2017-12-07"^^xsd:date .
+
+kg:MI_GILD_20171211 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2017-12-11: IIS +0" ;
+    fin:carValue 0.02553 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2017-12-11"^^xsd:date .
+
+kg:MI_GILD_20180118 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-01-18: IIS +0" ;
+    fin:carValue -0.01508 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-01-18"^^xsd:date .
+
+kg:MI_GILD_20180222 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-02-22: IIS +0" ;
+    fin:carValue -0.01832 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-02-22"^^xsd:date .
+
+kg:MI_GILD_20180418 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-04-18: IIS +0" ;
+    fin:carValue -0.00491 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-04-18"^^xsd:date .
+
+kg:MI_GILD_20180629 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-06-29: IIS +0" ;
+    fin:carValue 0.0173 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-06-29"^^xsd:date .
+
+kg:MI_GILD_20180719 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-07-19: IIS +0" ;
+    fin:carValue 0.00741 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-07-19"^^xsd:date .
+
+kg:MI_GILD_20180827 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-08-27: IIS +0" ;
+    fin:carValue 0.01383 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-08-27"^^xsd:date .
+
+kg:MI_GILD_20181002 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-10-02: IIS +0" ;
+    fin:carValue -0.00502 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-10-02"^^xsd:date .
+
+kg:MI_GILD_20181203 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-12-03: IIS +0" ;
+    fin:carValue -0.00028 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-12-03"^^xsd:date .
+
+kg:MI_GILD_20181204 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-12-04: IIS +1" ;
+    fin:carValue 0.02355 ;
+    fin:iisScore 1 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-12-04"^^xsd:date .
+
+kg:NCI a fin:ResearchInstitution ;
+    rdfs:label "National Cancer Institute (NCI)" ;
+    skos:altLabel "NCI",
+        "National Cancer Institute" .
+
+kg:Pfizer a fin:Company ;
+    rdfs:label "Pfizer" ;
+    fin:develops kg:Utomilumab ;
+    skos:altLabel "Pfizer, Inc." .
+
+kg:Publisher_Hal_Lindon a fin:Publisher ;
+    rdfs:label "Hal Lindon" .
+
+kg:Sangamo a fin:Company ;
+    rdfs:label "Sangamo Therapeutics" ;
+    fin:develops kg:ZFN ;
+    fin:tickerSymbol "SGMO"^^xsd:string ;
+    skos:altLabel "Sangamo" .
+
+kg:SynNotch a fin:ProductOrService ;
+    rdfs:label "synNotch platform" ;
+    skos:altLabel "synNotch" .
+
+kg:TEGs a fin:ProductOrService ;
+    rdfs:label "TEGs (gamma delta TCR-engineered T cells)" ;
+    fin:indicatedFor kg:SolidTumors ;
+    skos:altLabel "TEGs",
+        "gamma delta" .
+
+kg:Throttle a fin:ProductOrService ;
+    rdfs:label "Throttle platform" ;
+    skos:altLabel "Throttle" .
+
+kg:Utomilumab a fin:ProductOrService ;
+    rdfs:label "utomilumab (4-1BB agonist antibody)" ;
+    skos:altLabel "utomilumab" .
+
+kg:ZFN a fin:ProductOrService ;
+    rdfs:label "zinc finger nuclease (ZFN) technology" ;
+    skos:altLabel "ZFN",
+        "zinc finger" .
+
+kg:KTE_X19 a fin:ProductOrService ;
+    rdfs:label "KTE-X19 (formerly KTE-C19)" ;
+    fin:indicatedFor kg:ALL ;
+    fin:studiedIn kg:ZUMA3 ;
+    skos:altLabel "KTE-C19",
+        "KTE-X19" .
+
+kg:MI_GILD_20180515 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-05-15: IIS +0" ;
+    fin:carValue 0.01444 ;
+    fin:iisScore 0 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-05-15"^^xsd:date .
+
+kg:MI_GILD_20180604 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2018-06-04: IIS +1" ;
+    fin:carValue 0.0403 ;
+    fin:iisScore 1 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2018-06-04"^^xsd:date .
+
+kg:NovartisCART a fin:ProductOrService ;
+    rdfs:label "Novartis CAR-T therapy" ;
+    skos:altLabel "Novartis CAR-T" .
+
+kg:Publisher_Charles_Gross a fin:Publisher ;
+    rdfs:label "Charles Gross" .
+
+kg:ZUMA3 a fin:ClinicalTrial ;
+    rdfs:label "ZUMA-3 (Phase 1/2 study of KTE-X19 in r/r ALL)" ;
+    skos:altLabel "ZUMA-3" .
+
+kg:E01 a fin:AcquisitionEvent ;
+    rdfs:label "Gilead agrees to acquire Kite Pharma" ;
+    fin:acquiredCompany kg:KitePharma ;
+    fin:acquirer kg:Gilead ;
+    fin:dealValueUSD 11900000000.0 ;
+    fin:description "Definitive agreement: Gilead to acquire Kite for $180.00 per share in cash (about $11.9 billion); Kite's lead CAR T candidate axi-cel was under FDA priority review."^^xsd:string ;
+    fin:eventDate "2017-08-28"^^xsd:date ;
+    fin:isAssociatedWith kg:MI_GILD_20170828 ;
+    fin:pricePerShareUSD 180.0 ;
+    fin:relatesTo kg:Yescarta .
+
+kg:Publisher_Benzinga_Newsdesk a fin:Publisher ;
+    rdfs:label "Benzinga Newsdesk" .
+
+kg:Publisher_Paul_Quintaro a fin:Publisher ;
+    rdfs:label "Paul Quintaro" .
+
+kg:ZUMA1 a fin:ClinicalTrial ;
+    rdfs:label "ZUMA-1 (pivotal trial of axi-cel in refractory large B-cell lymphoma)" ;
+    skos:altLabel "ZUMA-1" .
+
+kg:MI_GILD_20170828 a fin:MarketImpact ;
+    rdfs:label "GILD market impact on 2017-08-28: IIS +3" ;
+    fin:carValue 0.09472 ;
+    fin:iisScore 3 ;
+    fin:impactOn kg:Gilead ;
+    fin:tradingDate "2017-08-28"^^xsd:date .
+
+kg:Yescarta a fin:ProductOrService ;
+    rdfs:label "Yescarta (axicabtagene ciloleucel, axi-cel)" ;
+    fin:competesWith kg:NovartisCART ;
+    fin:indicatedFor kg:DLBCL,
+        kg:LBCL,
+        kg:PMBCL ;
+    fin:studiedIn kg:ZUMA1 ;
+    skos:altLabel "Yescarta",
+        "axi-cel",
+        "axicabtagene ciloleucel" .
+
+kg:KitePharma a fin:Company ;
+    rdfs:label "Kite Pharma" ;
+    fin:develops kg:KITE_585,
+        kg:KTE_X19,
+        kg:Yescarta ;
+    fin:partnersWith kg:Gadeta,
+        kg:HiFiBiO,
+        kg:NCI,
+        kg:Pfizer,
+        kg:Sangamo ;
+    fin:subsidiaryOf kg:Gilead ;
+    fin:tickerSymbol "KITE"^^xsd:string ;
+    skos:altLabel "Kite",
+        "Kite Pharma, Inc.",
+        "Kite, a Gilead Company" .
+
+kg:Gilead a fin:Company ;
+    rdfs:label "Gilead Sciences" ;
+    fin:tickerSymbol "GILD"^^xsd:string ;
+    skos:altLabel "Gilead",
+        "Gilead Sciences, Inc." .
+

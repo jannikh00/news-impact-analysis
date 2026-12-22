@@ -1,0 +1,188 @@
+subject,predicate,object,subject_type,object_type,source_articles,origin
+MI_GILD_20170828,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20170831,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20170926,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20171018,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20171019,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20171207,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20171211,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20180118,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20180222,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20180418,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20180515,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20180604,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20180629,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20180719,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20180827,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20181002,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20181203,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+MI_GILD_20181204,impactOn,Gilead,MarketImpact,Company,,event-study data (historical_impacts_values.csv)
+News_A01,publishedBy,Publisher_Paul_Quintaro,FinancialNews,Publisher,A01,news.csv metadata
+News_A01,isAssociatedWith,MI_GILD_20170828,FinancialNews,MarketImpact,A01,event-study data: IIS/CAR of the article's GILD trading day
+News_A02,publishedBy,Publisher_Shanthi_Rexaline,FinancialNews,Publisher,A02,news.csv metadata
+News_A02,isAssociatedWith,MI_GILD_20170828,FinancialNews,MarketImpact,A02,event-study data: IIS/CAR of the article's GILD trading day
+News_A03,publishedBy,Publisher_Joel_Elconin,FinancialNews,Publisher,A03,news.csv metadata
+News_A03,isAssociatedWith,MI_GILD_20170828,FinancialNews,MarketImpact,A03,event-study data: IIS/CAR of the article's GILD trading day
+News_A04,publishedBy,Publisher_Elizabeth_Balboa,FinancialNews,Publisher,A04,news.csv metadata
+News_A04,isAssociatedWith,MI_GILD_20170831,FinancialNews,MarketImpact,A04,event-study data: IIS/CAR of the article's GILD trading day
+News_A05,publishedBy,Publisher_Paul_Quintaro,FinancialNews,Publisher,A05,news.csv metadata
+News_A05,isAssociatedWith,MI_GILD_20170926,FinancialNews,MarketImpact,A05,event-study data: IIS/CAR of the article's GILD trading day
+News_A06,publishedBy,Publisher_Hal_Lindon,FinancialNews,Publisher,A06,news.csv metadata
+News_A06,isAssociatedWith,MI_GILD_20171018,FinancialNews,MarketImpact,A06,event-study data: IIS/CAR of the article's GILD trading day
+News_A07,publishedBy,Publisher_Jayson_Derrick,FinancialNews,Publisher,A07,news.csv metadata
+News_A07,isAssociatedWith,MI_GILD_20171019,FinancialNews,MarketImpact,A07,event-study data: IIS/CAR of the article's GILD trading day
+News_A08,publishedBy,Publisher_Paul_Quintaro,FinancialNews,Publisher,A08,news.csv metadata
+News_A08,isAssociatedWith,MI_GILD_20171207,FinancialNews,MarketImpact,A08,event-study data: IIS/CAR of the article's GILD trading day
+News_A09,publishedBy,Publisher_Charles_Gross,FinancialNews,Publisher,A09,news.csv metadata
+News_A09,isAssociatedWith,MI_GILD_20171211,FinancialNews,MarketImpact,A09,event-study data: IIS/CAR of the article's GILD trading day
+News_A10,publishedBy,Publisher_Paul_Quintaro,FinancialNews,Publisher,A10,news.csv metadata
+News_A10,isAssociatedWith,MI_GILD_20180118,FinancialNews,MarketImpact,A10,event-study data: IIS/CAR of the article's GILD trading day
+News_A11,publishedBy,Publisher_Eddie_Staley,FinancialNews,Publisher,A11,news.csv metadata
+News_A11,isAssociatedWith,MI_GILD_20180222,FinancialNews,MarketImpact,A11,event-study data: IIS/CAR of the article's GILD trading day
+News_A12,publishedBy,Publisher_Hal_Lindon,FinancialNews,Publisher,A12,news.csv metadata
+News_A12,isAssociatedWith,MI_GILD_20180418,FinancialNews,MarketImpact,A12,event-study data: IIS/CAR of the article's GILD trading day
+News_A13,publishedBy,Publisher_Benzinga_Newsdesk,FinancialNews,Publisher,A13,news.csv metadata
+News_A13,isAssociatedWith,MI_GILD_20180515,FinancialNews,MarketImpact,A13,event-study data: IIS/CAR of the article's GILD trading day
+News_A14,publishedBy,Publisher_Benzinga_Newsdesk,FinancialNews,Publisher,A14,news.csv metadata
+News_A14,isAssociatedWith,MI_GILD_20180604,FinancialNews,MarketImpact,A14,event-study data: IIS/CAR of the article's GILD trading day
+News_A15,publishedBy,Publisher_Seeking_Alpha,FinancialNews,Publisher,A15,news.csv metadata
+News_A15,isAssociatedWith,MI_GILD_20180629,FinancialNews,MarketImpact,A15,event-study data: IIS/CAR of the article's GILD trading day
+News_A16,publishedBy,Publisher_Benzinga_Newsdesk,FinancialNews,Publisher,A16,news.csv metadata
+News_A16,isAssociatedWith,MI_GILD_20180719,FinancialNews,MarketImpact,A16,event-study data: IIS/CAR of the article's GILD trading day
+News_A17,publishedBy,Publisher_luke_benzinga_com,FinancialNews,Publisher,A17,news.csv metadata
+News_A17,isAssociatedWith,MI_GILD_20180827,FinancialNews,MarketImpact,A17,event-study data: IIS/CAR of the article's GILD trading day
+News_A18,publishedBy,Publisher_Benzinga_Newsdesk,FinancialNews,Publisher,A18,news.csv metadata
+News_A18,isAssociatedWith,MI_GILD_20181002,FinancialNews,MarketImpact,A18,event-study data: IIS/CAR of the article's GILD trading day
+News_A19,publishedBy,Publisher_Charles_Gross,FinancialNews,Publisher,A19,news.csv metadata
+News_A19,isAssociatedWith,MI_GILD_20181203,FinancialNews,MarketImpact,A19,event-study data: IIS/CAR of the article's GILD trading day
+News_A20,publishedBy,Publisher_Charles_Gross,FinancialNews,Publisher,A20,news.csv metadata
+News_A20,isAssociatedWith,MI_GILD_20181204,FinancialNews,MarketImpact,A20,event-study data: IIS/CAR of the article's GILD trading day
+KitePharma,develops,Yescarta,Company,ProductOrService,A01 A06 A09 A19,"LLM-extracted, validated (T009 T058 T094 T223)"
+KitePharma,develops,KTE_X19,Company,ProductOrService,A20,"LLM-extracted, validated (T244)"
+KitePharma,develops,KITE_585,Company,ProductOrService,A01,"LLM-extracted, validated (T015)"
+Pfizer,develops,Utomilumab,Company,ProductOrService,A10,"LLM-extracted, validated (T115)"
+CellDesignLabs,develops,SynNotch,Company,ProductOrService,A08,"LLM-extracted, validated (T087)"
+CellDesignLabs,develops,Throttle,Company,ProductOrService,A08,"LLM-extracted, validated (T088)"
+Sangamo,develops,ZFN,Company,ProductOrService,A11,"LLM-extracted, validated (T127)"
+Gadeta,develops,TEGs,Company,ProductOrService,A16,"LLM-extracted, validated (T189)"
+HiFiBiO,develops,HiFiBiO_Platform,Company,ProductOrService,A18,"LLM-extracted, validated (T219)"
+Novartis,develops,NovartisCART,Company,ProductOrService,A15,manual (from article text)
+KitePharma,subsidiaryOf,Gilead,Company,Company,A06 A08 A12,"LLM-extracted, validated (T059 T086 T138)"
+KitePharma,partnersWith,Pfizer,Company,Company,A10,"LLM-extracted, validated (T117)"
+KitePharma,partnersWith,Sangamo,Company,Company,A11,"LLM-extracted, validated (T128)"
+KitePharma,partnersWith,Gadeta,Company,Company,A16,"LLM-extracted, validated (T195)"
+KitePharma,partnersWith,HiFiBiO,Company,Company,A18,manual (from article text)
+KitePharma,partnersWith,NCI,Company,ResearchInstitution,A13,manual (from article text)
+Yescarta,competesWith,NovartisCART,ProductOrService,ProductOrService,A15,manual (from article text)
+Yescarta,indicatedFor,LBCL,ProductOrService,Disease,A06 A09 A10 A19,"LLM-extracted, validated (T065 T095 T116 T225)"
+Yescarta,indicatedFor,DLBCL,ProductOrService,Disease,A06 A15 A17,"LLM-extracted, validated (T105 T179 T206)"
+Yescarta,indicatedFor,PMBCL,ProductOrService,Disease,A06 A15 A17,"LLM-extracted, validated (T106 T180 T207)"
+KTE_X19,indicatedFor,ALL,ProductOrService,Disease,A14 A20,"LLM-extracted, validated (T164 T243)"
+KITE_585,indicatedFor,MultipleMyeloma,ProductOrService,Disease,A01,manual (from article text)
+TEGs,indicatedFor,SolidTumors,ProductOrService,Disease,A16,"LLM-extracted, validated (T190)"
+Yescarta,studiedIn,ZUMA1,ProductOrService,ClinicalTrial,A05 A06 A09 A15 A17 A19,"LLM-extracted, validated (T054 T066 T104 T183 T211)"
+KTE_X19,studiedIn,ZUMA3,ProductOrService,ClinicalTrial,A14 A20,manual (from article text)
+News_A01,reports,E01,FinancialNews,AcquisitionEvent,A01,"LLM-extracted, validated (T001 T002 T016 T017 T023 T024)"
+News_A02,reports,E01,FinancialNews,AcquisitionEvent,A02,"LLM-extracted, validated (T001 T002 T016 T017 T023 T024)"
+News_A03,reports,E01,FinancialNews,AcquisitionEvent,A03,"LLM-extracted, validated (T001 T002 T016 T017 T023 T024)"
+E01,acquirer,Gilead,AcquisitionEvent,Company,A01 A02 A03,"LLM-extracted, validated (T001 T002 T016 T017 T023 T024)"
+E01,acquiredCompany,KitePharma,AcquisitionEvent,Company,A01 A02 A03,"LLM-extracted, validated (T001 T002 T016 T017 T023 T024)"
+E01,relatesTo,Yescarta,AcquisitionEvent,ProductOrService,A01 A02 A03,"LLM-extracted, validated (T001 T002 T016 T017 T023 T024)"
+E01,isAssociatedWith,MI_GILD_20170828,AcquisitionEvent,MarketImpact,A01 A02 A03,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A03,reports,E02,FinancialNews,MarketReaction,A03,"LLM-extracted, validated (T028)"
+E02,involves,JunoTherapeutics,MarketReaction,Company,A03,"LLM-extracted, validated (T028)"
+E02,isAssociatedWith,MI_GILD_20170828,MarketReaction,MarketImpact,A03,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A04,reports,E03,FinancialNews,AnalystAction,A04,"LLM-extracted, validated (T041)"
+E03,involves,Gilead,AnalystAction,Company,A04,"LLM-extracted, validated (T041)"
+E03,isAssociatedWith,MI_GILD_20170831,AnalystAction,MarketImpact,A04,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A05,reports,E04,FinancialNews,RegulatoryDecision,A05,"LLM-extracted, validated (T046 T047 T050)"
+E04,involves,Gilead,RegulatoryDecision,Company,A05,"LLM-extracted, validated (T046 T047 T050)"
+E04,involves,KitePharma,RegulatoryDecision,Company,A05,"LLM-extracted, validated (T046 T047 T050)"
+E04,decidedBy,FTC_DOJ,RegulatoryDecision,Regulator,A05,"LLM-extracted, validated (T046 T047 T050)"
+E04,partOf,E01,RegulatoryDecision,AcquisitionEvent,A05,"LLM-extracted, validated (T046 T047 T050)"
+E04,isAssociatedWith,MI_GILD_20170926,RegulatoryDecision,MarketImpact,A05,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A06,reports,E05,FinancialNews,RegulatoryDecision,A06,"LLM-extracted, validated (T061 T062 T063 T064 T074 T076)"
+News_A07,reports,E05,FinancialNews,RegulatoryDecision,A07,"LLM-extracted, validated (T061 T062 T063 T064 T074 T076)"
+E05,involves,KitePharma,RegulatoryDecision,Company,A06 A07,"LLM-extracted, validated (T061 T062 T063 T064 T074 T076)"
+E05,involves,Gilead,RegulatoryDecision,Company,A06 A07,"LLM-extracted, validated (T061 T062 T063 T064 T074 T076)"
+E05,relatesTo,Yescarta,RegulatoryDecision,ProductOrService,A06 A07,"LLM-extracted, validated (T061 T062 T063 T064 T074 T076)"
+E05,decidedBy,FDA,RegulatoryDecision,Regulator,A06 A07,"LLM-extracted, validated (T061 T062 T063 T064 T074 T076)"
+E05,isAssociatedWith,MI_GILD_20171018,RegulatoryDecision,MarketImpact,A06 A07,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A08,reports,E06,FinancialNews,AcquisitionEvent,A08,"LLM-extracted, validated (T081 T082 T083)"
+E06,involves,KitePharma,AcquisitionEvent,Company,A08,"LLM-extracted, validated (T081 T082 T083)"
+E06,acquirer,Gilead,AcquisitionEvent,Company,A08,"LLM-extracted, validated (T081 T082 T083)"
+E06,acquiredCompany,CellDesignLabs,AcquisitionEvent,Company,A08,"LLM-extracted, validated (T081 T082 T083)"
+E06,relatesTo,SynNotch,AcquisitionEvent,ProductOrService,A08,"LLM-extracted, validated (T081 T082 T083)"
+E06,relatesTo,Throttle,AcquisitionEvent,ProductOrService,A08,"LLM-extracted, validated (T081 T082 T083)"
+E06,isAssociatedWith,MI_GILD_20171207,AcquisitionEvent,MarketImpact,A08,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A09,reports,E07,FinancialNews,ClinicalTrialResult,A09,"LLM-extracted, validated (T096 T097 T098)"
+E07,involves,KitePharma,ClinicalTrialResult,Company,A09,"LLM-extracted, validated (T096 T097 T098)"
+E07,relatesTo,Yescarta,ClinicalTrialResult,ProductOrService,A09,"LLM-extracted, validated (T096 T097 T098)"
+E07,concernsTrial,ZUMA1,ClinicalTrialResult,ClinicalTrial,A09,"LLM-extracted, validated (T096 T097 T098)"
+E07,isAssociatedWith,MI_GILD_20171211,ClinicalTrialResult,MarketImpact,A09,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A10,reports,E08,FinancialNews,PartnershipEvent,A10,"LLM-extracted, validated (T109 T110 T111 T112 T113)"
+E08,partner,KitePharma,PartnershipEvent,Company,A10,"LLM-extracted, validated (T109 T110 T111 T112 T113)"
+E08,partner,Pfizer,PartnershipEvent,Company,A10,"LLM-extracted, validated (T109 T110 T111 T112 T113)"
+E08,relatesTo,Yescarta,PartnershipEvent,ProductOrService,A10,"LLM-extracted, validated (T109 T110 T111 T112 T113)"
+E08,relatesTo,Utomilumab,PartnershipEvent,ProductOrService,A10,"LLM-extracted, validated (T109 T110 T111 T112 T113)"
+E08,isAssociatedWith,MI_GILD_20180118,PartnershipEvent,MarketImpact,A10,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A11,reports,E09,FinancialNews,PartnershipEvent,A11,"LLM-extracted, validated (T120 T121 T122 T125)"
+E09,partner,KitePharma,PartnershipEvent,Company,A11,"LLM-extracted, validated (T120 T121 T122 T125)"
+E09,partner,Sangamo,PartnershipEvent,Company,A11,"LLM-extracted, validated (T120 T121 T122 T125)"
+E09,relatesTo,ZFN,PartnershipEvent,ProductOrService,A11,"LLM-extracted, validated (T120 T121 T122 T125)"
+E09,isAssociatedWith,MI_GILD_20180222,PartnershipEvent,MarketImpact,A11,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A12,reports,E10,FinancialNews,AcquisitionEvent,A12,"LLM-extracted, validated (T134 T136 T137 T146 T147)"
+News_A13,reports,E10,FinancialNews,AcquisitionEvent,A13,"LLM-extracted, validated (T134 T136 T137 T146 T147)"
+E10,involves,Astellas,AcquisitionEvent,Company,A12 A13,"LLM-extracted, validated (T134 T136 T137 T146 T147)"
+E10,acquirer,KitePharma,AcquisitionEvent,Company,A12 A13,"LLM-extracted, validated (T134 T136 T137 T146 T147)"
+E10,isAssociatedWith,MI_GILD_20180418,AcquisitionEvent,MarketImpact,A12 A13,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A13,reports,E11,FinancialNews,Event,A13,"LLM-extracted, validated (T144 T145)"
+E11,involves,KitePharma,Event,Company,A13,"LLM-extracted, validated (T144 T145)"
+E11,relatesTo,Yescarta,Event,ProductOrService,A13,"LLM-extracted, validated (T144 T145)"
+E11,isAssociatedWith,MI_GILD_20180515,Event,MarketImpact,A13,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A13,reports,E12,FinancialNews,PartnershipEvent,A13,"LLM-extracted, validated (T148)"
+E12,partner,KitePharma,PartnershipEvent,Company,A13,"LLM-extracted, validated (T148)"
+E12,partner,NCI,PartnershipEvent,ResearchInstitution,A13,"LLM-extracted, validated (T148)"
+E12,isAssociatedWith,MI_GILD_20180515,PartnershipEvent,MarketImpact,A13,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A14,reports,E13,FinancialNews,ClinicalTrialResult,A14,"LLM-extracted, validated (T163 T166)"
+E13,involves,KitePharma,ClinicalTrialResult,Company,A14,"LLM-extracted, validated (T163 T166)"
+E13,relatesTo,Yescarta,ClinicalTrialResult,ProductOrService,A14,"LLM-extracted, validated (T163 T166)"
+E13,concernsTrial,ZUMA1,ClinicalTrialResult,ClinicalTrial,A14,"LLM-extracted, validated (T163 T166)"
+E13,isAssociatedWith,MI_GILD_20180604,ClinicalTrialResult,MarketImpact,A14,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A14,reports,E14,FinancialNews,ClinicalTrialResult,A14,"LLM-extracted, validated (T164)"
+E14,involves,KitePharma,ClinicalTrialResult,Company,A14,"LLM-extracted, validated (T164)"
+E14,relatesTo,KTE_X19,ClinicalTrialResult,ProductOrService,A14,"LLM-extracted, validated (T164)"
+E14,concernsTrial,ZUMA3,ClinicalTrialResult,ClinicalTrial,A14,"LLM-extracted, validated (T164)"
+E14,isAssociatedWith,MI_GILD_20180604,ClinicalTrialResult,MarketImpact,A14,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A15,reports,E15,FinancialNews,RegulatoryDecision,A15,"LLM-extracted, validated (T171 T172 T173)"
+E15,involves,KitePharma,RegulatoryDecision,Company,A15,"LLM-extracted, validated (T171 T172 T173)"
+E15,involves,Novartis,RegulatoryDecision,Company,A15,"LLM-extracted, validated (T171 T172 T173)"
+E15,relatesTo,Yescarta,RegulatoryDecision,ProductOrService,A15,"LLM-extracted, validated (T171 T172 T173)"
+E15,relatesTo,NovartisCART,RegulatoryDecision,ProductOrService,A15,"LLM-extracted, validated (T171 T172 T173)"
+E15,decidedBy,EMA_CHMP,RegulatoryDecision,Regulator,A15,"LLM-extracted, validated (T171 T172 T173)"
+E15,isAssociatedWith,MI_GILD_20180629,RegulatoryDecision,MarketImpact,A15,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A16,reports,E16,FinancialNews,PartnershipEvent,A16,"LLM-extracted, validated (T185 T186 T199)"
+E16,partner,KitePharma,PartnershipEvent,Company,A16,"LLM-extracted, validated (T185 T186 T199)"
+E16,partner,Gadeta,PartnershipEvent,Company,A16,"LLM-extracted, validated (T185 T186 T199)"
+E16,relatesTo,TEGs,PartnershipEvent,ProductOrService,A16,"LLM-extracted, validated (T185 T186 T199)"
+E16,isAssociatedWith,MI_GILD_20180719,PartnershipEvent,MarketImpact,A16,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A17,reports,E17,FinancialNews,RegulatoryDecision,A17,"LLM-extracted, validated (T203 T204 T205)"
+E17,involves,KitePharma,RegulatoryDecision,Company,A17,"LLM-extracted, validated (T203 T204 T205)"
+E17,relatesTo,Yescarta,RegulatoryDecision,ProductOrService,A17,"LLM-extracted, validated (T203 T204 T205)"
+E17,decidedBy,EuropeanCommission,RegulatoryDecision,Regulator,A17,"LLM-extracted, validated (T203 T204 T205)"
+E17,isAssociatedWith,MI_GILD_20180827,RegulatoryDecision,MarketImpact,A17,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A18,reports,E18,FinancialNews,PartnershipEvent,A18,"LLM-extracted, validated (T213 T214 T215 T216)"
+E18,partner,KitePharma,PartnershipEvent,Company,A18,"LLM-extracted, validated (T213 T214 T215 T216)"
+E18,partner,HiFiBiO,PartnershipEvent,Company,A18,"LLM-extracted, validated (T213 T214 T215 T216)"
+E18,relatesTo,HiFiBiO_Platform,PartnershipEvent,ProductOrService,A18,"LLM-extracted, validated (T213 T214 T215 T216)"
+E18,isAssociatedWith,MI_GILD_20181002,PartnershipEvent,MarketImpact,A18,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A19,reports,E19,FinancialNews,ClinicalTrialResult,A19,"LLM-extracted, validated (T228 T229 T230)"
+E19,involves,KitePharma,ClinicalTrialResult,Company,A19,"LLM-extracted, validated (T228 T229 T230)"
+E19,relatesTo,Yescarta,ClinicalTrialResult,ProductOrService,A19,"LLM-extracted, validated (T228 T229 T230)"
+E19,concernsTrial,ZUMA1,ClinicalTrialResult,ClinicalTrial,A19,"LLM-extracted, validated (T228 T229 T230)"
+E19,isAssociatedWith,MI_GILD_20181203,ClinicalTrialResult,MarketImpact,A19,event-study data: IIS/CAR of the GILD trading day of the first report
+News_A20,reports,E20,FinancialNews,ClinicalTrialResult,A20,"LLM-extracted, validated (T240 T242 T246)"
+E20,involves,KitePharma,ClinicalTrialResult,Company,A20,"LLM-extracted, validated (T240 T242 T246)"
+E20,relatesTo,KTE_X19,ClinicalTrialResult,ProductOrService,A20,"LLM-extracted, validated (T240 T242 T246)"
+E20,concernsTrial,ZUMA3,ClinicalTrialResult,ClinicalTrial,A20,"LLM-extracted, validated (T240 T242 T246)"
+E20,isAssociatedWith,MI_GILD_20181204,ClinicalTrialResult,MarketImpact,A20,event-study data: IIS/CAR of the GILD trading day of the first report
