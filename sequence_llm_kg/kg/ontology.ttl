@@ -1,0 +1,286 @@
+@prefix fin: <http://example.org/gild-kg/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+fin: a owl:Ontology ;
+    rdfs:label "Financial news ontology: Gilead, Kite Pharma and Yescarta (2017-2018)" ;
+    rdfs:comment "Classes, properties and constraints for a small knowledge graph linking companies, products, events, news and market impacts." .
+
+fin:AnalystAction a owl:Class ;
+    rdfs:label "AnalystAction" ;
+    rdfs:comment "An analyst rating change or analyst commentary." ;
+    rdfs:subClassOf fin:Event .
+
+fin:MarketReaction a owl:Class ;
+    rdfs:label "MarketReaction" ;
+    rdfs:comment "A notable stock-price move reported by the news." ;
+    rdfs:subClassOf fin:Event .
+
+fin:ResearchInstitution a owl:Class ;
+    rdfs:label "ResearchInstitution" ;
+    rdfs:comment "A public research institute (e.g. the U.S. National Cancer Institute)." ;
+    rdfs:subClassOf fin:Organization .
+
+fin:acquiredCompany a owl:ObjectProperty ;
+    rdfs:label "acquiredCompany" ;
+    rdfs:comment "The company (or its assets) being bought." ;
+    rdfs:domain fin:AcquisitionEvent ;
+    rdfs:range fin:Company ;
+    rdfs:subPropertyOf fin:involves .
+
+fin:acquirer a owl:ObjectProperty ;
+    rdfs:label "acquirer" ;
+    rdfs:comment "The buying company." ;
+    rdfs:domain fin:AcquisitionEvent ;
+    rdfs:range fin:Company ;
+    rdfs:subPropertyOf fin:involves .
+
+fin:articleId a owl:DatatypeProperty ;
+    rdfs:label "articleId" ;
+    rdfs:comment "Article id in kg/selected_articles.csv (A01..A20)." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range xsd:string .
+
+fin:carValue a owl:DatatypeProperty ;
+    rdfs:label "carValue" ;
+    rdfs:comment "3-day cumulative abnormal return of the trading day." ;
+    rdfs:domain fin:MarketImpact ;
+    rdfs:range xsd:decimal .
+
+fin:competesWith a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "competesWith" ;
+    rdfs:comment "The two products compete." ;
+    rdfs:domain fin:ProductOrService ;
+    rdfs:range fin:ProductOrService .
+
+fin:concernsTrial a owl:ObjectProperty ;
+    rdfs:label "concernsTrial" ;
+    rdfs:comment "The trial whose results are reported." ;
+    rdfs:domain fin:ClinicalTrialResult ;
+    rdfs:range fin:ClinicalTrial .
+
+fin:dealValueUSD a owl:DatatypeProperty ;
+    rdfs:label "dealValueUSD" ;
+    rdfs:comment "Transaction value in US dollars." ;
+    rdfs:domain fin:AcquisitionEvent ;
+    rdfs:range xsd:decimal .
+
+fin:decidedBy a owl:ObjectProperty ;
+    rdfs:label "decidedBy" ;
+    rdfs:comment "The regulator that took the decision." ;
+    rdfs:domain fin:RegulatoryDecision ;
+    rdfs:range fin:Regulator .
+
+fin:description a owl:DatatypeProperty ;
+    rdfs:label "description" ;
+    rdfs:comment "Short description of the event." ;
+    rdfs:domain fin:Event ;
+    rdfs:range xsd:string .
+
+fin:develops a owl:ObjectProperty ;
+    rdfs:label "develops" ;
+    rdfs:comment "The company develops, owns or markets the product." ;
+    rdfs:domain fin:Company ;
+    rdfs:range fin:ProductOrService .
+
+fin:eventDate a owl:DatatypeProperty ;
+    rdfs:label "eventDate" ;
+    rdfs:comment "Date of the event." ;
+    rdfs:domain fin:Event ;
+    rdfs:range xsd:date .
+
+fin:headline a owl:DatatypeProperty ;
+    rdfs:label "headline" ;
+    rdfs:comment "Headline as in news.csv." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range xsd:string .
+
+fin:iisScore a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "iisScore" ;
+    rdfs:comment "Information Impact Score (-3..+3) of the trading day." ;
+    rdfs:domain fin:MarketImpact ;
+    rdfs:range xsd:integer .
+
+fin:impactOn a owl:ObjectProperty ;
+    rdfs:label "impactOn" ;
+    rdfs:comment "The company whose stock reaction is measured." ;
+    rdfs:domain fin:MarketImpact ;
+    rdfs:range fin:Company .
+
+fin:indicatedFor a owl:ObjectProperty ;
+    rdfs:label "indicatedFor" ;
+    rdfs:comment "The disease the product treats or targets." ;
+    rdfs:domain fin:ProductOrService ;
+    rdfs:range fin:Disease .
+
+fin:isAssociatedWith a owl:ObjectProperty ;
+    rdfs:label "isAssociatedWith" ;
+    rdfs:comment "The news item or event is associated with this market impact." ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( fin:FinancialNews fin:Event ) ] ;
+    rdfs:range fin:MarketImpact .
+
+fin:partOf a owl:ObjectProperty ;
+    rdfs:label "partOf" ;
+    rdfs:comment "The event is a step of a larger event." ;
+    rdfs:domain fin:Event ;
+    rdfs:range fin:Event .
+
+fin:partner a owl:ObjectProperty ;
+    rdfs:label "partner" ;
+    rdfs:comment "A party to the partnership." ;
+    rdfs:domain fin:PartnershipEvent ;
+    rdfs:range fin:Organization ;
+    rdfs:subPropertyOf fin:involves .
+
+fin:partnersWith a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "partnersWith" ;
+    rdfs:comment "The two organizations collaborate." ;
+    rdfs:domain fin:Organization ;
+    rdfs:range fin:Organization .
+
+fin:pricePerShareUSD a owl:DatatypeProperty ;
+    rdfs:label "pricePerShareUSD" ;
+    rdfs:comment "Offer price per share in US dollars." ;
+    rdfs:domain fin:AcquisitionEvent ;
+    rdfs:range xsd:decimal .
+
+fin:publicationDate a owl:DatatypeProperty ;
+    rdfs:label "publicationDate" ;
+    rdfs:comment "Publication date (New York calendar day)." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range xsd:date .
+
+fin:publishedBy a owl:ObjectProperty ;
+    rdfs:label "publishedBy" ;
+    rdfs:comment "Outlet or author of the news item." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range fin:Publisher .
+
+fin:relatesTo a owl:ObjectProperty ;
+    rdfs:label "relatesTo" ;
+    rdfs:comment "The product the event is about." ;
+    rdfs:domain fin:Event ;
+    rdfs:range fin:ProductOrService .
+
+fin:reports a owl:ObjectProperty ;
+    rdfs:label "reports" ;
+    rdfs:comment "The news item reports the event." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range fin:Event ;
+    owl:inverseOf fin:reportedBy .
+
+fin:studiedIn a owl:ObjectProperty ;
+    rdfs:label "studiedIn" ;
+    rdfs:comment "The product is evaluated in the trial." ;
+    rdfs:domain fin:ProductOrService ;
+    rdfs:range fin:ClinicalTrial .
+
+fin:subsidiaryOf a owl:ObjectProperty ;
+    rdfs:label "subsidiaryOf" ;
+    rdfs:comment "The company is owned by the other company." ;
+    rdfs:domain fin:Company ;
+    rdfs:range fin:Company .
+
+fin:supportingText a owl:DatatypeProperty ;
+    rdfs:label "supportingText" ;
+    rdfs:comment "Press release that the news item reports, if any." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range xsd:anyURI .
+
+fin:tickerSymbol a owl:DatatypeProperty ;
+    rdfs:label "tickerSymbol" ;
+    rdfs:comment "Stock ticker." ;
+    rdfs:domain fin:Company ;
+    rdfs:range xsd:string .
+
+fin:tradingDate a owl:DatatypeProperty ;
+    rdfs:label "tradingDate" ;
+    rdfs:comment "Trading day of the market impact (event date)." ;
+    rdfs:domain fin:MarketImpact ;
+    rdfs:range xsd:date .
+
+fin:url a owl:DatatypeProperty ;
+    rdfs:label "url" ;
+    rdfs:comment "URL of the news item." ;
+    rdfs:domain fin:FinancialNews ;
+    rdfs:range xsd:anyURI .
+
+fin:ClinicalTrialResult a owl:Class ;
+    rdfs:label "ClinicalTrialResult" ;
+    rdfs:comment "Publication or presentation of clinical-trial data." ;
+    rdfs:subClassOf fin:Event .
+
+fin:Disease a owl:Class ;
+    rdfs:label "Disease" ;
+    rdfs:comment "A disease or indication a product is developed for." .
+
+fin:PartnershipEvent a owl:Class ;
+    rdfs:label "PartnershipEvent" ;
+    rdfs:comment "A collaboration or partnership agreement between companies or institutions." ;
+    rdfs:subClassOf fin:Event .
+
+fin:Publisher a owl:Class ;
+    rdfs:label "Publisher" ;
+    rdfs:comment "The outlet or author that published a news item." .
+
+fin:Regulator a owl:Class ;
+    rdfs:label "Regulator" ;
+    rdfs:comment "A regulatory authority that decides on approvals or clearances." ;
+    rdfs:subClassOf fin:Organization .
+
+fin:RegulatoryDecision a owl:Class ;
+    rdfs:label "RegulatoryDecision" ;
+    rdfs:comment "An approval, positive opinion or clearance by a regulator." ;
+    rdfs:subClassOf fin:Event .
+
+fin:reportedBy a owl:ObjectProperty .
+
+fin:ClinicalTrial a owl:Class ;
+    rdfs:label "ClinicalTrial" ;
+    rdfs:comment "A clinical study in which a product is evaluated." .
+
+fin:involves a owl:ObjectProperty ;
+    rdfs:label "involves" ;
+    rdfs:comment "A company or other organization taking part in the event." ;
+    rdfs:domain fin:Event ;
+    rdfs:range fin:Organization .
+
+fin:AcquisitionEvent a owl:Class ;
+    rdfs:label "AcquisitionEvent" ;
+    rdfs:comment "One company agrees to buy or completes the purchase of another company or asset." ;
+    rdfs:subClassOf fin:Event .
+
+fin:MarketImpact a owl:Class ;
+    rdfs:label "MarketImpact" ;
+    rdfs:comment "The observed market impact (event-study IIS and CAR) associated with a news event." .
+
+fin:Organization a owl:Class ;
+    rdfs:label "Organization" ;
+    rdfs:comment "Any organization: a company, a regulator or a research institution." .
+
+fin:ProductOrService a owl:Class ;
+    rdfs:label "ProductOrService" ;
+    rdfs:comment "A product, product candidate or service associated with a company." .
+
+fin:Company a owl:Class ;
+    rdfs:label "Company" ;
+    rdfs:comment "A company mentioned in financial news." ;
+    rdfs:subClassOf fin:Organization .
+
+fin:FinancialNews a owl:Class ;
+    rdfs:label "FinancialNews" ;
+    rdfs:comment "A financial news article or report (one news.csv item)." .
+
+fin:Event a owl:Class ;
+    rdfs:label "Event" ;
+    rdfs:comment "A business or financial event such as an acquisition, regulatory decision or trial result." .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( fin:Company fin:FinancialNews fin:ProductOrService fin:Event fin:MarketImpact ) .
+

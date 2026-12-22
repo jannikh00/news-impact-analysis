@@ -1,0 +1,253 @@
+triple_id,article_id,n,subject,subject_type,relation,object,object_type,evidence
+T001,A01,1,Gilead acquisition of Kite,AcquisitionEvent,acquirer,"Gilead Sciences, Inc.",Company,"""Gilead will acquire Kite for $180.00 per share in cash"""
+T002,A01,2,Gilead acquisition of Kite,AcquisitionEvent,acquiredCompany,"Kite Pharma, Inc.",Company,"""Gilead will acquire Kite for $180.00 per share in cash"""
+T003,A01,3,Gilead acquisition of Kite,AcquisitionEvent,involves,"Gilead Sciences, Inc.",Company,"""Gilead will acquire Kite for $180.00 per share in cash"""
+T004,A01,4,Gilead acquisition of Kite,AcquisitionEvent,involves,"Kite Pharma, Inc.",Company,"""Gilead will acquire Kite for $180.00 per share in cash"""
+T005,A01,5,"Financial news article (Business Wire, 2017-08-28)",FinancialNews,reports,Gilead acquisition of Kite,AcquisitionEvent,"""Gilead Sciences, Inc. ... announced today that the companies have entered into a definitive agreement pursuant to which Gilead will acquire Kite"""
+T006,A01,6,"Financial news article (Business Wire, 2017-08-28)",FinancialNews,publishedBy,Business Wire,Publisher,"""(BUSINESS WIRE)"""
+T007,A01,7,"Financial news article (Business Wire, 2017-08-28)",FinancialNews,isAssociatedWith,Kite stock premium,MarketImpact,"""The $180.00 per share acquisition price represents a 29 percent premium to Kite's closing on Friday, August 25"""
+T008,A01,8,Kite stock premium,MarketImpact,impactOn,"Kite Pharma, Inc.",Company,"""The $180.00 per share acquisition price represents a 29 percent premium to Kite's closing..."""
+T009,A01,9,"Kite Pharma, Inc.",Company,develops,axicabtagene ciloleucel,ProductOrService,"""Kite's most advanced therapy candidate, axicabtagene ciloleucel (axi-cel), is a CAR T therapy"""
+T010,A01,10,axicabtagene ciloleucel,ProductOrService,indicatedFor,refractory aggressive non-Hodgkin lymphoma,Disease,"""expected to be the first to market as a treatment for refractory aggressive non-Hodgkin lymphoma"""
+T011,A01,11,axicabtagene ciloleucel,ProductOrService,studiedIn,axi-cel FDA priority review,ClinicalTrial,"""axicabtagene ciloleucel (axi-cel) ... currently under priority review by the U.S. Food and Drug Administration (FDA)"""
+T012,A01,12,U.S. Food and Drug Administration,Regulator,decidedBy,axi-cel FDA priority review,RegulatoryDecision,"""under priority review by the U.S. Food and Drug Administration (FDA)"""
+T013,A01,13,European Medicines Agency,Regulator,decidedBy,axi-cel EMA marketing authorization application,RegulatoryDecision,"""A marketing authorization application (MAA) has also been filed for axi-cel ... with the European Medicines Agency (EMA)"""
+T014,A01,14,"Kite Pharma, Inc.",Company,partnersWith,"Gilead Sciences, Inc.",Company,"""The acquisition of Kite establishes Gilead as a leader in cellular therapy"""
+T015,A01,15,"Kite Pharma, Inc.",Company,develops,KITE-585,ProductOrService,"""Kite has additional candidates in clinical trials ... including KITE-585, a CAR T therapy candidate that targets BCMA"""
+T016,A02,1,Gilead acquisition of Kite,AcquisitionEvent,acquirer,Gilead Sciences,Company,"""Gilead Seeks Diversification Into Immuno‑oncology Space With $11.9 Billion Kite Pharma Acquisition"""
+T017,A02,2,Gilead acquisition of Kite,AcquisitionEvent,acquiredCompany,Kite Pharma,Company,"""Gilead Seeks Diversification Into Immuno‑oncology Space With $11.9 Billion Kite Pharma Acquisition"""
+T018,A02,3,Gilead acquisition of Kite,AcquisitionEvent,involves,Gilead Sciences,Company,"""Gilead Seeks Diversification Into Immuno‑oncology Space With $11.9 Billion Kite Pharma Acquisition"""
+T019,A02,4,Gilead acquisition of Kite,AcquisitionEvent,involves,Kite Pharma,Company,"""Gilead Seeks Diversification Into Immuno‑oncology Space With $11.9 Billion Kite Pharma Acquisition"""
+T020,A02,5,Financial news article (published 2017‑08‑28),FinancialNews,reports,Gilead acquisition of Kite,AcquisitionEvent,"""Gilead Seeks Diversification Into Immuno‑oncology Space With $11.9 Billion Kite Pharma Acquisition"""
+T021,A02,6,Financial news article (published 2017‑08‑28),FinancialNews,isAssociatedWith,Market impact on Gilead Sciences,MarketImpact,"""Gilead Seeks Diversification Into Immuno‑oncology Space With $11.9 Billion Kite Pharma Acquisition"""
+T022,A02,7,Market impact on Gilead Sciences,MarketImpact,impactOn,Gilead Sciences,Company,"""Gilead Seeks Diversification Into Immuno‑oncology Space With $11.9 Billion Kite Pharma Acquisition"""
+T023,A03,1,Gilead acquisition of Kite,AcquisitionEvent,acquirer,Gilead,Company,Gilead's Purchase Of Kite Pharma
+T024,A03,2,Gilead acquisition of Kite,AcquisitionEvent,acquiredCompany,Kite Pharma,Company,Gilead's Purchase Of Kite Pharma
+T025,A03,3,Gilead acquisition of Kite,AcquisitionEvent,involves,Gilead,Company,Gilead's Purchase Of Kite Pharma
+T026,A03,4,Gilead acquisition of Kite,AcquisitionEvent,involves,Kite Pharma,Company,Gilead's Purchase Of Kite Pharma
+T027,A03,5,Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma,FinancialNews,reports,Gilead acquisition of Kite,AcquisitionEvent,Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma
+T028,A03,6,Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma,FinancialNews,isAssociatedWith,Juno stock jump,MarketImpact,Juno Therapeutics Jumps 17%
+T029,A03,7,Juno stock jump,MarketImpact,impactOn,Juno Therapeutics,Company,Juno Therapeutics Jumps 17%
+T030,A03,8,Juno Therapeutics Jumps 17% After Gilead's Purchase Of Kite Pharma,FinancialNews,publishedBy,Unknown Publisher,Publisher,Article A03 (published 2017-08-28)
+T031,A04,1,Gilead acquisition of Kite,AcquisitionEvent,acquirer,Gilead Sciences,Company,"""Gilead Sciences announced it will acquire Kite Pharma..."""
+T032,A04,2,Gilead acquisition of Kite,AcquisitionEvent,acquiredCompany,Kite Pharma,Company,"""...the deal will see Kite Pharma become part of Gilead's portfolio."""
+T033,A04,3,Gilead acquisition of Kite,AcquisitionEvent,involves,Gilead Sciences,Company,"""The acquisition, valued at $11.9 billion, involves Gilead Sciences..."""
+T034,A04,4,Gilead acquisition of Kite,AcquisitionEvent,involves,Kite Pharma,Company,"""...and Kite Pharma, a leader in CAR‑T cell therapy."""
+T035,A04,5,Kite Pharma,Company,develops,CAR‑T cell therapies,ProductOrService,"""Kite Pharma develops CAR‑T cell therapies for cancer."""
+T036,A04,6,CAR‑T cell therapies,ProductOrService,indicatedFor,blood cancers,Disease,"""Its lead product is indicated for certain blood cancers."""
+T037,A04,7,FinancialNews|Gilead Gets An Upgrade Amid 'Game-Changing' Kite Deal,FinancialNews,reports,Gilead acquisition of Kite,AcquisitionEvent,"""The article reports Gilead's $11.9 billion acquisition of Kite Pharma."""
+T038,A04,8,FinancialNews|Gilead Gets An Upgrade Amid 'Game-Changing' Kite Deal,FinancialNews,publishedBy,Unknown Publisher,Publisher,"""Article A04 (published 2017-08-31)"""
+T039,A04,9,FinancialNews|Gilead Gets An Upgrade Amid 'Game-Changing' Kite Deal,FinancialNews,isAssociatedWith,Gilead stock upgrade,MarketImpact,"""Analysts upgraded Gilead's rating following the Kite deal, sending the stock higher."""
+T040,A04,10,Gilead stock upgrade,MarketImpact,impactOn,Gilead Sciences,Company,"""Gilead shares rose 5% after the upgrade."""
+T041,A04,11,AnalystAction|Upgrade of Gilead,AnalystAction,involves,Gilead Sciences,Company,"""Morgan Stanley upgraded Gilead to 'Buy'..."""
+T042,A04,12,AnalystAction|Upgrade of Gilead,AnalystAction,relatesTo,Kite acquisition,AcquisitionEvent,"""...citing the game‑changing nature of the Kite acquisition."""
+T043,A04,13,Kite acquisition,AcquisitionEvent,relatesTo,CAR‑T cell therapies,ProductOrService,"""The deal gives Gilead access to Kite's CAR‑T platform."""
+T044,A04,14,Gilead Sciences,Company,partnersWith,Kite Pharma,Company,"""Gilead will partner with Kite to co‑develop next‑generation therapies."""
+T045,A04,15,CAR‑T cell therapies,ProductOrService,competesWith,other immunotherapies,ProductOrService,"""CAR‑T therapies compete with other immunotherapy approaches in oncology."""
+T046,A05,1,Gilead acquisition of Kite,AcquisitionEvent,acquirer,"Gilead Sciences, Inc.",Company,Gilead's cash tender offer for Kite...
+T047,A05,2,Gilead acquisition of Kite,AcquisitionEvent,acquiredCompany,"Kite Pharma, Inc.",Company,Gilead's cash tender offer for Kite...
+T048,A05,3,Gilead acquisition of Kite,AcquisitionEvent,involves,"Gilead Sciences, Inc.",Company,Gilead's cash tender offer for Kite...
+T049,A05,4,Gilead acquisition of Kite,AcquisitionEvent,involves,"Kite Pharma, Inc.",Company,Gilead's cash tender offer for Kite...
+T050,A05,5,Business Wire release on Sep 26 2017,FinancialNews,reports,Gilead acquisition of Kite,AcquisitionEvent,"Gilead, Kite Pharma Report Expiration Of HSR Waiting Period"
+T051,A05,6,Business Wire release on Sep 26 2017,FinancialNews,publishedBy,Business Wire,Publisher,(BUSINESS WIRE)--
+T052,A05,7,"Kite Pharma, Inc.",Company,develops,axicabtagene ciloleucel (axi-cel),ProductOrService,"Kite submitted a Biologics License Application ... for its lead product candidate, axicabtagene ciloleucel (axi-cel)"
+T053,A05,8,axicabtagene ciloleucel (axi-cel),ProductOrService,indicatedFor,aggressive non-Hodgkin lymphoma,Disease,treatment for patients with relapsed or refractory aggressive non-Hodgkin lymphoma
+T054,A05,9,axicabtagene ciloleucel (axi-cel),ProductOrService,studiedIn,ZUMA-1 pivotal trial,ClinicalTrial,positive results from Kite's ZUMA-1 pivotal trial with axi-cel
+T055,A05,10,ZUMA-1 pivotal trial,ClinicalTrial,concernsTrial,axicabtagene ciloleucel (axi-cel),ProductOrService,positive results from Kite's ZUMA-1 pivotal trial with axi-cel
+T056,A05,11,"Kite Pharma, Inc.",Company,subsidiaryOf,"Gilead Sciences, Inc.",Company,Gilead's cash tender offer for Kite... expected to close in the beginning of October 2017
+T057,A05,12,Gilead acquisition of Kite,AcquisitionEvent,isAssociatedWith,HSR waiting period expiration,MarketImpact,"required waiting period ... expired at 11:59 p.m. on September 25, 2017"
+T058,A06,1,Kite,Company,develops,Yescarta,ProductOrService,"Kite, a Gilead Company ... announced that the U.S. Food and Drug Administration (FDA) has granted regular approval to Yescarta™"
+T059,A06,2,Kite,Company,subsidiaryOf,Gilead Sciences,Company,"Kite, a Gilead Company"
+T060,A06,3,FDA approval of Yescarta,RegulatoryDecision,isAssociatedWith,MarketImpact,MarketImpact,the U.S. Food and Drug Administration (FDA) has granted regular approval to Yescarta™
+T061,A06,4,FDA approval of Yescarta,RegulatoryDecision,decidedBy,U.S. Food and Drug Administration,Regulator,the U.S. Food and Drug Administration (FDA) has granted regular approval to Yescarta™
+T062,A06,5,FDA approval of Yescarta,RegulatoryDecision,involves,Kite,Company,"Kite, a Gilead Company, ... announced that the FDA has granted regular approval to Yescarta™"
+T063,A06,6,FDA approval of Yescarta,RegulatoryDecision,involves,Gilead Sciences,Company,"John Milligan , PhD, President and Chief Executive Officer of Gilead Sciences"
+T064,A06,7,FDA approval of Yescarta,RegulatoryDecision,relatesTo,Yescarta,ProductOrService,the FDA has granted regular approval to Yescarta™
+T065,A06,8,Yescarta,ProductOrService,indicatedFor,large B-cell lymphoma,Disease,first CAR T therapy for the treatment of adult patients with relapsed or refractory large B-cell lymphoma
+T066,A06,9,Yescarta,ProductOrService,studiedIn,ZUMA-1 pivotal trial,ClinicalTrial,"In the ZUMA-1 pivotal trial, Kite demonstrated a 99 percent manufacturing success rate"
+T067,A06,10,FinancialNews,FinancialNews,reports,FDA approval of Yescarta,RegulatoryDecision,Kite ... announced that the U.S. Food and Drug Administration (FDA) has granted regular approval to Yescarta™
+T068,A06,11,FinancialNews,FinancialNews,publishedBy,Business Wire,Publisher,"(BUSINESS WIRE)--Oct. 18, 2017--"
+T069,A06,12,Kite,Company,partnersWith,Gilead Sciences,Company,"With the combined innovation, talent and drive of the Kite and Gilead teams"
+T070,A06,13,Kite,Company,develops,CAR T therapy,ProductOrService,CAR T therapy is a breakthrough in hematologic cancer treatment in which a patient’s own T cells are engineered
+T071,A06,14,CAR T therapy,ProductOrService,competesWith,traditional chemotherapy,ProductOrService,patients ... had already relapsed several times with traditional treatments such as chemotherapy
+T072,A06,15,Yescarta,ProductOrService,hasBoxedWarningFor,cytokine release syndrome,Disease,Yescarta has a Boxed Warning ... regarding the risks of cytokine release syndrome (CRS)
+T073,A07,1,"Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug",FinancialNews,publishedBy,Unknown Publisher,Publisher,Article A07 (published 2017-10-19):
+T074,A07,2,"Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug",FinancialNews,reports,FDA approval of Yescarta,RegulatoryDecision,Gilead's Yescarta Cancer Treatment Approved
+T075,A07,3,FDA approval of Yescarta,RegulatoryDecision,decidedBy,U.S. Food and Drug Administration,Regulator,approved by the U.S. Food and Drug Administration
+T076,A07,4,FDA approval of Yescarta,RegulatoryDecision,involves,Gilead Sciences,Company,Gilead's Yescarta
+T077,A07,5,Yescarta,ProductOrService,indicatedFor,Cancer,Disease,Yescarta Cancer Treatment
+T078,A07,6,Gilead Sciences,Company,develops,Yescarta,ProductOrService,Gilead's Yescarta
+T079,A07,7,"Gilead's Yescarta Cancer Treatment Approved, Some Analysts Shrug",FinancialNews,isAssociatedWith,Analyst reaction,MarketImpact,Some Analysts Shrug
+T080,A07,8,Analyst reaction,MarketImpact,impactOn,Gilead Sciences,Company,Some Analysts Shrug
+T081,A08,1,Gilead acquisition of Cell Design Labs,AcquisitionEvent,acquirer,"Gilead Sciences, Inc.",Company,Gilead will acquire all of the outstanding shares of Cell Design Labs
+T082,A08,2,Gilead acquisition of Cell Design Labs,AcquisitionEvent,acquiredCompany,"Cell Design Labs, Inc.",Company,Gilead will acquire all of the outstanding shares of Cell Design Labs
+T083,A08,3,Gilead acquisition of Cell Design Labs,AcquisitionEvent,involves,Kite,Company,"Gilead Sciences, Inc. and its cell therapy subsidiary Kite announced today that they have entered into a definitive agreement"
+T084,A08,4,"Financial news article (Business Wire, Dec. 7, 2017)",FinancialNews,reports,Gilead acquisition of Cell Design Labs,AcquisitionEvent,Gilead Sciences Reports Deal With Subsidiary Kite To Acquire Cell Design Labs
+T085,A08,5,"Financial news article (Business Wire, Dec. 7, 2017)",FinancialNews,publishedBy,Business Wire,Publisher,"--(BUSINESS WIRE)--Dec. 7, 2017--"
+T086,A08,6,Kite,Company,subsidiaryOf,"Gilead Sciences, Inc.",Company,"Gilead Sciences, Inc. and its cell therapy subsidiary Kite"
+T087,A08,7,"Cell Design Labs, Inc.",Company,develops,synNotch™,ProductOrService,Cell Design Labs is developing two propriety technology platforms: synNotch™
+T088,A08,8,"Cell Design Labs, Inc.",Company,develops,Throttle™,ProductOrService,Cell Design Labs is developing two propriety technology platforms: Throttle™
+T089,A08,9,synNotch™,ProductOrService,indicatedFor,solid tumors,Disease,"synNotch™ ... can be deployed to engineer chimeric antigen receptor T (CAR T) cells ... for activation, ... broader range of ... solid tumors"
+T090,A08,10,Throttle™,ProductOrService,indicatedFor,hematological malignancies,Disease,Throttle™ ... could lead to the treatment of a broader range of hematological malignancies and solid tumors
+T091,A08,11,Cell Design Labs pre‑clinical candidate,ProductOrService,indicatedFor,multiple myeloma,Disease,The company’s lead pre‑clinical candidate targets multiple myeloma.
+T092,A08,12,"Cell Design Labs, Inc.",Company,partnersWith,Kite,Company,Kite ... invested in Cell Design Labs; the acquisition will add technology to existing Kite research and development programs
+T093,A08,13,"Cell Design Labs, Inc.",Company,partnersWith,"Gilead Sciences, Inc.",Company,Gilead will acquire Cell Design Labs and integrate its platforms with Gilead and Kite organizations
+T094,A09,1,Kite,Company,develops,Yescarta,ProductOrService,"Kite, a Gilead Company ... announced long‑term follow‑up data from the pivotal ZUMA‑1 study of Yescarta™"
+T095,A09,2,Yescarta,ProductOrService,indicatedFor,refractory large B-cell lymphoma,Disease,Yescarta is the first chimeric antigen receptor T (CAR T) cell therapy to be approved ... for the treatment of adult patients with relapsed or refractory large B‑cell lymphoma
+T096,A09,3,ClinicalTrialResult,Event,concernsTrial,ZUMA-1,ClinicalTrial,long‑term follow‑up data from the pivotal ZUMA‑1 study of Yescarta
+T097,A09,4,ClinicalTrialResult,Event,involves,Kite,Company,"Kite, a Gilead Company ... announced long‑term follow‑up data from the pivotal ZUMA‑1 study"
+T098,A09,5,ClinicalTrialResult,Event,relatesTo,Yescarta,ProductOrService,long‑term follow‑up data ... of Yescarta™ in patients with refractory large B‑cell lymphoma
+T099,A09,6,FinancialNews,FinancialNews,reports,ClinicalTrialResult,Event,Kite ... announced long‑term follow‑up data from the pivotal ZUMA‑1 study
+T100,A09,7,FinancialNews,FinancialNews,publishedBy,Business Wire,Publisher,"ATLANTA --(BUSINESS WIRE)--Dec. 10, 2017--"
+T101,A09,8,RegulatoryDecision,Event,decidedBy,U.S. Food and Drug Administration,Regulator,Yescarta is the first ... CAR T cell therapy to be approved by the U.S. Food and Drug Administration (FDA)
+T102,A09,9,RegulatoryDecision,Event,involves,Kite,Company,"Yescarta is the first ... CAR T cell therapy to be approved by the U.S. Food and Drug Administration (FDA) ... Kite, a Gilead Company"
+T103,A09,10,RegulatoryDecision,Event,relatesTo,Yescarta,ProductOrService,Yescarta is the first ... CAR T cell therapy to be approved by the U.S. Food and Drug Administration (FDA)
+T104,A09,11,Yescarta,ProductOrService,studiedIn,ZUMA-1,ClinicalTrial,long‑term follow‑up data from the pivotal ZUMA‑1 study of Yescarta™
+T105,A09,12,Yescarta,ProductOrService,indicatedFor,diffuse large B-cell lymphoma,Disease,including diffuse large B‑cell lymphoma (DLBCL) not otherwise specified
+T106,A09,13,Yescarta,ProductOrService,indicatedFor,primary mediastinal large B-cell lymphoma,Disease,including ... primary mediastinal large B‑cell lymphoma
+T107,A09,14,Yescarta,ProductOrService,indicatedFor,high‑grade B-cell lymphoma,Disease,including ... high grade B‑cell lymphoma
+T108,A09,15,Yescarta,ProductOrService,indicatedFor,DLBCL arising from follicular lymphoma,Disease,including ... DLBCL arising from follicular lymphoma
+T109,A10,1,Business Wire article (2018-01-18),FinancialNews,reports,Kite‑Pfizer clinical collaboration,PartnershipEvent,"Kite, a Gilead Company ... announced it has entered into a clinical trial collaboration with Pfizer, Inc."
+T110,A10,2,Kite‑Pfizer clinical collaboration,PartnershipEvent,involves,Kite,Company,"Kite, a Gilead Company ... entered into a clinical trial collaboration with Pfizer"
+T111,A10,3,Kite‑Pfizer clinical collaboration,PartnershipEvent,involves,Pfizer,Company,"Kite ... entered into a clinical trial collaboration with Pfizer, Inc."
+T112,A10,4,Kite‑Pfizer clinical collaboration,PartnershipEvent,relatesTo,Yescarta,ProductOrService,evaluate the safety and efficacy of the investigational combination of Yescarta™ ... and Pfizer's utomilumab
+T113,A10,5,Kite‑Pfizer clinical collaboration,PartnershipEvent,relatesTo,Utomilumab,ProductOrService,evaluate the safety and efficacy of the investigational combination of Yescarta™ ... and Pfizer's utomilumab
+T114,A10,6,Kite,Company,develops,Yescarta,ProductOrService,Yescarta is the first chimeric antigen receptor T (CAR T) cell therapy to be indicated for the treatment of adult patients...
+T115,A10,7,Pfizer,Company,develops,Utomilumab,ProductOrService,Pfizer is currently investigating utomilumab in both hematologic cancers and solid tumors
+T116,A10,8,Yescarta,ProductOrService,indicatedFor,large B-cell lymphoma,Disease,Yescarta™ ... indicated for the treatment of adult patients with relapsed or refractory large B-cell lymphoma
+T117,A10,9,Kite,Company,partnersWith,Pfizer,Company,Kite ... entered into a clinical trial collaboration with Pfizer
+T118,A10,10,Business Wire article (2018-01-18),FinancialNews,publishedBy,Business Wire,Publisher,"(BUSINESS WIRE)--Jan. 18, 2018--"
+T119,A11,1,Business Wire,Publisher,publishedBy,FinancialNews,FinancialNews,"""(BUSINESS WIRE)"""
+T120,A11,2,FinancialNews,FinancialNews,reports,Kite‑Sangamo partnership,PartnershipEvent,"""Kite, a Gilead Company ... and Sangamo Therapeutics, Inc. ... have entered into a worldwide collaboration"""
+T121,A11,3,Kite‑Sangamo partnership,PartnershipEvent,partner,Kite,Company,"""Kite, a Gilead Company ... and Sangamo Therapeutics, Inc. ... have entered into a worldwide collaboration"""
+T122,A11,4,Kite‑Sangamo partnership,PartnershipEvent,partner,Sangamo Therapeutics,Company,"""Kite, a Gilead Company ... and Sangamo Therapeutics, Inc. ... have entered into a worldwide collaboration"""
+T123,A11,5,Kite‑Sangamo partnership,PartnershipEvent,involves,Kite,Company,"""Kite, a Gilead Company ... and Sangamo Therapeutics, Inc. ... have entered into a worldwide collaboration"""
+T124,A11,6,Kite‑Sangamo partnership,PartnershipEvent,involves,Sangamo Therapeutics,Company,"""Kite, a Gilead Company ... and Sangamo Therapeutics, Inc. ... have entered into a worldwide collaboration"""
+T125,A11,7,Kite‑Sangamo partnership,PartnershipEvent,relatesTo,Zinc finger nuclease technology,ProductOrService,"""using Sangamo’s zinc finger nuclease (ZFN) technology platform for the development of next‑generation ex vivo cell therapies"""
+T126,A11,8,Kite,Company,develops,next‑generation cell therapies,ProductOrService,"""Kite will use Sangamo’s ZFN technology to modify genes to develop next‑generation cell therapies"""
+T127,A11,9,Sangamo Therapeutics,Company,develops,zinc finger nuclease technology,ProductOrService,"""Sangamo’s zinc finger nuclease (ZFN) technology platform"""
+T128,A11,10,Kite,Company,partnersWith,Sangamo Therapeutics,Company,"""Kite ... and Sangamo Therapeutics ... have entered into a worldwide collaboration"""
+T129,A11,11,Kite,Company,develops,autologous cell therapies,ProductOrService,"""develop next‑generation autologous cell therapies"""
+T130,A11,12,Kite,Company,develops,allogeneic cell therapies,ProductOrService,"""develop next‑generation ... allogeneic cell therapies"""
+T131,A11,13,Kite‑Sangamo partnership,PartnershipEvent,isAssociatedWith,Upfront payment of $150 million,MarketImpact,"""Sangamo will receive an upfront payment of $150 million"""
+T132,A11,14,Kite‑Sangamo partnership,PartnershipEvent,isAssociatedWith,Potential milestone payments up to $3.01 billion,MarketImpact,"""eligible to receive up to $3.01 billion in potential payments"""
+T133,A11,15,Kite‑Sangamo partnership,PartnershipEvent,isAssociatedWith,Tiered royalties on future product sales,MarketImpact,"""Sangamo would also receive tiered royalties on sales of potential future products"""
+T134,A12,1,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas,AcquisitionEvent,acquirer,Kite,Company,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas
+T135,A12,2,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas,AcquisitionEvent,acquiredCompany,Astellas,Company,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas
+T136,A12,3,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas,AcquisitionEvent,involves,Kite,Company,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas
+T137,A12,4,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas,AcquisitionEvent,involves,Astellas,Company,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas
+T138,A12,5,Kite,Company,subsidiaryOf,Gilead,Company,Gilead Subsidiary Kite
+T139,A12,6,Article A12 (published 2018-04-18),FinancialNews,reports,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas,AcquisitionEvent,Gilead Subsidiary Kite Acquires Certain Facilities From Astellas
+T140,A13,1,Kite,Company,develops,axicabtagene ciloleucel,ProductOrService,"The facility will engineer and produce innovative cell therapies, including axicabtagene ciloleucel, a Chimeric Antigen Receptor T cell (CAR T) therapy..."
+T141,A13,2,axicabtagene ciloleucel,ProductOrService,indicatedFor,cancer,Disease,cell therapies for people living with cancer
+T142,A13,3,Kite,Company,partnersWith,National Cancer Institute,Company,expanded CRADA with our research collaborators at the NCI
+T143,A13,4,Kite,Company,subsidiaryOf,Gilead,Company,"Kite, a Gilead Company"
+T144,A13,5,Kite lease of Netherlands facility,Event,involves,Kite,Company,Kite ... announced it has leased a new facility in the Netherlands
+T145,A13,6,Kite lease of Netherlands facility,Event,relatesTo,axicabtagene ciloleucel,ProductOrService,"The facility will engineer and produce innovative cell therapies, including axicabtagene ciloleucel"
+T146,A13,7,Kite purchase of Santa Monica building,Event,involves,Kite,Company,Kite has recently purchased a new building in Santa Monica from Astellas Pharma Inc.
+T147,A13,8,Kite purchase of Santa Monica building,Event,involves,Astellas Pharma Inc.,Company,purchased a new building in Santa Monica from Astellas Pharma Inc.
+T148,A13,9,Kite lease of Maryland facility,Event,involves,Kite,Company,"leased a 26,000 square-foot facility in Gaithersburg, Maryland"
+T149,A13,10,Kite lease of Maryland facility,Event,relatesTo,National Cancer Institute,Company,support the work of a new Cooperative Research and Development Agreement (CRADA) with the National Cancer Institute
+T150,A13,11,Business Wire release,FinancialNews,reports,Kite lease of Netherlands facility,Event,"Kite, a Gilead Company ... announced it has leased a new facility in the Netherlands"
+T151,A13,12,Business Wire release,FinancialNews,reports,Kite purchase of Santa Monica building,Event,Kite has recently purchased a new building in Santa Monica from Astellas Pharma Inc.
+T152,A13,13,Business Wire release,FinancialNews,publishedBy,Business Wire,Publisher,"(BUSINESS WIRE)--May 15, 2018--"
+T153,A13,14,Kite lease of Netherlands facility,Event,isAssociatedWith,positive market impact for Gilead,MarketImpact,new European manufacturing facility will enable personalized cell therapies to be manufactured in closer geographic proximity to the patients
+T154,A13,15,positive market impact for Gilead,MarketImpact,impactOn,Gilead,Company,new European manufacturing facility will enable personalized cell therapies...
+T155,A14,1,Article A14 (published 2018-06-04),FinancialNews,publishedBy,Business Wire,Publisher,"CHICAGO --(BUSINESS WIRE)--Jun. 4, 2018--"
+T156,A14,2,Article A14 (published 2018-06-04),FinancialNews,reports,ZUMA-1 analysis of Yescarta,ClinicalTrialResult,new analyses from the ZUMA ... study of Yescarta ... showing that response status may predict rates of progression‑free survival
+T157,A14,3,Article A14 (published 2018-06-04),FinancialNews,reports,ZUMA-3 analysis of KTE-C19,ClinicalTrialResult,analysis of the ZUMA-3 study evaluating investigational KTE‑C19 ... showed that patients experienced manageable safety and encouraging efficacy irrespective of prior blinatumomab use
+T158,A14,4,ZUMA-1 analysis of Yescarta,ClinicalTrialResult,involves,Gilead,Company,"Kite, a Gilead Company ... announced new analyses from the ZUMA ... program"
+T159,A14,5,ZUMA-3 analysis of KTE-C19,ClinicalTrialResult,involves,Kite,Company,"Kite, a Gilead Company ... analysis of the ZUMA‑3 study evaluating investigational KTE‑C19"
+T160,A14,6,Kite,Company,subsidiaryOf,Gilead,Company,"Kite, a Gilead Company"
+T161,A14,7,Yescarta,ProductOrService,developedBy,Kite,Company,Kite ... announced new analyses ... of Yescarta
+T162,A14,8,KTE-C19,ProductOrService,developedBy,Kite,Company,investigational KTE‑C19 ... presented at the 2017 Annual Meeting
+T163,A14,9,Yescarta,ProductOrService,indicatedFor,large B-cell lymphoma,Disease,Yescarta ... approved ... for the treatment of adult patients with relapsed or refractory large B‑cell lymphoma
+T164,A14,10,KTE-C19,ProductOrService,indicatedFor,acute lymphoblastic leukemia,Disease,KTE‑C19 ... for the treatment of adult patients with relapsed or refractory acute lymphoblastic leukemia (ALL)
+T165,A14,11,U.S. Food and Drug Administration,Regulator,decidedBy,Yescarta approval,RegulatoryDecision,Yescarta was the first CAR T cell therapy to be approved by the U.S. Food and Drug Administration (FDA)
+T166,A14,12,ZUMA-1 analysis of Yescarta,ClinicalTrialResult,concernsTrial,ZUMA-1,ClinicalTrial,analysis of the ZUMA‑1 study of Yescarta
+T167,A14,13,ZUMA-3 analysis of KTE-C19,ClinicalTrialResult,concernsTrial,ZUMA-3,ClinicalTrial,analysis of the ZUMA‑3 study evaluating investigational KTE‑C19
+T168,A14,14,ZUMA-1 analysis of Yescarta,ClinicalTrialResult,isAssociatedWith,positive market impact for Gilead,MarketImpact,We are encouraged by the strong long‑term complete response rates ... which could influence future sales
+T169,A14,15,ZUMA-3 analysis of KTE-C19,ClinicalTrialResult,isAssociatedWith,positive market impact for Kite,MarketImpact,high rates of complete response ... regardless of prior blinatumomab treatment
+T170,A15,1,Business Wire article (published 2018-06-29),FinancialNews,publishedBy,Business Wire,Publisher,"FOSTER CITY, Calif. & SANTA MONICA, Calif. --(BUSINESS WIRE)--Jun. 29, 2018"
+T171,A15,2,CHMP positive opinion on Yescarta,RegulatoryDecision,involves,Kite,Company,"Kite, a Gilead Company ... announced that the European Medicines Agency’s (EMA) Committee for Medicinal Products for Human Use (CHMP) has issued a positive opinion on the company’s Marketing Authorization Application (MAA) for Yescarta"
+T172,A15,3,CHMP positive opinion on Yescarta,RegulatoryDecision,relatesTo,Yescarta,ProductOrService,positive opinion ... for Yescarta ® (axicabtagene ciloleucel)
+T173,A15,4,CHMP positive opinion on Yescarta,RegulatoryDecision,decidedBy,European Medicines Agency’s Committee for Medicinal Products for Human Use (CHMP),Regulator,the European Medicines Agency’s (EMA) Committee for Medicinal Products for Human Use (CHMP) has issued a positive opinion
+T174,A15,5,Business Wire article (published 2018-06-29),FinancialNews,reports,CHMP positive opinion on Yescarta,RegulatoryDecision,Kite ... announced that the ... CHMP has issued a positive opinion on ... Yescarta
+T175,A15,6,ZUMA-1 trial results,ClinicalTrialResult,involves,Kite,Company,The MAA is supported by data from the ZUMA-1 trial of axicabtagene ciloleucel
+T176,A15,7,ZUMA-1 trial results,ClinicalTrialResult,concernsTrial,ZUMA-1,ClinicalTrial,data from the ZUMA-1 trial of axicabtagene ciloleucel
+T177,A15,8,ZUMA-1 trial results,ClinicalTrialResult,relatesTo,axicabtagene ciloleucel,ProductOrService,data from the ZUMA-1 trial of axicabtagene ciloleucel
+T178,A15,9,Business Wire article (published 2018-06-29),FinancialNews,reports,ZUMA-1 trial results,ClinicalTrialResult,The MAA is supported by data from the ZUMA-1 trial of axicabtagene ciloleucel
+T179,A15,10,axicabtagene ciloleucel,ProductOrService,indicatedFor,diffuse large B-cell lymphoma (DLBCL),Disease,treatment for adult patients with relapsed or refractory diffuse large B-cell lymphoma (DLBCL)
+T180,A15,11,axicabtagene ciloleucel,ProductOrService,indicatedFor,primary mediastinal large B-cell lymphoma (PMBCL),Disease,treatment for adult patients with ... primary mediastinal large B-cell lymphoma (PMBCL)
+T181,A15,12,Kite,Company,develops,axicabtagene ciloleucel,ProductOrService,Kite ... is engaged in the development of innovative cancer immunotherapies... chimeric antigen receptor ... cell therapies.
+T182,A15,13,Kite,Company,subsidiaryOf,Gilead,Company,"Kite, a Gilead Company"
+T183,A15,14,axicabtagene ciloleucel,ProductOrService,studiedIn,ZUMA-1,ClinicalTrial,data from the ZUMA-1 trial of axicabtagene ciloleucel
+T184,A15,15,U.S. Food and Drug Administration,Regulator,decidedBy,axicabtagene ciloleucel,ProductOrService,"Axicabtagene ciloleucel was approved by the U.S. Food and Drug Administration on October 18, 2017"
+T185,A16,1,Kite-Gadeta strategic partnership,PartnershipEvent,involves,Kite,Company,"Kite, a Gilead Company ... and Gadeta B.V. ... have entered into a strategic collaboration"
+T186,A16,2,Kite-Gadeta strategic partnership,PartnershipEvent,involves,Gadeta B.V.,Company,"Kite, a Gilead Company ... and Gadeta B.V. ... have entered into a strategic collaboration"
+T187,A16,3,Kite-Gadeta strategic partnership,PartnershipEvent,relatesTo,gamma delta TCR technology,ProductOrService,strategic collaboration to develop novel gamma delta TCR therapies
+T188,A16,4,Kite,Company,develops,gamma delta TCR technology,ProductOrService,Kite will have the exclusive option to acquire Gadeta
+T189,A16,5,Gadeta B.V.,Company,develops,TEGs,ProductOrService,Gadeta’s investigational cell‑based anti‑cancer products called T Cells Engineered To Express A Defined Gamma Delta TCR (TEGs)
+T190,A16,6,TEGs,ProductOrService,indicatedFor,solid tumors,Disease,potential treatment of various hematological cancers and solid tumors
+T191,A16,7,TEGs,ProductOrService,indicatedFor,hematological cancers,Disease,potential treatment of various hematological cancers and solid tumors
+T192,A16,8,Kite-Gadeta strategic partnership,PartnershipEvent,isAssociatedWith,Equity purchase and potential acquisition,MarketImpact,Kite will make an upfront purchase of equity in Gadeta ... may acquire additional equity ... exclusive option to acquire Gadeta
+T193,A16,9,FinancialNews,FinancialNews,reports,Kite-Gadeta strategic partnership,PartnershipEvent,"Gilead's Kite, Gadeta Report Strategic Partnership ..."
+T194,A16,10,FinancialNews,FinancialNews,publishedBy,Business Wire,Publisher,"(BUSINESS WIRE)--Jul. 19, 2018"
+T195,A16,11,Kite,Company,partnersWith,Gadeta B.V.,Company,Kite ... and Gadeta B.V. ... have entered into a strategic collaboration
+T196,A16,12,Gadeta B.V.,Company,subsidiaryOf,Gilead,Company,"Kite, a Gilead Company"
+T197,A16,13,Kite,Company,develops,cell therapies,ProductOrService,Kite is engaged in the development of innovative cancer immunotherapies
+T198,A16,14,Gadeta B.V.,Company,partnersWith,University Medical Center Utrecht,Company,platform is based on research from Prof. Jürgen Kuball from University Medical Center Utrecht
+T199,A16,15,Kite-Gadeta strategic partnership,PartnershipEvent,relatesTo,TEGs,ProductOrService,Gadeta’s investigational cell‑based anti‑cancer products called TEGs
+T200,A17,1,Kite,Company,develops,Yescarta,ProductOrService,"Kite, a Gilead Company ... announced that the European Commission (EC) has granted Marketing Authorization for Yescarta® (axicabtagene ciloleucel)"
+T201,A17,2,Kite,Company,subsidiaryOf,Gilead,Company,"Kite, a Gilead Company (Nasdaq: GILD)"
+T202,A17,3,FinancialNews_A17,FinancialNews,reports,European Commission Marketing Authorization for Yescarta,RegulatoryDecision,the European Commission (EC) has granted Marketing Authorization for Yescarta®
+T203,A17,4,European Commission Marketing Authorization for Yescarta,RegulatoryDecision,decidedBy,European Commission,Regulator,the European Commission (EC) has granted Marketing Authorization
+T204,A17,5,European Commission Marketing Authorization for Yescarta,RegulatoryDecision,involves,Kite,Company,"Kite, a Gilead Company ... announced that the European Commission (EC) has granted Marketing Authorization for Yescarta®"
+T205,A17,6,European Commission Marketing Authorization for Yescarta,RegulatoryDecision,relatesTo,Yescarta,ProductOrService,Marketing Authorization for Yescarta® (axicabtagene ciloleucel)
+T206,A17,7,Yescarta,ProductOrService,indicatedFor,diffuse large B-cell lymphoma,Disease,treatment for adult patients with relapsed or refractory diffuse large B-cell lymphoma (DLBCL)
+T207,A17,8,Yescarta,ProductOrService,indicatedFor,primary mediastinal large B-cell lymphoma,Disease,treatment for adult patients with ... primary mediastinal large B-cell lymphoma (PMBCL)
+T208,A17,9,ZUMA-1 results,ClinicalTrialResult,concernsTrial,ZUMA-1,ClinicalTrial,The Marketing Authorization Application (MAA) is supported by data from the ZUMA-1 trial of axicabtagene ciloleucel
+T209,A17,10,ZUMA-1 results,ClinicalTrialResult,involves,Kite,Company,Kite ... announced that ... the Marketing Authorization ... is supported by data from the ZUMA-1 trial
+T210,A17,11,ZUMA-1 results,ClinicalTrialResult,relatesTo,Yescarta,ProductOrService,data from the ZUMA-1 trial of axicabtagene ciloleucel
+T211,A17,12,Yescarta,ProductOrService,studiedIn,ZUMA-1,ClinicalTrial,data from the ZUMA-1 trial of axicabtagene ciloleucel
+T212,A17,13,FinancialNews_A17,FinancialNews,publishedBy,Business Wire,Publisher,"--(BUSINESS WIRE)--Aug. 27, 2018--"
+T213,A18,1,"Business Wire article (Oct 2, 2018)",FinancialNews,reports,Kite‑HiFiBiO research collaboration,PartnershipEvent,"Kite, a Gilead Company ... and HiFiBiO Therapeutics ... announced the companies have entered into a research collaboration and license agreement"
+T214,A18,2,Kite‑HiFiBiO research collaboration,PartnershipEvent,involves,Kite,Company,"Kite, a Gilead Company ... and HiFiBiO Therapeutics ... announced the companies have entered into a research collaboration"
+T215,A18,3,Kite‑HiFiBiO research collaboration,PartnershipEvent,involves,HiFiBiO Therapeutics,Company,"Kite, a Gilead Company ... and HiFiBiO Therapeutics ... announced the companies have entered into a research collaboration"
+T216,A18,4,Kite‑HiFiBiO research collaboration,PartnershipEvent,relatesTo,single cell technology platform,ProductOrService,adapt HiFiBiO’s proprietary single cell technology platform to create a high throughput approach
+T217,A18,5,Kite,Company,subsidiaryOf,Gilead,Company,"Kite, a Gilead Company"
+T218,A18,6,Kite,Company,develops,TCR engineered T cell therapies,ProductOrService,Kite is engaged in the development of innovative cancer immunotherapies... focused on ... T cell receptor engineered cell therapies
+T219,A18,7,HiFiBiO Therapeutics,Company,develops,single cell technology platform,ProductOrService,HiFiBiO’s proprietary single cell technology platform
+T220,A18,8,"Business Wire article (Oct 2, 2018)",FinancialNews,publishedBy,Business Wire,Publisher,"(BUSINESS WIRE)--Oct. 2, 2018--"
+T221,A18,9,Kite‑HiFiBiO research collaboration,PartnershipEvent,relatesTo,neoantigen-reactive T cell receptors (TCRs),ProductOrService,develop technology supporting the discovery of neoantigen-reactive T cell receptors (TCRs) for the potential treatment of various cancers
+T222,A18,10,neoantigen-reactive T cell receptors (TCRs),ProductOrService,indicatedFor,cancer,Disease,"for the potential treatment of various cancers, including solid tumors"
+T223,A19,1,Kite,Company,develops,Yescarta,ProductOrService,"Kite, a Gilead Company ... announced two-year efficacy and safety data ... of Yescarta ® (axicabtagene ciloleucel)"
+T224,A19,2,Gilead,Company,subsidiaryOf,Gilead,Company,"Kite, a Gilead Company (Nasdaq: GILD)"
+T225,A19,3,Yescarta,ProductOrService,indicatedFor,refractory large B-cell lymphoma,Disease,approved ... for the treatment of adult patients with relapsed or refractory large B-cell lymphoma
+T226,A19,4,U.S. Food and Drug Administration,Regulator,decidedBy,Yescarta,ProductOrService,Yescarta became the first ... to be approved by the U.S. Food and Drug Administration (FDA)
+T227,A19,5,ZUMA-1,ClinicalTrial,studiedIn,Yescarta,ProductOrService,pivotal ZUMA-1 trial of Yescarta
+T228,A19,6,Two-year efficacy and safety data for Yescarta,ClinicalTrialResult,concernsTrial,ZUMA-1,ClinicalTrial,two-year efficacy and safety data from the pivotal ZUMA-1 trial of Yescarta
+T229,A19,7,Two-year efficacy and safety data for Yescarta,ClinicalTrialResult,involves,Kite,Company,Kite ... announced two-year efficacy and safety data
+T230,A19,8,Two-year efficacy and safety data for Yescarta,ClinicalTrialResult,relatesTo,Yescarta,ProductOrService,two-year efficacy and safety data ... of Yescarta
+T231,A19,9,Two-year efficacy and safety data for Yescarta,ClinicalTrialResult,isAssociatedWith,Positive market impact for Gilead,MarketImpact,These data ... reinforce our leadership in cell therapy
+T232,A19,10,Positive market impact for Gilead,MarketImpact,impactOn,Gilead,Company,reinforce our leadership in cell therapy as we aim to transform the treatment of a variety of cancers
+T233,A19,11,FinancialNews,FinancialNews,reports,Two-year efficacy and safety data for Yescarta,ClinicalTrialResult,Kite ... announced two-year efficacy and safety data
+T234,A19,12,FinancialNews,FinancialNews,publishedBy,Business Wire,Publisher,"SAN DIEGO --(BUSINESS WIRE)--Dec. 2, 2018"
+T235,A19,13,FinancialNews,FinancialNews,isAssociatedWith,Positive market impact for Gilead,MarketImpact,These data ... reinforce our leadership in cell therapy
+T236,A19,14,Two-year efficacy and safety data for Yescarta,ClinicalTrialResult,presentedAt,Annual Meeting of the American Society of Hematology (ASH),Event,presented at the Annual Meeting of the American Society of Hematology (ASH; Abstract #2967)
+T237,A19,15,Two-year efficacy and safety data for Yescarta,ClinicalTrialResult,publishedIn,The Lancet Oncology,Publisher,simultaneously published in The Lancet Oncology
+T238,A20,1,Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018,FinancialNews,publishedBy,Business Wire,Publisher,"SAN DIEGO --(BUSINESS WIRE)--Dec. 3, 2018--"
+T239,A20,2,Gilead's Kite Announces Updated Data From ZUMA-3 Study of KTE-X19 in Adult Patients With Relapsed or Refractory Acute Lymphoblastic Leukemia at ASH 2018,FinancialNews,reports,ZUMA-3 Clinical Trial Results,ClinicalTrialResult,"Kite, a Gilead Company ... announced updated results from ZUMA-3, a single‑arm Phase 1/2 study evaluating KTE‑X19 ..."
+T240,A20,3,ZUMA-3 Clinical Trial Results,ClinicalTrialResult,involves,Kite,Company,"Kite, a Gilead Company (Nasdaq: GILD), announced updated results from ZUMA-3 ..."
+T241,A20,4,ZUMA-3 Clinical Trial Results,ClinicalTrialResult,involves,Gilead Sciences,Company,"Kite, a Gilead Company ..."
+T242,A20,5,ZUMA-3 Clinical Trial Results,ClinicalTrialResult,relatesTo,KTE-X19,ProductOrService,"evaluating KTE‑X19 (formerly KTE‑C19), an investigational CD19 chimeric antigen receptor T (CAR T) cell therapy"
+T243,A20,6,KTE-X19,ProductOrService,indicatedFor,Acute Lymphoblastic Leukemia,Disease,in adult patients with relapsed or refractory acute lymphoblastic leukemia (ALL)
+T244,A20,7,Kite,Company,develops,KTE-X19,ProductOrService,Kite ... is engaged in the development of innovative cancer immunotherapies ... chimeric antigen receptor ... cell therapies
+T245,A20,8,Kite,Company,subsidiaryOf,Gilead Sciences,Company,"Kite, a Gilead Company"
+T246,A20,9,ZUMA-3 Clinical Trial Results,ClinicalTrialResult,concernsTrial,ZUMA-3,ClinicalTrial,"updated results from ZUMA-3, a single‑arm Phase 1/2 study"
+T247,A20,10,ZUMA-3,ClinicalTrial,studiedIn,KTE-X19,ProductOrService,evaluating KTE‑X19 ... in adult patients with ALL
+T248,A20,11,ZUMA-3 Clinical Trial Results,ClinicalTrialResult,isAssociatedWith,Positive Market Impact,MarketImpact,“We are encouraged by the high number of patients who achieved complete leukemia remission ... these findings give optimism for improving outcomes”
+T249,A20,12,Positive Market Impact,MarketImpact,impactOn,Gilead Sciences,Company,reinforce our leadership in cell therapy
+T250,A20,13,ZUMA-3 Clinical Trial Results,ClinicalTrialResult,isAssociatedWith,Phase 2 Enrollment,Event,"Based on these Data, the Phase 2 Portion of ZUMA-3 is Now Enrolling"
+T251,A20,14,Phase 2 Enrollment,Event,involves,Kite,Company,"Based on these findings, we have initiated Phase 2 of the study evaluating KTE‑X19 ..."
+T252,A20,15,Phase 2 Enrollment,Event,relatesTo,KTE-X19,ProductOrService,initiated Phase 2 of the study evaluating KTE‑X19
