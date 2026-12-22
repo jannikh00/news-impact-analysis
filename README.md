@@ -55,7 +55,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Place the course's `news_datasets.zip` in `pipeline/datasets/`. The news data is not redistributed here. Then:
+Place the news archive `news_datasets.zip` (two CSV files of financial headlines, 2009–2020: `analyst_ratings.csv` and `headlines.csv`) in `pipeline/datasets/`. The news data is not redistributed here. Then:
 
 ```bash
 cd pipeline
@@ -84,15 +84,26 @@ Optional scripts:
 
 ```text
 pipeline/          the four numbered scripts, prepare_data.py and utils.py
-                   (the course's starter folder; file names unchanged)
 pipeline/datasets/ inputs: sp500.csv, ticker alias/exclusion lists, SEC CIK overrides, schema samples
 scripts/           data-feasibility, audit, tuning and figure scripts
 tests/             unit tests: event dates, event study, market cap, text, split, model loading
 results/           aggregated metrics, figures and a few example headlines (no full datasets)
+sequence_llm_kg/   LSTM / Transformer / LLM / RAG classifiers and the knowledge graph with GraphRAG
 ```
+
+## Sequence models, LLMs and a knowledge graph
+
+[`sequence_llm_kg/`](sequence_llm_kg/) builds on the same labels and split for the ten companies with the most headlines (1,981 test events in 2018):
+
+- **LSTM and Transformer** classifiers trained from scratch do not beat the TF-IDF MLP (macro-F1 0.163 vs 0.195). With about 7k short training texts, word order adds little to a bag of n-grams.
+- **gpt-oss zero-shot** matches the trained models (macro-F1 0.173) without seeing a single label. **RAG** over earlier headlines (FAISS) did not help (0.160).
+- A **knowledge graph** (OWL/RDF) of Gilead's Kite Pharma acquisition, built from 20 news items with LLM-assisted, validated triple extraction, powers **GraphRAG** with SPARQL templates. It found all 20 key facts across three questions. Vector RAG on the same articles found 6 of 20 (12 with diversified retrieval).
+
+Details, setup and run order: [`sequence_llm_kg/README.md`](sequence_llm_kg/README.md).
 
 ## Data and limitations
 
+- **News headlines:** Kaggle, *Massive Stock News Analysis DB for NLP/Backtests* (not redistributed here).
 - **Universe:** today's S&P 500 is applied to 2009–2020, which introduces survivorship bias. 114 constituents have no headlines in the corpus.
 - **Timestamps:** only about 4% of headlines carry a time of day. The rest are mapped by date.
 - **Market cap:** estimated from SEC cover-page share counts × close price, falling back to Yahoo share counts and then a price-ratio estimate. The method is recorded per row.
