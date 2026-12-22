@@ -1,0 +1,12 @@
+# Local data, caches and secrets (never committed)
+.env
+data/
+cache/
+__pycache__/
+*.pyc
+# fetched article bodies for the knowledge graph (copyright of the publishers; local only)
+kg/articles/
+# per-event retrieved headlines (copies of news.csv text; large) - kept local
+outputs/predictions/rag_retrievals.jsonl
+# long-form results write-up - kept local
+RESULTS.md
